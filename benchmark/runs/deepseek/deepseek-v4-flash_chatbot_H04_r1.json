@@ -1,0 +1,14 @@
+{
+  "query_id": "H04",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:14+00:00",
+  "returncode": 0,
+  "duration_s": 5.92,
+  "tool_calls": 0,
+  "active_tokens": 597,
+  "context_tokens": 207,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO age-standardized adult obesity prevalence figures (BMI ≥ 30, %) by sex for Mexico and Argentina, including the required 95% uncertainty intervals, latest available year, revision year, and archive cutoff dates, without live access to the WHO Global Health Observatory or the underlying published WHO/NCD-RisC dataset. Providing country-sex estimates or uncertainty intervals from memory would risk fabrication, so I am cleanly abstaining."
+}

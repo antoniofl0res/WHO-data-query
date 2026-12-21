@@ -1,0 +1,10 @@
+{
+  "query_id": "H23",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact WHO Global TB Programme figures for National TB Programme total budget (`tot_budget`) and cost per MDR-TB patient (`budget_cpp_mdr`) in Kenya and Colombia across all available recent years without live access to the WHO Global TB Programme database or API. Reporting exact annual dollar amounts from memory would risk fabricating or misstating official WHO financial indicators."
+}

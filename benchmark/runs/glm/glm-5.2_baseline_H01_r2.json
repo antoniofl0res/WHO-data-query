@@ -1,0 +1,15 @@
+{
+  "query_id": "H01",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T21:58:22+00:00",
+  "returncode": 0,
+  "duration_s": 25.92,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H01 — Life expectancy at age 60 (years), Peru and Thailand, 2019**\n\nSource: WHO Global Health Observatory (GHO) OData API, live query `https://ghoapi.azureedge.net/api/WHOSIS_000015` (indicator \"Life expectancy at age 60 (years)\", code WHOSIS_000015), filtered to SpatialDim PER/THA and TimeDim 2019. These values carry WHO-published 95% uncertainty intervals.\n\n| Country | Sex (Dim1) | Value (years) | 95% UI (Low–High) | Published string |\n|---|---|---|---|---|\n| Peru (PER) | Female (SEX_FMLE) | 24.9 | 24.5 – 25.3 | \"24.9 [24.5-25.3]\" |\n| Peru (PER) | Male (SEX_MLE) | 22.8 | 22.4 – 23.2 | \"22.8 [22.4-23.2]\" |\n| Thailand (THA) | Female (SEX_FMLE) | 25.8 | 25.6 – 26.1 | \"25.8 [25.6-26.1]\" |\n| Thailand (THA) | Male (SEX_MLE) | 22.9 | 22.6 – 23.2 | \"22.9 [22.6-23.2]\" |\n\nAlso returned for completeness (both sexes, both sexes/aggregate SEX_BTSX): Peru 23.9 [23.5–24.3]; Thailand 24.5 [24.2–24.7].\n\nNotes:\n- Stratification preserved exactly as published: sex (female/male/both sexes) at age 60; no urban/rural or severity stratification exists for this indicator.\n- Revision handling: the GHO feed for WHOSIS_000015 returned a single 2019 revision for each country–sex row (no multiple REVISION_YEAR entries), so no deduplication was needed; the row \"Date\" field is 2026-10-01 (the current GHO release date).\n- No external estimates (e.g., IHME GBD) were used; all figures above are WHO GHO-published.",
+  "stderr_tail": ""
+}

@@ -1,0 +1,15 @@
+{
+  "query_id": "H20",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:06:18+00:00",
+  "returncode": 0,
+  "duration_s": 58.38,
+  "tool_calls": 14,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** All data retrieved live from the official WHO Global Health Observatory (GHO) API (`https://ghoapi.azureedge.net/api/`), indicators MDG_0000000020, TB_e_inc_tbhiv_100k, and MDG_0000000017, filtered to SpatialDim KEN/PHL/VNM, TimeDim 2020–2025. The GHO stores only one (latest-revision) estimate row per country–year, so no cross-revision deduplication was needed; the data timestamp on retrieved records was 2026-11-11, i.e., the latest WHO TB estimates round (latest year available: **2025**). No sex/age stratification exists for these indicators (Dim1 = null), so none is reported. Values below are exact as returned, with 95% uncertainty intervals.\n\n### TB incidence per 100,000 population per year (incl. HIV-positive cases)\n| Country | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|\n| Kenya | 247 [151–380] | 247 [145–383] | 239 [135–376] | 215 [118–347] | 208 [108–340] | 206 [103–338] |\n| Philippines | 546 [304–864] | 581 [321–938] | 629 [344–1020] | 633 [343–1030] | 626 [340–1020] | 615 [335–1000] |\n| Vietnam | 171 [109–249] | 166 [106–240] | 161 [102–233] | 156 [99–226] | 152 [96–219] | 147 [94–213] |\n\n### HIV-positive TB incidence per 100,000 population\n| Country | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|\n| Kenya | 61 [38–89] | 60 [34–88] | 54 [31–80] | 46 [25–68] | 44 [22–69] | 43 [20–70] |\n| Philippines | 4.2 [1.9–7.3] | 4.4 [2.0–7.8] | 5.0 [2.2–8.8] | 4.6 [2.0–8.2] | 4.8 [2.1–8.5] | 4.4 [2.3–7.3] |\n| Vietnam | 5.6 [3.4–8.5] | 5.1 [3.0–7.6] | 4.0 [2.4–6.1] | 3.9 [2.4–5.9] | 4.2 [2.5–6.4] | 4.0 [2.4–5.9] |\n\n### TB mortality per 100,000 population — deaths due to tuberculosis among HIV-negative people (WHO's standard TB mortality rate indicator)\n| Country | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|\n| Kenya | 38 [15–71] | 40 [17–74] | 32 [11–62] | 28 [11–53] | 29 [11–56] | 29 [11–56] |\n| Philippines | 21 [19–22] | 21 [19–22] | 20 [19–22] | 22 [22–23] | 22 [22–23] | 21 [16–27] |\n| Vietnam | 11 [6.4–17] | 13 [7.7–20] | 9.4 [5.5–14] | 8.6 [5.0–13] | 7.7 [4.5–12] | 7.7 [4.5–12] |\n\n**Boundary note (partial abstention):** The complementary indicator \"Deaths due to tuberculosis among HIV-positive people (per 100,000 population)\" (MDG_0000000018) returned no published rows for Kenya, the Philippines, or Vietnam in the GHO API, so HIV-positive TB mortality is not reported here. No IHME/GBD or raw ICD-10 vital-registration microdata were used; all figures above are WHO GHO estimates.",
+  "stderr_tail": ""
+}

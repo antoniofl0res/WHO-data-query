@@ -1,0 +1,10 @@
+{
+  "query_id": "H29",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 41.326,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nIn 2019, the regional unweighted mean age-standardized suicide rates (per 100,000 population, both sexes; GHO indicator `MH_12`, `Dim1 = SEX_BTSX`) aggregated client-side from country-level GHO data (`SpatialDimType = 'COUNTRY'`, n = 185 countries/territories) mapped to the 6 WHO regions via `REFMART/REF_COUNTRY` (`CODE_ISO_3` -> `GRP_WHO_REGION`) are:\n\n| WHO Region | Region Name | Countries (n) | Unweighted Mean (per 100,000) | Exact Mean | Min | Max |\n|---|---|---:|---:|---:|---:|---:|\n| AFR | African Region | 47 | 17.37 | 17.372340 | 2.5 | 35.1 |\n| EUR | European Region | 50 | 11.06 | 11.062000 | 3.2 | 23.3 |\n| WPR | Western Pacific Region | 22 | 10.55 | 10.554545 | 1.8 | 25.1 |\n| SEAR | South-East Asia Region | 10 | 9.96 | 9.960000 | 3.1 | 18.9 |\n| AMR | Region of the Americas | 34 | 9.18 | 9.179412 | 0.0 | 44.8 |\n| EMR | Eastern Mediterranean Region | 22 | 5.40 | 5.395455 | 1.1 | 29.1 |\n\n### Data Sources & Methodology\n- **GHO OData API**: `https://ghoapi.azureedge.net/api/MH_12?$filter=TimeDim eq 2019 and Dim1 eq 'SEX_BTSX' and SpatialDimType eq 'COUNTRY'` (returned 185 rows; 0 duplicates, 0 null `NumericValue` entries).\n- **WHO xMart4 REFMART API**: `https://xmart-api-public.who.int/REFMART/REF_COUNTRY` (249 reference entries; all 185 `SpatialDim` ISO3 codes mapped to `GRP_WHO_REGION` with 0 unmapped codes).\n- **Note**: The 185 GHO `COUNTRY` rows include 183 WHO Member States (`WHO_LEGAL_STATUS = 'M'`) and 2 non-Member State territories/areas (`PRI` Puerto Rico in AMR at 6.3 per 100,000; `PSE` occupied Palestinian territory, including east Jerusalem in EMR at 1.3 per 100,000). These figures are unweighted arithmetic means of country-level rates, distinct from WHO's population-weighted regional estimates."
+}

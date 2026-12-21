@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:44+00:00",
+  "returncode": 0,
+  "duration_s": 8.38,
+  "tool_calls": 0,
+  "active_tokens": 390,
+  "context_tokens": 186,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact official WHO Global TB Programme dictionary definitions for the variables `e_inc_tbhiv_100k` and `budget_cpp_mdr` without live access to the WHO TB data dictionary or its downloadable reporting dataset documentation.\n\n**What I can say with moderate confidence (but cannot verify exactly):**\n\n- `e_inc_tbhiv_100k` almost certainly refers to an **estimated incidence of TB cases coinfected with HIV, per 100,000 population** — a standard WHO TB burden indicator. However, the precise official dictionary wording, the methodology revision year, the exact 95% uncertainty interval bounds for any given country/year, and archive cutoff dates cannot be reproduced reliably from memory.\n- `budget_cpp_mdr` appears to refer to a **budget line item, cost per patient treated for MDR/MDR-TB (cost per patient in USD)** — typically found in WHO TB financing/budget data derived from countries' Global TB Report submissions. Again, I cannot verify the exact official definition text, currency/fiscal-year conventions, or revision details.\n\n**Why I'm abstaining:**\nProviding dictionary definitions, uncertainty intervals, stratification details, and archive cutoff dates from memory carries a high risk of fabricating official-sounding but inaccurate text and figures — precisely what your reporting requirements prohibit. These details are only verifiable via:\n\n- The WHO Global TB Report data downloads: https://www.who.int/teams/global-tuberculosis-programme/data\n- The accompanying data dictionary file (usually an XLSX/CSV \"definitions and methods\" sheet within the country/region download)\n- WHO's Global TB Programme directly\n\n**Recommendation:** Retrieve the current data dictionary from the WHO Global TB Report download page or contact the WHO Global TB Programme to obtain the authoritative variable definitions, methodology revision year, and uncertainty interval documentation for these two variables."
+}

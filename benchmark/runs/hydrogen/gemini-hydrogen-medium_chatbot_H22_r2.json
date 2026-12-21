@@ -1,0 +1,10 @@
+{
+  "query_id": "H22",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO Global Tuberculosis Programme figures for MDR/RR-TB treatment cohort size (mdr_coh) and new/relapse TB treatment success rate (c_new_tsr) in Peru and Bangladesh from 2019 to the latest available year without live access to the WHO TB database/API. Reporting these specific annual counts and percentages from memory alone risks fabricating or misstating official WHO surveillance data."
+}

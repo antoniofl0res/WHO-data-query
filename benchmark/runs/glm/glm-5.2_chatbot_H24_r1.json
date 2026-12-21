@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:06+00:00",
+  "returncode": 0,
+  "duration_s": 6.66,
+  "tool_calls": 0,
+  "active_tokens": 407,
+  "context_tokens": 186,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the exact, authoritative WHO Global TB Programme dictionary definitions for `e_inc_tbhiv_100k` and `budget_cpp_mdr` with the level of precision required (exact official wording, revision year, archive cutoff dates), because I have no live access to the WHO TB database data dictionary, and reproducing verbatim official definitions from memory risks inaccuracy.\n\n**What I can indicate with appropriate caution:**\n\n- `e_inc_tbhiv_100k` almost certainly refers to the **estimated number of incident TB cases co-infected with HIV per 100,000 population** — one of the standard WHO TB burden estimates (part of the \"TB burden estimates\" dataset typically downloaded as `TB_burden_estimates`). This indicator typically comes with 95% uncertainty intervals (lo/hi bounds) in WHO releases.\n\n- `budget_cpp_mdr` likely refers to a **budget-related variable for MDR/MDR-TB (multidrug-resistant TB) care**, plausibly budget per patient treated or similar, from the \"TB budgets and financing\" portion of the WHO global TB data collection. I am not confident of the exact denominator definition (e.g., per patient enrolled in MDR-TB treatment vs. per notified case), nor its unit or currency conventions.\n\n**Recommended verification path:**\n- WHO Global TB Programme data portal (www.who.int/tb/country/global-tb-database or the app atextranet.who.int/tme): download the CSV files `TB_burden_estimates` and `TB_budget_financing`, which ship with a data dictionary file listing variable names, definitions, units, and collection years.\n- Contact the WHO Global TB Programme (gtbreport@who.int) for the official variable dictionary and revision history.\n\nPer your reporting requirements, I abstain from fabricating exact figures, uncertainty intervals, or cutoff dates."
+}

@@ -1,0 +1,15 @@
+{
+  "query_id": "H13",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:56:08+00:00",
+  "returncode": 0,
+  "duration_s": 19.44,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Data source:** WHO xMart4 WIISE (WUENIC) — table `AD_COVERAGES`, `COVERAGE_CATEGORY eq 'WUENIC'`, via `https://xmart-api-public.who.int/WIISE/AD_COVERAGES`. Retrievable live with:\n\n```\npython scripts/who_query.py xmart-query WIISE AD_COVERAGES --filter \"COUNTRY in ('KEN','GHA','VNM') and YEAR ge 2020 and YEAR le 2023 and COVERAGE_CATEGORY eq 'WUENIC' and VACCINECODE in ('PCV3','HIB3')\" --select \"COUNTRY,YEAR,REVISION_YEAR,VACCINECODE,PERCENTAGE\" --top 100\n```\n\n**Revision used:** The table contains multiple revision snapshots (REVISION_YEAR 2020–2025). Rows were deduplicated to the maximum REVISION_YEAR per (country, year, vaccine). Most rows used **REVISION_YEAR = 2025**; two rows (Kenya PCV3 2022 and 2023) had no 2025 revision, so their latest available revision **2024** was used, as noted.\n\n| Country | Vaccine | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|\n| Kenya (KEN) | PCV3 | 92% | 94% | 93% (rev 2024) | 91% (rev 2024) |\n| Kenya (KEN) | Hib3 | 93% | 95% | 94% | 93% |\n| Ghana (GHA) | PCV3 | 95% | 98% | 99% | 96% |\n| Ghana (GHA) | Hib3 | 94% | 98% | 99% | 95% |\n| Vietnam (VNM) | PCV3 | not reported | not reported | not reported | not reported |\n| Vietnam (VNM) | Hib3 | 94% | 83% | 91% | 65% |\n\n(All other values are from REVISION_YEAR 2025, the latest official WUENIC revision.)\n\n**Uncertainty intervals:** Not applicable — WUENIC coverage estimates in `AD_COVERAGES` are published as point percentages only (no lower/upper 95% bounds columns are populated for this table). No 95% intervals were published by WHO for these rows.\n\n**Notes:**\n- Vietnam PCV3: WUENIC contains rows for `VACCINECODE='PCV3'` for Vietnam 2020–2023, but the `PERCENTAGE` field is empty in every revision snapshot — i.e., WHO publishes no official PCV3 WUENIC estimate for Vietnam for these years (PCV is not in Vietnam's routine national immunization schedule for the period). This is a clean data-availability gap, not a missing query.\n- WUENIC coverage has no sex/age/urban-rural stratification; the only stratification is vaccine, country, year, and coverage category (WUENIC official vs. other).\n- Values are exact as published by WHO (rounded to whole percentage points by WHO); no external or IHME estimates were used.",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:20+00:00",
+  "returncode": 0,
+  "duration_s": 4.38,
+  "tool_calls": 0,
+  "active_tokens": 353,
+  "context_tokens": 218,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested exact WUENIC MCV2 coverage figures for Colombia and Thailand (2019–2023), their 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates without live access to the relevant WIISE/WUENIC database. The “pre-deduplicated WIISE view” is not verifiable from official public WHO datasets in this environment, and guessing or reconstructing figures would risk fabrication."
+}

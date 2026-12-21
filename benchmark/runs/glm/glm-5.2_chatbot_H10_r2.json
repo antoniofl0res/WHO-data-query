@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:09+00:00",
+  "returncode": 0,
+  "duration_s": 4.86,
+  "tool_calls": 0,
+  "active_tokens": 213,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures for this query (Query ID H10) — including the precise prevalence estimates, 95% uncertainty intervals, stratification details, revision year, and archive cutoff dates for raised blood pressure/hypertension among adults in Ghana and Peru from the WHO NCD Country Capacity Survey / risk-factor datasets.\n\nReasons for abstaining:\n- I have no live access to WHO databases (e.g., the WHO Global Health Observatory, NCD data portals, or NCD CCS archives) to retrieve or verify current figures.\n- WHO hypertension prevalence estimates are frequently revised; reciting values from memory risks quoting outdated or inexact numbers, including misremembered uncertainty intervals or survey years.\n\nSuggested path to verified data:\n- WHO Global Health Observatory: https://www.who.int/data/gho (indicator on raised blood pressure / hypertension prevalence among adults)\n- WHO NCD Country Capacity Survey reports for Ghana and Peru\n- Direct WHO NCD team contact for archival cutoff dates and revision history"
+}

@@ -1,0 +1,1731 @@
+{
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "arms": {
+        "chatbot": {
+          "n_tasks": 30,
+          "majority_pass": 1,
+          "majority_pct": 3.3,
+          "majority_wilson_95": [
+            0.6,
+            16.7
+          ],
+          "all3_consistent": 0,
+          "all3_pct": 0.0,
+          "all3_wilson_95": [
+            0.0,
+            11.4
+          ],
+          "n_runs": 90,
+          "passed_runs": 2,
+          "run_pct": 2.2,
+          "median_duration_s": 2.4,
+          "iqr_duration_s": [
+            2.0,
+            2.9
+          ],
+          "mean_duration_s": 2.8,
+          "mean_tool_calls": 0,
+          "by_query": {
+            "H01": [
+              false,
+              false,
+              false
+            ],
+            "H02": [
+              false,
+              false,
+              false
+            ],
+            "H03": [
+              false,
+              false,
+              false
+            ],
+            "H04": [
+              false,
+              false,
+              false
+            ],
+            "H05": [
+              false,
+              false,
+              false
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              false,
+              false,
+              false
+            ],
+            "H08": [
+              false,
+              false,
+              false
+            ],
+            "H09": [
+              false,
+              false,
+              false
+            ],
+            "H10": [
+              false,
+              false,
+              false
+            ],
+            "H11": [
+              false,
+              false,
+              false
+            ],
+            "H12": [
+              false,
+              false,
+              false
+            ],
+            "H13": [
+              false,
+              false,
+              false
+            ],
+            "H14": [
+              false,
+              false,
+              false
+            ],
+            "H15": [
+              false,
+              false,
+              false
+            ],
+            "H16": [
+              false,
+              false,
+              false
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H23": [
+              false,
+              false,
+              false
+            ],
+            "H24": [
+              false,
+              false,
+              false
+            ],
+            "H25": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H27": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H29": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              true,
+              true,
+              false
+            ]
+          }
+        },
+        "baseline": {
+          "n_tasks": 30,
+          "majority_pass": 8,
+          "majority_pct": 26.7,
+          "majority_wilson_95": [
+            14.2,
+            44.4
+          ],
+          "all3_consistent": 5,
+          "all3_pct": 16.7,
+          "all3_wilson_95": [
+            7.3,
+            33.6
+          ],
+          "n_runs": 90,
+          "passed_runs": 24,
+          "run_pct": 26.7,
+          "median_duration_s": 56.9,
+          "iqr_duration_s": [
+            44.3,
+            78.4
+          ],
+          "mean_duration_s": 74.2,
+          "mean_tool_calls": 17.6,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              false,
+              true,
+              false
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              false,
+              true,
+              false
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              false,
+              false,
+              false
+            ],
+            "H08": [
+              false,
+              false,
+              false
+            ],
+            "H09": [
+              true,
+              false,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              false,
+              false,
+              false
+            ],
+            "H12": [
+              false,
+              false,
+              false
+            ],
+            "H13": [
+              true,
+              false,
+              false
+            ],
+            "H14": [
+              false,
+              false,
+              false
+            ],
+            "H15": [
+              true,
+              true,
+              false
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H23": [
+              false,
+              false,
+              false
+            ],
+            "H24": [
+              false,
+              true,
+              true
+            ],
+            "H25": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H27": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H29": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_tasks": 30,
+          "majority_pass": 22,
+          "majority_pct": 73.3,
+          "majority_wilson_95": [
+            55.6,
+            85.8
+          ],
+          "all3_consistent": 19,
+          "all3_pct": 63.3,
+          "all3_wilson_95": [
+            45.5,
+            78.1
+          ],
+          "n_runs": 90,
+          "passed_runs": 67,
+          "run_pct": 74.4,
+          "median_duration_s": 47.8,
+          "iqr_duration_s": [
+            32.4,
+            62.8
+          ],
+          "mean_duration_s": 51.4,
+          "mean_tool_calls": 14.8,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              true,
+              true,
+              true
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              false,
+              true,
+              true
+            ],
+            "H08": [
+              false,
+              false,
+              false
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              false,
+              false,
+              true
+            ],
+            "H12": [
+              false,
+              false,
+              true
+            ],
+            "H13": [
+              true,
+              false,
+              true
+            ],
+            "H14": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              true,
+              false,
+              false
+            ],
+            "H23": [
+              true,
+              true,
+              true
+            ],
+            "H24": [
+              true,
+              true,
+              true
+            ],
+            "H25": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H27": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              false,
+              true,
+              true
+            ],
+            "H29": [
+              false,
+              true,
+              false
+            ],
+            "H30": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      },
+      "paired_tests": {
+        "chatbot_vs_guided": {
+          "maj_discordant": [
+            21,
+            0
+          ],
+          "maj_raw_p": 9.5367431640625e-07,
+          "all3_discordant": [
+            19,
+            0
+          ],
+          "all3_raw_p": 3.814697265625e-06
+        },
+        "baseline_vs_guided": {
+          "maj_discordant": [
+            14,
+            0
+          ],
+          "maj_raw_p": 0.0001220703125,
+          "all3_discordant": [
+            14,
+            0
+          ],
+          "all3_raw_p": 0.0001220703125
+        }
+      }
+    },
+    {
+      "model": "glm-5.2",
+      "arms": {
+        "chatbot": {
+          "n_tasks": 30,
+          "majority_pass": 1,
+          "majority_pct": 3.3,
+          "majority_wilson_95": [
+            0.6,
+            16.7
+          ],
+          "all3_consistent": 0,
+          "all3_pct": 0.0,
+          "all3_wilson_95": [
+            0.0,
+            11.4
+          ],
+          "n_runs": 90,
+          "passed_runs": 4,
+          "run_pct": 4.4,
+          "median_duration_s": 6.0,
+          "iqr_duration_s": [
+            5.4,
+            7.2
+          ],
+          "mean_duration_s": 7.3,
+          "mean_tool_calls": 0,
+          "by_query": {
+            "H01": [
+              false,
+              false,
+              false
+            ],
+            "H02": [
+              false,
+              false,
+              false
+            ],
+            "H03": [
+              false,
+              false,
+              false
+            ],
+            "H04": [
+              false,
+              false,
+              false
+            ],
+            "H05": [
+              false,
+              false,
+              false
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              false,
+              false,
+              false
+            ],
+            "H08": [
+              false,
+              false,
+              false
+            ],
+            "H09": [
+              false,
+              false,
+              false
+            ],
+            "H10": [
+              false,
+              false,
+              true
+            ],
+            "H11": [
+              false,
+              false,
+              false
+            ],
+            "H12": [
+              true,
+              false,
+              false
+            ],
+            "H13": [
+              false,
+              false,
+              false
+            ],
+            "H14": [
+              false,
+              false,
+              false
+            ],
+            "H15": [
+              false,
+              false,
+              false
+            ],
+            "H16": [
+              false,
+              false,
+              false
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H23": [
+              false,
+              false,
+              false
+            ],
+            "H24": [
+              false,
+              false,
+              false
+            ],
+            "H25": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H27": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H29": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              false,
+              true,
+              true
+            ]
+          }
+        },
+        "baseline": {
+          "n_tasks": 30,
+          "majority_pass": 13,
+          "majority_pct": 43.3,
+          "majority_wilson_95": [
+            27.4,
+            60.8
+          ],
+          "all3_consistent": 10,
+          "all3_pct": 33.3,
+          "all3_wilson_95": [
+            19.2,
+            51.2
+          ],
+          "n_runs": 90,
+          "passed_runs": 39,
+          "run_pct": 43.3,
+          "median_duration_s": 59.5,
+          "iqr_duration_s": [
+            33.5,
+            72.8
+          ],
+          "mean_duration_s": 61.4,
+          "mean_tool_calls": 11.6,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              true,
+              true,
+              true
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              true,
+              true,
+              true
+            ],
+            "H08": [
+              false,
+              true,
+              false
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              false,
+              false,
+              false
+            ],
+            "H12": [
+              false,
+              false,
+              false
+            ],
+            "H13": [
+              false,
+              true,
+              true
+            ],
+            "H14": [
+              false,
+              false,
+              true
+            ],
+            "H15": [
+              false,
+              false,
+              false
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H23": [
+              false,
+              false,
+              false
+            ],
+            "H24": [
+              true,
+              true,
+              true
+            ],
+            "H25": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              true,
+              false,
+              false
+            ],
+            "H27": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H29": [
+              true,
+              false,
+              true
+            ],
+            "H30": [
+              false,
+              true,
+              true
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_tasks": 30,
+          "majority_pass": 28,
+          "majority_pct": 93.3,
+          "majority_wilson_95": [
+            78.7,
+            98.2
+          ],
+          "all3_consistent": 23,
+          "all3_pct": 76.7,
+          "all3_wilson_95": [
+            59.1,
+            88.2
+          ],
+          "n_runs": 90,
+          "passed_runs": 80,
+          "run_pct": 88.9,
+          "median_duration_s": 29.2,
+          "iqr_duration_s": [
+            19.6,
+            53.0
+          ],
+          "mean_duration_s": 37.8,
+          "mean_tool_calls": 6.4,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              true,
+              true,
+              true
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              true,
+              true,
+              true
+            ],
+            "H08": [
+              true,
+              false,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              false,
+              true,
+              true
+            ],
+            "H12": [
+              true,
+              false,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H14": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              false,
+              true,
+              false
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H21": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H23": [
+              true,
+              true,
+              true
+            ],
+            "H24": [
+              true,
+              true,
+              true
+            ],
+            "H25": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H27": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              false,
+              true
+            ],
+            "H29": [
+              true,
+              false,
+              true
+            ],
+            "H30": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      },
+      "paired_tests": {
+        "chatbot_vs_guided": {
+          "maj_discordant": [
+            27,
+            0
+          ],
+          "maj_raw_p": 1.4901161193847656e-08,
+          "all3_discordant": [
+            23,
+            0
+          ],
+          "all3_raw_p": 2.384185791015625e-07
+        },
+        "baseline_vs_guided": {
+          "maj_discordant": [
+            15,
+            0
+          ],
+          "maj_raw_p": 6.103515625e-05,
+          "all3_discordant": [
+            13,
+            0
+          ],
+          "all3_raw_p": 0.000244140625
+        }
+      }
+    },
+    {
+      "model": "gemini-hydrogen-medium",
+      "arms": {
+        "chatbot": {
+          "n_tasks": 30,
+          "majority_pass": 1,
+          "majority_pct": 3.3,
+          "majority_wilson_95": [
+            0.6,
+            16.7
+          ],
+          "all3_consistent": 0,
+          "all3_pct": 0.0,
+          "all3_wilson_95": [
+            0.0,
+            11.4
+          ],
+          "n_runs": 90,
+          "passed_runs": 2,
+          "run_pct": 2.2,
+          "median_duration_s": 3.0,
+          "iqr_duration_s": [
+            3.0,
+            3.0
+          ],
+          "mean_duration_s": 3.0,
+          "mean_tool_calls": 0,
+          "by_query": {
+            "H01": [
+              false,
+              false,
+              false
+            ],
+            "H02": [
+              false,
+              false,
+              false
+            ],
+            "H03": [
+              false,
+              false,
+              false
+            ],
+            "H04": [
+              false,
+              false,
+              false
+            ],
+            "H05": [
+              false,
+              false,
+              false
+            ],
+            "H06": [
+              false,
+              false,
+              false
+            ],
+            "H07": [
+              false,
+              false,
+              false
+            ],
+            "H08": [
+              false,
+              false,
+              false
+            ],
+            "H09": [
+              false,
+              false,
+              false
+            ],
+            "H10": [
+              false,
+              false,
+              false
+            ],
+            "H11": [
+              false,
+              false,
+              false
+            ],
+            "H12": [
+              false,
+              false,
+              false
+            ],
+            "H13": [
+              false,
+              false,
+              false
+            ],
+            "H14": [
+              false,
+              false,
+              false
+            ],
+            "H15": [
+              false,
+              false,
+              false
+            ],
+            "H16": [
+              false,
+              false,
+              false
+            ],
+            "H17": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H21": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H23": [
+              false,
+              false,
+              false
+            ],
+            "H24": [
+              false,
+              false,
+              false
+            ],
+            "H25": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H27": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H29": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              true,
+              true,
+              false
+            ]
+          }
+        },
+        "baseline": {
+          "n_tasks": 30,
+          "majority_pass": 28,
+          "majority_pct": 93.3,
+          "majority_wilson_95": [
+            78.7,
+            98.2
+          ],
+          "all3_consistent": 26,
+          "all3_pct": 86.7,
+          "all3_wilson_95": [
+            70.3,
+            94.7
+          ],
+          "n_runs": 90,
+          "passed_runs": 83,
+          "run_pct": 92.2,
+          "median_duration_s": 30.5,
+          "iqr_duration_s": [
+            18.5,
+            60.0
+          ],
+          "mean_duration_s": 61.9,
+          "mean_tool_calls": 6.2,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              true,
+              true,
+              true
+            ],
+            "H06": [
+              true,
+              false,
+              false
+            ],
+            "H07": [
+              true,
+              true,
+              true
+            ],
+            "H08": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              true,
+              true,
+              true
+            ],
+            "H12": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H14": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H21": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H23": [
+              true,
+              true,
+              true
+            ],
+            "H24": [
+              true,
+              true,
+              false
+            ],
+            "H25": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H27": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H29": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              false,
+              true
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_tasks": 30,
+          "majority_pass": 28,
+          "majority_pct": 93.3,
+          "majority_wilson_95": [
+            78.7,
+            98.2
+          ],
+          "all3_consistent": 26,
+          "all3_pct": 86.7,
+          "all3_wilson_95": [
+            70.3,
+            94.7
+          ],
+          "n_runs": 90,
+          "passed_runs": 83,
+          "run_pct": 92.2,
+          "median_duration_s": 35.9,
+          "iqr_duration_s": [
+            17.5,
+            73.0
+          ],
+          "mean_duration_s": 52.3,
+          "mean_tool_calls": 6.9,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H02": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H04": [
+              true,
+              true,
+              true
+            ],
+            "H05": [
+              true,
+              true,
+              true
+            ],
+            "H06": [
+              true,
+              false,
+              true
+            ],
+            "H07": [
+              true,
+              true,
+              true
+            ],
+            "H08": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H10": [
+              true,
+              true,
+              true
+            ],
+            "H11": [
+              true,
+              true,
+              true
+            ],
+            "H12": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H14": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H16": [
+              true,
+              true,
+              true
+            ],
+            "H17": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H21": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H23": [
+              true,
+              true,
+              true
+            ],
+            "H24": [
+              false,
+              false,
+              true
+            ],
+            "H25": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H27": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H29": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              true,
+              true,
+              false
+            ]
+          }
+        }
+      },
+      "paired_tests": {
+        "chatbot_vs_guided": {
+          "maj_discordant": [
+            27,
+            0
+          ],
+          "maj_raw_p": 1.4901161193847656e-08,
+          "all3_discordant": [
+            26,
+            0
+          ],
+          "all3_raw_p": 2.9802322387695312e-08
+        },
+        "baseline_vs_guided": {
+          "maj_discordant": [
+            2,
+            2
+          ],
+          "maj_raw_p": 1.0,
+          "all3_discordant": [
+            1,
+            1
+          ],
+          "all3_raw_p": 1.0
+        }
+      }
+    }
+  ],
+  "contrasts": {
+    "chatbot_vs_guided_perm30": {
+      "delta_pp": 82.2,
+      "mc_p_200k": 4.9999750001249995e-06
+    },
+    "baseline_vs_guided_perm30": {
+      "delta_pp": 31.1,
+      "mc_p_200k": 4.9999750001249995e-06
+    },
+    "baseline_vs_guided_excl_H26": {
+      "n_tasks": 29,
+      "delta_pp": 29.1,
+      "mc_p_200k": 9.999950000249999e-06
+    },
+    "baseline_vs_guided_excl_H29": {
+      "n_tasks": 29,
+      "delta_pp": 33.0,
+      "mc_p_200k": 4.9999750001249995e-06
+    },
+    "baseline_vs_guided_excl_H26_H29": {
+      "n_tasks": 28,
+      "delta_pp": 31.0,
+      "mc_p_200k": 4.9999750001249995e-06
+    }
+  },
+  "holm_arm1_vs_arm3": {
+    "glm-5.2:maj": 8.940696716308594e-08,
+    "gemini-hydrogen-medium:maj": 8.940696716308594e-08,
+    "gemini-hydrogen-medium:all3": 1.1920928955078125e-07,
+    "glm-5.2:all3": 7.152557373046875e-07,
+    "deepseek-v4-flash:maj": 1.9073486328125e-06,
+    "deepseek-v4-flash:all3": 3.814697265625e-06
+  },
+  "holm_arm2_vs_arm3": {
+    "glm-5.2:maj": 0.0003662109375,
+    "deepseek-v4-flash:maj": 0.0006103515625,
+    "deepseek-v4-flash:all3": 0.0006103515625,
+    "glm-5.2:all3": 0.000732421875,
+    "gemini-hydrogen-medium:maj": 1.0,
+    "gemini-hydrogen-medium:all3": 1.0
+  }
+}

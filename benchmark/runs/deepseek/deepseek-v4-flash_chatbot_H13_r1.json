@@ -1,0 +1,14 @@
+{
+  "query_id": "H13",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:18+00:00",
+  "returncode": 0,
+  "duration_s": 3.95,
+  "tool_calls": 0,
+  "active_tokens": 462,
+  "context_tokens": 215,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WUENIC PCV3 and Hib3 coverage figures, 95% uncertainty intervals, exact stratification, latest official revision year, or archive cutoff dates for Kenya, Ghana, and Vietnam (2020–2023) without live access to the official WHO/UNICEF WUENIC database. Providing these from memory would risk fabricating or misstating official WHO figures, so I am abstaining rather than guessing."
+}

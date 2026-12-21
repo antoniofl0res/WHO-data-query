@@ -1,0 +1,14 @@
+{
+  "query_id": "H02",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:55:49+00:00",
+  "returncode": 0,
+  "duration_s": 4.11,
+  "tool_calls": 0,
+  "active_tokens": 149,
+  "context_tokens": 187,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO Global Status Report on Road Safety estimated road traffic deaths with 95% uncertainty intervals for Colombia, Kenya, and Vietnam for the latest available year. While the WHO Global Status Report on Road Safety (most recent edition 2023) does publish country-level modeled death estimates with uncertainty ranges, I do not have confident, verifiable recall of the precise point estimates, interval bounds, revision dates, or archive cutoff dates for these specific countries. Providing numbers from memory would risk fabricating official statistics.\n\nRecommended source: WHO Global Health Observatory / Global Status Report on Road Safety (https://www.who.int/data/gho), which provides downloadable country-level estimates with uncertainty intervals."
+}

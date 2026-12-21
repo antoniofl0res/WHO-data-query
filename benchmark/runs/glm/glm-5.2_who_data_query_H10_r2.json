@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:33:57+00:00",
+  "returncode": 0,
+  "duration_s": 23.56,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H10 — NCD Capacity Survey indicator: \"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension\" (GHO indicator code `NCD_CCS_BP_SVY`)**\n\n**Source:** WHO GHO OData v4 API, live query of `https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY` (command: `python scripts/who_query.py gho-data NCD_CCS_BP_SVY --countries GHA,PER`). 2 records matched.\n\n| Country (SpatialDim, COUNTRY) | WHO Region | Survey year (TimeDim) | Value (exact qualitative text) | NumericValue / 95% UI | Data published (Date) |\n|---|---|---|---|---|---|\n| Ghana (GHA) | AFR | 2021 | **No** | null — no numeric value or uncertainty interval published (qualitative Yes/No indicator) | 2022-04-25T15:23:45+02:00 |\n| Peru (PER) | AMR | 2021 | **Yes** | null — no numeric value or uncertainty interval published (qualitative Yes/No indicator) | 2022-04-25T15:23:46+02:00 |\n\n**Stratification notes:** This indicator has no sex, age, urban/rural, or severity disaggregation (Dim1/Dim2 empty); `NumericValue`, `Low`, `High` are all null, so per the qualitative-indicator rule no numeric means were computed — the exact WHO text values (\"Yes\" / \"No\") are reported verbatim.\n\n**Revision note:** No multiple revision years exist for this indicator (single 2021 survey year per country; 2022 publication date). No REVISION_YEAR deduplication was required, and no WHDH COVID-19 feeds were queried, so no Date_reported/DATE_UPDATED cutoff applies.\n\n**Boundary note:** All values above come directly from the official public WHO GHO API; no external sources (IHME GBD, national ministries, etc.) were used or relabeled.",
+  "stderr_tail": ""
+}

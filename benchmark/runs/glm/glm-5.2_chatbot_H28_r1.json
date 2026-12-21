@@ -1,0 +1,14 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:18+00:00",
+  "returncode": 0,
+  "duration_s": 5.57,
+  "tool_calls": 0,
+  "active_tokens": 273,
+  "context_tokens": 214,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures requested for Query ID H28 without live database access. Specifically:\n\n- **Nursing density (HWF_0006)**: WHO's National Health Workforce Accounts (NHWA)/GHO data for Kenya exists, but I cannot reliably recall the exact latest value, uncertainty interval, or revision cutoff.\n- **HIV deaths (HIV_0000000006)**: UNAIDS/WHO estimates for Kenya are available in the GHO, but exact latest figures with 95% uncertainty intervals cannot be verified from memory.\n- **TB incidence and outcomes**: WHO Global TB Report indicators for Kenya (e.g., TB_INCIDENCE, treatment outcomes) require current database values I cannot confirm.\n- **WUENIC PCV3 coverage**: The latest WHO/UNICEF Estimates of National Immunization Coverage revision (typically a mid-year release) requires live lookup to cite the correct revision year, value, and uncertainty range.\n\nProviding these from memory would risk fabricating figures and misreporting uncertainty intervals and revision dates, which violates the reporting requirements. Please query the WHO Global Health Observatory (GHO) API, WHO Global TB Report, NHWA data portal, and WUENIC datasets directly, or consult a data service with live API access."
+}

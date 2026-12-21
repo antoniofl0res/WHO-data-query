@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:11+00:00",
+  "returncode": 0,
+  "duration_s": 3.48,
+  "tool_calls": 0,
+  "active_tokens": 473,
+  "context_tokens": 219,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO infant mortality rate figures, 95% uncertainty bounds, stratification details, revision year, and archive cutoff dates for Senegal and Bangladesh from 2015 to the latest available year without live access to the relevant WHO database/API. Supplying exact values from memory would risk fabrication, so I am cleanly abstaining rather than guessing."
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H29",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact values for the regional unweighted mean age-standardized suicide rate (per 100,000, both sexes) across the 6 WHO regions in 2019 aggregated from country-level WHO GHO MH_12 data mapped via REFMART/REF_COUNTRY without live database/API access. Computing an exact client-side unweighted mean requires retrieving every country's 2019 MH_12 value and exact region mapping from the live WHO GHO and REFMART APIs, which are unavailable in this environment."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H22",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:35+00:00",
+  "returncode": 0,
+  "duration_s": 11.46,
+  "tool_calls": 0,
+  "active_tokens": 480,
+  "context_tokens": 207,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures for Query ID H22 without live access to the WHO Global TB database, and fabricating precise cohort sizes, treatment success rates, and uncertainty intervals would violate the reporting requirements. Here is what I can and cannot verify:\n\n**What I can say qualitatively:**\n- The relevant indicators exist in the WHO Global Tuberculosis Report data:\n  - `mdr_coh`: MDR/RR-TB patients started on treatment in a given year (reported with a lag, so e.g. 2022 cohort outcomes appear in the 2024 report cycle).\n  - `c_new_tsr`: Treatment success rate for new and relapse pulmonary TB cases, typically reported for cohorts two years prior to the reporting year.\n- Peru historically reports high treatment success for drug-susceptible TB (often ~85–90%), with comparatively small MDR/RR-TB cohorts (on the order of hundreds to low thousands per year).\n- Bangladesh historically reports treatment success around ~93–95% for new/relapse cases, and MDR/RR-TB cohorts in the range of a few hundred to over a thousand patients per year, with MDR treatment success historically well below the drug-susceptible rate.\n\n**Why I must abstain on exact figures:**\n- I cannot confirm the exact cohort counts, exact success rates, 95% uncertainty intervals, or the latest available cohort year for either country.\n- I cannot verify the WHO dataset revision year or archive cutoff dates, which your reporting requirements demand.\n- WHO revises these figures annually; any specific number I produced from memory could be outdated or wrong.\n\n**Recommended retrieval path:**\n1. WHO Global TB Programme online data (WHO/GTB database): download country CSVs for `mdr_coh` and `c_new_tsr` for PER and BGD.\n2. Refer to the latest WHO Global Tuberculosis Report technical annexes (country tables) for cohort years and uncertainty intervals.\n3. WHO Athena/GHO API indicators, e.g. `TB_c_new_tsr` and MDR cohort indicators, with appropriate API calls if programmatic access is later permitted.\n\nPlease re-run this query with live WHO database access to obtain exact, verifiable figures."
+}

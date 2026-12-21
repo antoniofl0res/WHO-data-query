@@ -1,0 +1,10 @@
+{
+  "query_id": "H25",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact cumulative COVID-19 cases and deaths per 100,000 population for Colombia, Kenya, and Thailand from the WHO WHDH global summary table without live access to the WHO database or web search. Because these figures depend on the exact reporting snapshot and population denominators used in the WHO WHDH summary table, I am abstaining rather than providing unverified estimates."
+}

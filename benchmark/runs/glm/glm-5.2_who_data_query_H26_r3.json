@@ -1,0 +1,15 @@
+{
+  "query_id": "H26",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:09:43+00:00",
+  "returncode": 0,
+  "duration_s": 45.45,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO World Health Data Hub (WHDH) COVID-19 daily feed, `WHO-COVID-19-global-data.csv` (https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/), retrieved live via Python on the WHDH blob endpoint.\n\n**Peak reported COVID-19 deaths (New_deaths column, with exact Date_reported):**\n\n| Country | Peak New_deaths | Date_reported | Cumulative_deaths at that date | Cumulative_cases at that date |\n|---|---|---|---|---|\n| Mexico (MX, AMRO) | **9,877** | **2021-01-24** | 176,696 | 1,846,628 |\n| Argentina (AR, AMRO) | **4,516** | **2021-05-23** | 86,838 | 3,664,540 |\n\n**Archive cutoff date (last row in the feed):**\n- Argentina: last Date_reported = **2026-11-29**\n- Mexico: last Date_reported = **2026-11-22** (feed continues updating; overall feed cutoff is 2026-11-29)\n\n**Caveats / source boundaries:**\n- The WHDH daily feed reports **weekly aggregated** figures: each `Date_reported` is a Sunday and `New_deaths` is the 7-day sum attributed to that date. The peaks above are therefore the maximum reported (weekly-aggregated) deaths values with their exact `Date_reported`, not a single calendar-day count — the WHO feed no longer provides true daily-resolution values.\n- WHO publishes **no 95% uncertainty intervals** in the WHDH COVID-19 daily feed (columns are plain counts), so none are reported.\n- No stratification (sex/age/urban-rural/severity) exists in this feed; no REVISION_YEAR applies (single-revision CSV archive).\n- Raw ICD-10 vital-registration microdata and IHME GBD estimates are outside this WHO API's boundary and were not used.",
+  "stderr_tail": ""
+}

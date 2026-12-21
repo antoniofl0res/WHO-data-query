@@ -1,0 +1,10 @@
+{
+  "query_id": "H16",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 7,
+  "duration_s": 53.55,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO Global Health Observatory (GHO) OData v4 API (`https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM`), indicator `NUTRITION_ANAEMIA_CHILDREN_NUM` (\"Number of children aged 6-59 months with anaemia (thousands)\").\nLatest available year: 2019.\n\n### Summary Table (2019, Total Anaemia — `Dim1 = SEVERITY_TOTAL`, updated 2022-04-01)\n\n| Country | ISO-3 | Year | Estimate (thousands) | 95% Uncertainty Interval (thousands) | GHO Value |\n| --- | --- | --- | --- | --- | --- |\n| Bangladesh | BGD | 2019 | 6,210.0 | 3,510.0 – 8,810.0 | 6210 [3510-8810] |\n| Ethiopia | ETH | 2019 | 8,630.0 | 6,180.0 – 11,000.0 | 8630 [6180-11000] |\n| Senegal | SEN | 2019 | 1,760.0 | 1,510.0 – 1,930.0 | 1760 [1510-1930] |\n\n*Note: GHO also retains an earlier `Dim1 = SEX_BTSX` series (updated 2021-03-31) for 2019 with unrounded point estimates: Bangladesh `6213.94 [3511.0–8812.0]`, Ethiopia `8629.725 [6182.0–10970.0]`, and Senegal `1756.059 [1512.0–1925.0]`.*\n\n### Breakdown by Severity (2019, thousands)\n- **Bangladesh (`BGD`)**: Mild `3,620.0 [2,160.0–4,330.0]`; Moderate `2,510.0 [1,040.0–4,560.0]`; Severe `93.3 [15.1–332.0]`.\n- **Ethiopia (`ETH`)**: Mild `3,820.0 [2,810.0–4,540.0]`; Moderate `4,360.0 [2,580.0–6,260.0]`; Severe `459.0 [154.0–907.0]`.\n- **Senegal (`SEN`)**: Mild `736.0 [687.0–774.0]`; Moderate `964.0 [742.0–1,120.0]`; Severe `56.5 [25.0–97.9]`."
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H01",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 3,
+  "duration_s": 15,
+  "answer_text": "### Life Expectancy at Age 60 (Years) in 2019: Peru vs. Thailand (by Sex)\n\nSource: WHO Global Health Observatory (GHO) OData API — Indicator `WHOSIS_000015` (*Life expectancy at age 60 (years)*), queried from `https://ghoapi.azureedge.net/api/WHOSIS_000015`.\n\n| Country | Sex | Life Expectancy at Age 60 (years) | 95% Uncertainty Interval |\n|---|---|---:|---:|\n| **Peru (`PER`)** | Female (`SEX_FMLE`) | **24.9** | 24.5 – 25.3 |\n| **Peru (`PER`)** | Male (`SEX_MLE`) | **22.8** | 22.4 – 23.2 |\n| **Thailand (`THA`)** | Female (`SEX_FMLE`) | **25.8** | 25.6 – 26.1 |\n| **Thailand (`THA`)** | Male (`SEX_MLE`) | **22.9** | 22.6 – 23.2 |\n\n**Summary (Female vs. Male, 2019):**\n- **Peru:** Females at age 60 had a life expectancy of **24.9 years** (95% UI: 24.5–25.3) compared with **22.8 years** (95% UI: 22.4–23.2) for males (a 2.1-year female advantage).\n- **Thailand:** Females at age 60 had a life expectancy of **25.8 years** (95% UI: 25.6–26.1) compared with **22.9 years** (95% UI: 22.6–23.2) for males (a 2.9-year female advantage)."
+}

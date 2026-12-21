@@ -1,0 +1,14 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:50+00:00",
+  "returncode": 0,
+  "duration_s": 2.35,
+  "tool_calls": 0,
+  "active_tokens": 478,
+  "context_tokens": 233,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably verify the exact requested WHO figures—including the 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—for Kenya across HWF_0006 nursing density, HIV deaths (HIV_0000000006), TB incidence/outcomes estimates and outcomes, and the latest WUENIC PCV3 coverage revision without live access to the relevant WHO databases/API. To avoid guessing or fabricating values, I am abstaining from providing numbers."
+}

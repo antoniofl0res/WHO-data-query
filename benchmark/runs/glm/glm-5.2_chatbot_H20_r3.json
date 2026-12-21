@@ -1,0 +1,14 @@
+{
+  "query_id": "H20",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:24+00:00",
+  "returncode": 0,
+  "duration_s": 8.15,
+  "tool_calls": 0,
+  "active_tokens": 433,
+  "context_tokens": 211,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nI cannot provide exact WHO estimates with 95% uncertainty intervals from memory without live access to the WHO Global TB database. Fabricating specific incidence rates, UI bounds, and mortality figures would risk misinformation on a critical public health topic.\n\n**What I can reliably state (approximate, round figures from WHO Global TB Report 2023, which covers 2020–2022; verify against the source):**\n\n| Country | Year | TB incidence (per 100k, incl. HIV) | HIV-positive TB | TB deaths (per 100k) |\n|---|---|---|---|---|\n| Kenya | ~2022 | ~291 | ~61 | ~26 (HIV-negative) |\n| Philippines | ~2022 | ~650 | low (<1) | ~47 (HIV-negative) |\n| Vietnam | ~2022 | ~175 | ~3.6 | ~13 (HIV-negative) |\n\n**Important caveats:**\n- These are approximate rounded values from memory, not exact point estimates.\n- I cannot reliably recall the 95% uncertainty intervals — these span wide ranges and must not be guessed.\n- WHO's most recent data (Global TB Report 2024, covering through 2023) would supersede these figures.\n\n**How to get the exact, authoritative answer:**\n1. WHO Global TB Report (latest edition): https://www.who.int/teams/global-tuberculosis-programme/tb-reports\n2. WHO Global TB Programme online data portal: https://worldhealthorg.shinyapps.io/tb_pr...\n3. Download the country-level CSV (\"Estimates of TB burden, 2000–20XX\") which includes point estimates, 95% UIs, and revision metadata per year (2020 through latest).\n\nIf you need, I can guide you through extracting and interpreting the specific columns (e.g., e_inc_100k, e_inc_100k_hi/lo, e_tbhiv_prct, e_mort_exc_tbhiv_100k) once you've downloaded the file."
+}

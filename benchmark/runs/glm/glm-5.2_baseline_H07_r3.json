@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:39:41+00:00",
+  "returncode": 0,
+  "duration_s": 61.83,
+  "tool_calls": 11,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global Health Observatory (GHO) OData API, indicator `HWF_0006` – \"Nursing and midwifery personnel (per 10,000)\" (National Health Workforce Accounts/SRHR-aligned density, per 10,000 population). Retrieved live from `https://ghoapi.azureedge.net/api/HWF_0006` (query run on the current date; no Date_reported/REVISION_YEAR fields exist in this GHO feed — GHO rows carry only TimeDim/TimeDimensionEnd, and no REVISION_YEAR stratification was present, so the latest TimeDim per country was used).\n\n**Latest available year per SEAR country (nursing and midwifery personnel density per 10,000 population):**\n\n| Country (SpatialDim) | Year | Value (per 10,000) | 95% uncertainty interval |\n|---|---|---|---|\n| Bangladesh (BGD) | 2023 | 6.64 | Not published |\n| Bhutan (BTN) | 2022 | 20.52 | Not published |\n| India (IND) | 2024 | 27.15 | Not published |\n| Indonesia (IDN) | 2024 | 33.0 | Not published |\n| Maldives (MDV) | 2021 | 59.63 | Not published |\n| Myanmar (MMR) | 2022 | 2.05 | Not published |\n| Nepal (NPL) | 2024 | 41.62 | Not published |\n| Sri Lanka (LKA) | 2023 | 22.58 | Not published |\n| Thailand (THA) | 2023 | 35.72 | Not published |\n| Timor-Leste (TLS) | 2023 | 15.17 | Not published |\n| DPR Korea (PRK) | 2024 | 44.46 | Not published |\n| SEAR (regional aggregate, SpatialDim=SEAR) | 2024 | 25.3 | Not published |\n\n**Notes on data boundaries and method:**\n- All values above are exact `NumericValue` fields returned by the GHO API; `Low`/`HighValue` fields were `null` for every row — WHO does not publish 95% uncertainty intervals for this indicator, so they are reported as \"Not published\" rather than imputed.\n- No sex/age/urban-rural/qualitative stratification exists for this indicator (Dim1 = None for all rows), so no stratification was lost.\n- No REVISION_YEAR field exists in this GHO feed; deduplication was done on the latest TimeDim per country, and each country's latest revision year is stated in the Year column.\n- Indicator HRH_33 (density per 1,000) also exists; the request specified per 10,000, so HWF_0006 was used.\n- No WHDH COVID-19 feed was needed for this request.",
+  "stderr_tail": ""
+}

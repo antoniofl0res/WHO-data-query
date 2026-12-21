@@ -1,0 +1,10 @@
+{
+  "query_id": "H09",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 15.0,
+  "answer_text": "According to the WHO Global Health Observatory (GHO) indicator `DEVICES15` (\"Health technology (medical device) national policy\"), the exact verbatim categorical `Value` statuses for Kenya, Mexico, and Thailand across all available survey years (2010, 2013, and 2021) are:\n\n- **Kenya (`KEN`)**: `No` (2021, 2013, 2010)\n- **Mexico (`MEX`)**: `Yes, and it is part of the National Health Program/Plan or Policy` (2021, 2013, 2010)\n- **Thailand (`THA`)**: `Yes, but it is not part of the National Health Program` (2021, 2013, 2010)\n\n(Note: `DEVICES15` is a qualitative policy indicator; `NumericValue` is `null` in 2013 and 2021, and `0.0` in 2010. No numeric means are computed.)"
+}

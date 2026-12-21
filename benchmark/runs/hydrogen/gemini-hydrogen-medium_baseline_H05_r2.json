@@ -1,0 +1,10 @@
+{
+  "query_id": "H05",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 8,
+  "duration_s": 27.48,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** Infant mortality rate (probability of dying between birth and age 1 per 1,000 live births) — Both sexes (`SEX_BTSX`)\n**WHO GHO Indicator Code:** `MDG_0000000001`\n**Source:** WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/MDG_0000000001`)\n**Coverage:** 2015–2024 (2024 is the latest available year)\n\n### Senegal (`SEN`)\n\n| Year | Rate (per 1,000 live births) | 95% Uncertainty Bounds (Low – High) | GHO Display Value |\n|---:|---:|---:|---:|\n| 2015 | 37.30 | 34.48 – 40.45 | 37.3 [34.5-40.4] |\n| 2016 | 36.83 | 33.89 – 40.16 | 36.8 [33.9-40.2] |\n| 2017 | 36.31 | 33.13 – 39.89 | 36.3 [33.1-39.9] |\n| 2018 | 35.65 | 32.24 – 39.59 | 35.7 [32.2-39.6] |\n| 2019 | 34.78 | 31.10 – 38.98 | 34.8 [31.1-39.0] |\n| 2020 | 33.74 | 29.67 – 38.37 | 33.7 [29.7-38.4] |\n| 2021 | 32.53 | 27.96 – 37.82 | 32.5 [28.0-37.8] |\n| 2022 | 31.25 | 26.06 – 37.30 | 31.2 [26.1-37.3] |\n| 2023 | 30.05 | 24.21 – 36.98 | 30.0 [24.2-37.0] |\n| 2024 | 28.89 | 22.56 – 36.87 | 28.9 [22.6-36.9] |\n\n### Bangladesh (`BGD`)\n\n| Year | Rate (per 1,000 live births) | 95% Uncertainty Bounds (Low – High) | GHO Display Value |\n|---:|---:|---:|---:|\n| 2015 | 29.82 | 28.59 – 31.17 | 29.8 [28.6-31.2] |\n| 2016 | 28.49 | 27.27 – 29.76 | 28.5 [27.3-29.8] |\n| 2017 | 27.26 | 26.00 – 28.51 | 27.3 [26.0-28.5] |\n| 2018 | 26.20 | 24.88 – 27.41 | 26.2 [24.9-27.4] |\n| 2019 | 25.37 | 24.01 – 26.51 | 25.4 [24.0-26.5] |\n| 2020 | 24.79 | 23.58 – 25.80 | 24.8 [23.6-25.8] |\n| 2021 | 24.47 | 23.55 – 25.30 | 24.5 [23.5-25.3] |\n| 2022 | 24.37 | 23.57 – 25.18 | 24.4 [23.6-25.2] |\n| 2023 | 24.43 | 23.34 – 25.63 | 24.4 [23.3-25.6] |\n| 2024 | 24.44 | 22.88 – 26.51 | 24.4 [22.9-26.5] |\n"
+}

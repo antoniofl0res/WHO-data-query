@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:04+00:00",
+  "returncode": 0,
+  "duration_s": 5.69,
+  "tool_calls": 0,
+  "active_tokens": 374,
+  "context_tokens": 194,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO figures you are requesting for catastrophic health expenditure (SDG indicator 3.8.2, >10% of household income/consumption) in Colombia, Peru, and Vietnam without live access to the WHO Global Health Observatory or the WHO Global Health Expenditure database.\n\n**Why I must abstain:**\n- Exact point estimates, 95% uncertainty intervals, revision years, and archive cutoff dates for this indicator require querying the current WHO GHO API, which I cannot do.\n- Catastrophic expenditure figures are updated as new household survey data (e.g., national household budget/expenditure surveys) are incorporated; values I might recall from training data could be outdated, misattributed to the wrong survey year, or lack correct stratification details, and I cannot verify them.\n\n**What I can offer (general, non-authoritative guidance):**\n- The relevant WHO indicator is **SDG 3.8.2**: \"Proportion of population with catastrophic health spending (>10% of household budget)\" — actually reported as both FINPROTECTION_CATA_TOT_10_POP and the SDG indicator.\n- It is typically stratified by place of residence (total/urban/rural) and derived from household budget or expenditure surveys.\n- The best source is the **WHO Global Health Observatory (GHO)**, indicator code `FINPROTECTION_CATA_TOT_10_POP`, and the underlying WHO global financial protection database (compiled with the World Bank).\n\n**Recommended next step:** Query the GHO API directly (e.g., `https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP`) filtering for `SpatialDim` = COL, PER, VNM to obtain authoritative, current figures with revision metadata."
+}

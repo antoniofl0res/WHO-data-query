@@ -1,0 +1,14 @@
+{
+  "query_id": "H27",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:37:02+00:00",
+  "returncode": 0,
+  "duration_s": 19.86,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H27 — COVID-19 booster uptake (PERSONS_BOOSTER_ADD_DOSE_PER100), Peru and Vietnam**\n\nSource: WHO World Health Data Hub (WHDH) COVID-19 vaccination feed, `https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv` (DATA_SOURCE = REPORTING; no stratification by sex/age/residence is published in this feed).\n\n| Country | ISO3 | WHO Region | DATE_UPDATED (archive cutoff) | PERSONS_BOOSTER_ADD_DOSE (persons) | PERSONS_BOOSTER_ADD_DOSE_PER100 |\n|---|---|---|---|---|---|\n| Peru | PER | AMRO | **2023-12-29** | 22,245,062 | **67.0** |\n| Viet Nam | VNM | WPRO | **2023-06-30** | 57,975,220 | **60.0** |\n\nNotes and boundaries:\n- Values are per 100 population; WHO publishes no 95% uncertainty intervals for this feed (none exist in the data).\n- This feed is a frozen historical archive: per WHO's August 2023 shift away from mandatory reporting, booster values reflect country-reported data as of the DATE_UPDATED cutoff shown above and should not be treated as real-time surveillance.\n- No revision-year dimension exists in this feed, so no REVISION_YEAR deduplication applies.\n- Verified rows retrieved live via the WHDH blob feed; no external (non-WHO) data were used.",
+  "stderr_tail": ""
+}

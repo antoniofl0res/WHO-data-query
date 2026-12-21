@@ -1,0 +1,13 @@
+{
+  "query_id": "H13",
+  "arm": "baseline",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T20:19:14+00:00",
+  "returncode": 1,
+  "duration_s": 55.88,
+  "tool_calls": 17,
+  "status": "answered",
+  "answer_text": "← exit_code: 0\n--- stdout ---\n<string>:1: SyntaxWarning: invalid escape sequence '\\$'\n[\n {\n  \"IndicatorCode\": \"EMFLIMITPOWERDENSITY\",\n  \"IndicatorName\": \"Power density (W/m^2)\",\n  \"Language\": \"EN\"\n },\n {\n  \"IndicatorCode\": \"EMFSAR\",\n  \"IndicatorName\": \"Specific absorption rate (SAR) (W/kg)\",\n  \"Langua...",
+  "stderr_tail": "API error 400: 400: {\"error\":{\"message\":\"This model's maximum context length is 1048576 tokens. However, you requested 1120670 tokens (1104670 in the messages, 16000 in the completion). Please reduce the length of the messages or completion. (request_id: ef7e6362-9e66-4921-ba4e-2ac1ca6bcb91)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}\n"
+}

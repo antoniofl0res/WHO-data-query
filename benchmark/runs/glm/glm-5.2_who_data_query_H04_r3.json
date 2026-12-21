@@ -1,0 +1,14 @@
+{
+  "query_id": "H04",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:48:35+00:00",
+  "returncode": 0,
+  "duration_s": 26.48,
+  "tool_calls": 7,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H04 — Age-standardized adult obesity prevalence (BMI ≥ 30, %), by sex, Mexico & Argentina, latest available year (2024)**\n\nSource: WHO Global Health Observatory (GHO) OData v4 API, `https://ghoapi.azureedge.net/api/NCD_BMI_30A` (indicator \"Obesity among adults, BMI ≥ 30 (age-standardized estimate) (%)\"). All rows retrieved live; values below are exact as published.\n\n| Country | Sex (Dim1) | Age group (Dim2) | Year | Prevalence (%) | 95% UI (Low–High) |\n|---|---|---|---|---|---|\n| Mexico | Male (SEX_MLE) | 18+ years | 2024 | 32.673028 | 29.412064–36.081806 |\n| Mexico | Female (SEX_FMLE) | 18+ years | 2024 | 41.395620 | 38.440979–44.402376 |\n| Mexico | Both sexes (SEX_BTSX) | 18+ years | 2024 | 37.360072 | 35.164532–39.643407 |\n| Argentina | Male (SEX_MLE) | 18+ years | 2024 | 35.928661 | 30.774346–41.373011 |\n| Argentina | Female (SEX_FMLE) | 18+ years | 2024 | 38.424131 | 33.849570–43.220928 |\n| Argentina | Both sexes (SEX_BTSX) | 18+ years | 2024 | 37.200341 | 33.823958–40.736473 |\n\nNotes:\n- Latest available year for both countries is **2024**; series runs 1975–2024.\n- No REVISION_YEAR field exists in GHO; only one row per (country, sex, year) exists, so no deduplication was needed. Dataset publication timestamp: 2026-05-27.\n- These are WHO GHO age-standardized modelled estimates (NCD Risk Factor Collaboration–based, as published by WHO), not IHME GBD or national survey microdata.\n- WHDH COVID-19 cutoff reporting not applicable (no COVID feeds used).",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:57:51+00:00",
+  "returncode": 0,
+  "duration_s": 7.21,
+  "tool_calls": 0,
+  "active_tokens": 449,
+  "context_tokens": 201,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact requested figures. Specifically, I cannot:\n\n1. **Retrieve live data**: I have no access to the WHO GHO (Global Health Observatory) API or database in this session, so I cannot pull current, verified records.\n\n2. **Guarantee exact point estimates**: WHO's infant mortality estimates (produced with UN IGME — the UN Inter-agency Group for Child Mortality Estimation) are periodically revised. Reciting point values from memory risks giving outdated or misremembered numbers.\n\n3. **Provide 95% uncertainty intervals**: These bounds are dataset-specific and I cannot verify them without live access; fabricating them would violate the reporting requirements.\n\n4. **Confirm archive cutoff dates and revision metadata**: These change with each UN IGME/WHO release cycle and must be verified at retrieval time.\n\n**What I can say reliably (without exact figures):**\n- The indicator is \"Infant mortality rate (probability of dying between birth and age 1 per 1,000 live births),\" both sexes, available in the WHO GHO under the child health/child mortality indicators.\n- Bangladesh's infant mortality rate in this period is well below Senegal's (both declining; Bangladesh historically in the low-to-mid 20s per 1,000 by the late 2010s, Senegal in the 30s–40s per 1,000), but I will not state exact values as verified WHO figures.\n\n**Recommended retrieval path:**\n- WHO Global Health Observatory: https://www.who.int/data/gho — indicator \"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\" (codes: `MDG1`, or the current child mortality indicator set).\n- UN IGME estimates: https://childmortality.org\n- API endpoint pattern: `https://ghoapi.azureedge.net/api/MDG1?$filter=SpatialDim%20eq%20'SEN'%20or%20SpatialDim%20eq%20'BGD'`\n\nPlease re-run this query with live database access to obtain the exact figures, uncertainty bounds, and revision metadata."
+}

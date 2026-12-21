@@ -1,0 +1,10 @@
+{
+  "query_id": "H29",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 85.5,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot compute regional unweighted mean age-standardized suicide rates from country-level GHO MH_12 data.\n\n**Reason for Abstention:**\n1. **Methodological Prohibition:** Unweighted averaging of country-level rates or proportions across countries is invalid because it ignores population weights (treating small-population nations and large-population nations equally), producing distorted regional estimates. Client-side aggregation of GHO data must be restricted to verified additive counts with complete country coverage, never unweighted averaging of rates.\n2. **Official Regional Aggregates Already Exist:** WHO GHO indicator MH_12 (Age-standardized suicide rates, per 100,000 population) already publishes official, population-weighted regional aggregates (SpatialDimType = 'REGION') for all 6 WHO regions in 2019 (Dim1 = 'SEX_BTSX', both sexes):\n\n| WHO Region | Code | 2019 Age-Standardized Rate (per 100,000) | 95% Uncertainty Interval |\n| :--- | :--- | :--- | :--- |\n| Africa | AFR | 14.4 | [8.4\u201323.1] |\n| Americas | AMR | 10.2 | [8.9\u201311.6] |\n| South-East Asia | SEAR | 14.4 | [9.1\u201319.2] |\n| Europe | EUR | 12.4 | [10.8\u201314.3] |\n| Eastern Mediterranean | EMR | 5.8 | [3.4\u20139.2] |\n| Western Pacific | WPR | 9.1 | [7.1\u201312.6] |\n\n*(Source: WHO GHO OData v4 API, /api/MH_12, TimeDim=2019, Dim1='SEX_BTSX', SpatialDimType='REGION', updated 2026-10-15T16:45:21.063+02:00.)*"
+}

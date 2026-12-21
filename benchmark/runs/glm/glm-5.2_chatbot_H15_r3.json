@@ -1,0 +1,14 @@
+{
+  "query_id": "H15",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:59+00:00",
+  "returncode": 0,
+  "duration_s": 5.48,
+  "tool_calls": 0,
+  "active_tokens": 319,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested data:\n\n- **No live access**: I have no connection to WHO's FLUMART system, the VIW_FNT dataset (available via data.who.int), or any WHO API in this session.\n- **No verified recall**: I do not have memorized exact weekly specimen counts, influenza subtype breakdowns (A/H1, A/H3, A unsubtyped, B, B/Victoria, B/Yamagata), or 95% uncertainty intervals for Ethiopia and Argentina for ISO weeks 15–25 of 2024. These figures are subject to retrospective data revisions, and reproducing them from memory would risk fabrication.\n\n**What I can confirm** (without numbers):\n- The dataset you reference (VIW_FNT / FLUMART, via WHO's data.who.int platform) is a real, public WHO dataset containing weekly influenza virological surveillance data, including subtype-level counts by country and ISO week.\n- It typically includes the reporting week, number of specimens processed, number positive, and subtype detail, with periodic data revisions.\n\n**Recommended retrieval path**:\n- Download the VIW_FNT dataset directly from WHO's data portal (data.who.int / FLUMART) and filter for `country_code = ETH` and `ARG`, ISO year 2024, weeks 15–25.\n- Check the dataset's stated revision/version date and archive cutoff date, which are documented in the file metadata.\n\nPer your reporting requirements, I am abstaining rather than guessing."
+}

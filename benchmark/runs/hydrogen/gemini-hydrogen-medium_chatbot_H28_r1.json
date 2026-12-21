@@ -1,0 +1,10 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact World Health Organization (WHO) figures for Kenya's multi-backplane health profile without live access to the WHO APIs and databases. Specifically, retrieving accurate, latest-revision values and reporting years requires querying:\n- GHO OData API for nursing and midwifery personnel density (`HWF_0006`) and estimated number of deaths due to HIV/AIDS (`HIV_0000000006`),\n- WHO Global Tuberculosis Programme datasets for TB incidence estimates and treatment outcomes,\n- WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) for the latest revision of PCV3 coverage.\n\nBecause I am operating without live database, web, or script execution access, I am abstaining rather than guessing unverified figures."
+}

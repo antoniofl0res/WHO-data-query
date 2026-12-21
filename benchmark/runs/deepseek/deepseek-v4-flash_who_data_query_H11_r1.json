@@ -1,0 +1,13 @@
+{
+  "query_id": "H11",
+  "arm": "who_data_query",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T21:43:45+00:00",
+  "returncode": 0,
+  "duration_s": 87.95,
+  "tool_calls": 33,
+  "status": "max_iterations",
+  "answer_text": "",
+  "stderr_tail": ""
+}

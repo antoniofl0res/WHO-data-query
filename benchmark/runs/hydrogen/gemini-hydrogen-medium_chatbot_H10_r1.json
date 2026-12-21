@@ -1,0 +1,10 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot verify the exact qualitative WHO Noncommunicable Disease Country Capacity Survey (NCD CCS) indicator values for a recent national adult risk-factor survey covering raised blood pressure/hypertension in Ghana and Peru without live access to the WHO Global Health Observatory (GHO) / NCD CCS database. Specifically, I cannot confirm the exact indicator status (e.g., Yes/No/Not reported), the exact survey round/year, or the specific national survey details recorded by WHO for each country."
+}

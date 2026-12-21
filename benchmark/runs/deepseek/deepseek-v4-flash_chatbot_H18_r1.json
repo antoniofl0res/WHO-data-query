@@ -1,0 +1,14 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:20+00:00",
+  "returncode": 0,
+  "duration_s": 2.67,
+  "tool_calls": 0,
+  "active_tokens": 485,
+  "context_tokens": 224,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the requested country-level NTD/V_FACT_WHO_REGISTRY values for dracunculiasis (DRA) and trachoma (TRA) in the WHO African Region without live database/API access. This includes exact elimination/certification status, stratification, revision year, archive cutoff dates, and any associated uncertainty intervals. Providing those figures from memory would risk fabrication, so I am cleanly abstaining."
+}

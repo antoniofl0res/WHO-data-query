@@ -1,0 +1,10 @@
+{
+  "query_id": "H05",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO Global Health Observatory (GHO) / UN IGME figures and 95% uncertainty intervals for the infant mortality rate (per 1,000 live births, both sexes) in Senegal and Bangladesh from 2015 to the latest available year without live database or web access. Providing exact annual estimates and 95% uncertainty bounds from memory would risk fabricating or misstating official statistics."
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H24",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 17.469,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nOfficial WHO Global TB Programme data dictionary definitions (retrieved from https://extranet.who.int/tme/generateCSV.asp?ds=dictionary, 698 rows):\n\n| variable_name | dataset | code_list | definition |\n| --- | --- | --- | --- |\n| e_inc_tbhiv_100k | Estimates | (empty) | Estimated incidence of TB cases who are HIV-positive per 100 000 population |\n| \budget_cpp_mdr | Budget | (empty) | Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars) |\n\nRelated uncertainty bound variables for e_inc_tbhiv_100k in the Estimates dataset:\n- e_inc_tbhiv_100k_lo: Estimated incidence of TB cases who are HIV-positive per 100 000 population, low bound\n- e_inc_tbhiv_100k_hi: Estimated incidence of TB cases who are HIV-positive per 100 000 population, high bound"
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H27",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 25.0,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nCOVID-19 booster uptake (`PERSONS_BOOSTER_ADD_DOSE_PER100`) from the official WHO WHDH vaccination feed (`https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv`):\n\n- **Peru (PER)**\n  - `PERSONS_BOOSTER_ADD_DOSE_PER100`: **67.0** (67.0 per 100 population)\n  - `PERSONS_BOOSTER_ADD_DOSE`: 22,245,062 (`2.2245062E7`)\n  - `DATE_UPDATED` cutoff: **2023-12-29**\n  - Additional context: `WHO_REGION` = AMRO, `DATA_SOURCE` = REPORTING, `PERSONS_VACCINATED_1PLUS_DOSE_PER100` = 93.0, `PERSONS_LAST_DOSE_PER100` = 87.0\n\n- **Viet Nam / Vietnam (VNM)**\n  - `PERSONS_BOOSTER_ADD_DOSE_PER100`: **60.0** (60.0 per 100 population)\n  - `PERSONS_BOOSTER_ADD_DOSE`: 57,975,220 (`5.797522E7`)\n  - `DATE_UPDATED` cutoff: **2023-06-30**\n  - Additional context: `WHO_REGION` = WPRO, `DATA_SOURCE` = REPORTING, `PERSONS_VACCINATED_1PLUS_DOSE_PER100` = 93.0, `PERSONS_LAST_DOSE_PER100` = 88.0"
+}

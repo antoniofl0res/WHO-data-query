@@ -1,0 +1,14 @@
+{
+  "query_id": "H22",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:52+00:00",
+  "returncode": 0,
+  "duration_s": 4.19,
+  "tool_calls": 0,
+  "active_tokens": 210,
+  "context_tokens": 207,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures reliably. I have no live access to the WHO Global TB database, and while I have general familiarity with WHO TB report structures, I cannot verify exact cohort values (mdr_coh) or treatment success rates (c_new_tsr) with their 95% uncertainty intervals, stratification details, revision years, and archive cutoff dates for Peru and Bangladesh from 2019 onward without consulting the current database.\n\nProviding numbers from memory would risk fabricating figures, which is unacceptable for epidemiological reporting.\n\n**Recommended retrieval path:**\n- WHO Global Tuberculosis Report data portal: https://www.who.int/teams/global-tuberculosis-programme/data (includes downloadable CSVs and the WHO TB database)\n- The online \"Explore the data\" tool allows filtering by country, indicator, and year\n- Check the dataset version/revision date noted in the file metadata\n\nIf you retrieve the raw data, I'm happy to help interpret, compare, or format the results."
+}

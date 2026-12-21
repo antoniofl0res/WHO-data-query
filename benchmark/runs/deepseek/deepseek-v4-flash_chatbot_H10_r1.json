@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:17+00:00",
+  "returncode": 0,
+  "duration_s": 5.89,
+  "tool_calls": 0,
+  "active_tokens": 489,
+  "context_tokens": 208,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably verify the exact WHO NCD Country Capacity Survey (CCS) qualitative indicator responses for Ghana and Peru—including the exact indicator wording, country response values, revision year, and archive cutoff dates—without live access to the official WHO NCD CCS dataset/API. Because this request requires exact WHO-source verification and the requested values cannot be confirmed from official public WHO data in this offline setting, I abstain rather than guess or fabricate. No 95% uncertainty interval applies to a qualitative CCS indicator."
+}

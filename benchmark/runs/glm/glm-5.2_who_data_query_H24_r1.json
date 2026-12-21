@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:21:50+00:00",
+  "returncode": 0,
+  "duration_s": 16.83,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H24 — Official WHO Global TB Programme dictionary definitions** (source: WHO Global TB Extranet live CSV API, `https://extranet.who.int/tme/generateCSV.asp?ds=dictionary`, dataset \"dictionary\", fetched live just now; 698 variables matched in the dataset).\n\n| variable_name | dataset | definition (exact WHO text) |\n|---|---|---|\n| `e_inc_tbhiv_100k` | Estimates | Estimated incidence of TB cases who are HIV-positive per 100 000 population |\n| `budget_cpp_mdr` | Budget | Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars) |\n\nNotes:\n- `code_list` is empty for both variables (no code list / no sex/age/urban–rural stratification; these are national annual estimates and budget variables).\n- Dictionary entries carry no numeric values or uncertainty intervals themselves; the definitions above are the exact qualitative dictionary text retrieved verbatim from the official WHO API. (Numeric values with 95% uncertainty intervals for `e_inc_tbhiv_100k` are published in the `estimates` dataset, and `budget_cpp_mdr` values in the `budget` dataset, if a follow-up country/year query is desired.)\n- No revision-year columns apply to the dictionary dataset; both entries were taken from the single current live dictionary.\n- Not applicable here: WHDH COVID-19 cutoff dates (no WHDH feeds used). No external (non-WHO) data used.",
+  "stderr_tail": ""
+}

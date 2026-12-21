@@ -1,0 +1,10 @@
+{
+  "query_id": "H26",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 15,
+  "answer_text": "From the WHO World Health Data Hub (WHDH) COVID-19 daily/global CSV feed (`WHO-COVID-19-global-data.csv` at `https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv`, 86,640 rows total):\n\n### Archive Cutoff Date\n- **Maximum `Date_reported` in feed:** `2026-11-29` (both globally across all records and for Mexico and Argentina individually).\n\n### Peak `New_deaths` by Country\n| Country | `Country_code` | Peak `New_deaths` | Exact `Date_reported` | `Cumulative_deaths` on peak date | `New_cases` on peak date |\n| :--- | :--- | ---: | :--- | ---: | ---: |\n| **Mexico** | `MX` | **9,877** | **`2021-01-24`** | 176,696 | 104,374 |\n| **Argentina** | `AR` | **4,516** | **`2021-05-23`** | 86,838 | 234,660 |\n\n*(Note: The WHDH `WHO-COVID-19-global-data.csv` feed contains 361 reporting dates per country for both Mexico and Argentina through `2026-11-29`.)*"
+}

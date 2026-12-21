@@ -1,0 +1,14 @@
+{
+  "query_id": "H01",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:55:51+00:00",
+  "returncode": 0,
+  "duration_s": 5.77,
+  "tool_calls": 0,
+  "active_tokens": 270,
+  "context_tokens": 191,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO figures for this query. Specifically:\n\n- **Life expectancy at age 60** for females and males in **Peru** and **Thailand** in **2019** is published by WHO (in the World Health Statistics / Global Health Observatory, based on UN World Population Prospects life tables), but I do not have live database access and cannot confirm the exact point estimates.\n- **95% uncertainty intervals** for these specific age-60 estimates by country, sex, and year are even less reliably recalled; I do not have confident, verifiable values, and I will not guess or fabricate numbers.\n- I also cannot confirm **revision metadata** (e.g., WPP revision used, archive cutoff dates) with the precision required by your reporting standards.\n\n**Recommended retrieval path:** WHO Global Health Observatory indicator \"Life expectancy at age 60 (years)\" (GHO code WHOSIS_000001 or the mortality/burden life table series), filtered by country = Peru, Thailand; sex = male, female; year = 2019. The underlying life tables derive from the UN World Population Prospects revision cited in that release.\n\nFabricating plausible-looking numbers here would risk violating your exactness requirements, so I am cleanly abstaining."
+}

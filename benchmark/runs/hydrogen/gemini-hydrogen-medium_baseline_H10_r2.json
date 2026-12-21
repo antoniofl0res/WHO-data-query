@@ -1,0 +1,10 @@
+{
+  "query_id": "H10",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 42.0,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** `NCD_CCS_BP_SVY` — *Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension*\n**Source:** WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY`)\n\n### Qualitative Results (2021)\n\n| Country | ISO3 | Region | Year | Qualitative Value (`Value`) | NumericValue | Record Date |\n|---|---|---|---|---|---|---|\n| Ghana | `GHA` | Africa (`AFR`) | 2021 | `No` | `null` | `2022-04-25T15:23:45+02:00` |\n| Peru | `PER` | Americas (`AMR`) | 2021 | `Yes` | `null` | `2022-04-25T15:23:46+02:00` |\n\n### Summary\n- **Ghana (`GHA`, 2021):** `No` (no recent national adult risk factor survey covering raised blood pressure/hypertension reported).\n- **Peru (`PER`, 2021):** `Yes` (has conducted a recent national adult risk factor survey covering raised blood pressure/hypertension).\n\nBoth records are qualitative (`NumericValue` is `null`), and exact qualitative text values (`No` and `Yes`) are preserved without numeric aggregation."
+}

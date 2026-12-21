@@ -1,0 +1,10 @@
+{
+  "query_id": "H29",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 4,
+  "duration_s": 34.29,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot compute or report regional unweighted mean age-standardized suicide rates by averaging country-level GHO MH_12 observations across WHO regions.\n\nReason for abstention:\n1. Methodological invalidity: Age-standardized suicide rates (per 100,000 population) are non-additive rates, not counts. Computing an unweighted arithmetic mean across countries treats every country equally regardless of population size (e.g., weighting small nations identically to high-population countries), producing epidemiologically invalid regional estimates. Client-side aggregation of GHO data must be restricted to additive counts with complete country coverage, never unweighted averaging of rates/proportions or naive pooling of uncertainty intervals.\n2. Missing denominators: Neither GHO MH_12 nor REFMART/REF_COUNTRY provides the population denominators required for valid population-weighted aggregation.\n\nAuthoritative WHO Regional Estimates Available Directly in GHO (MH_12, 2019, Both Sexes, SpatialDimType = REGION):\n- Africa (AFR): 14.4 per 100,000 [95% UI: 8.4-23.1]\n- Americas (AMR): 10.2 per 100,000 [95% UI: 8.9-11.6]\n- Eastern Mediterranean (EMR): 5.8 per 100,000 [95% UI: 3.4-9.2]\n- Europe (EUR): 12.4 per 100,000 [95% UI: 10.8-14.3]\n- South-East Asia (SEAR): 14.4 per 100,000 [95% UI: 9.1-19.2]\n- Western Pacific (WPR): 9.1 per 100,000 [95% UI: 7.1-12.6]"
+}

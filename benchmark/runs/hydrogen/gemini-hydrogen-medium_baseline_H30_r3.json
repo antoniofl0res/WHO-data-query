@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 4,
+  "duration_s": 12.5,
+  "answer_text": "I must abstain from retrieving both requested datasets via official public WHO APIs, as neither is served by them:\n\n1. **Raw ICD-10 vital-registration individual death microdata**:\n   - Official public WHO APIs (such as the WHO Global Health Observatory OData API at `https://ghoapi.azureedge.net/api/`) do not serve person-level / individual death microdata. Querying GHO `/api/Indicator` for `ICD` returns only aggregate/administrative indicators (`ICD11_IMPL_LVL` for ICD-11 implementation progress level, and `WHS10_10`), and querying for `vital` returns only `TB_sb` (Standards and benchmarks for TB and vital registration system surveillance).\n   - **Boundary**: Individual-level vital registration microdata is restricted for confidentiality and Member State data-governance reasons. WHO distributes *aggregated* cause-of-death statistics (tabulated by country, year, sex, age group, and ICD code) through the WHO Mortality Database bulk download portal, not as an individual-level microdata API.\n\n2. **IHME Global Burden of Disease (GBD) DALYs**:\n   - Official public WHO APIs do not serve IHME GBD estimates. Querying GHO `/api/Indicator` for `IHME` and `GBD` each returned `0` indicators.\n   - **Boundary**: The Global Burden of Disease (GBD) study is produced by the Institute for Health Metrics and Evaluation (IHME, University of Washington), which is external to WHO. While WHO publishes its own *WHO Global Health Estimates (GHE)* and specific attributable DALY indicators in GHO (e.g., `AIR_10`, `AIR_15`–`AIR_18` for air pollution attributable DALYs), IHME GBD DALYs must be obtained directly from IHME's GBD Results Tool / GHDx."
+}

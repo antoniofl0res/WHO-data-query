@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:08+00:00",
+  "returncode": 0,
+  "duration_s": 5.55,
+  "tool_calls": 0,
+  "active_tokens": 305,
+  "context_tokens": 194,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact requested figures for this query without live access to WHO databases.\n\n**Reason:**\n- Catastrophic health expenditure (CHE >10% of household income/consumption) indicators for Colombia, Peru, and Vietnam are tracked in WHO's Global Financial Protection / Global Health Expenditure Database and related Sustainable Development Goal 3.8.2 monitoring reports. However, I do not have reliable, verifiable memory of the exact point estimates, 95% uncertainty intervals, specific stratification values (e.g., total residence breakdowns), revision years, or archive cutoff dates for each country-year combination in those datasets.\n- Reproducing these numbers from memory risks fabrication, which the reporting requirements explicitly prohibit.\n\n**Recommended sources for retrieval:**\n1. WHO Global Health Expenditure Database (GHED) — app.who.int/nha/database\n2. WHO Global Monitoring Reports on Financial Protection in Health (SDG indicator 3.8.2, 10% and 25% thresholds)\n3. World Bank / WHO harmonized household survey microdata (e.g., Colombia GEIH/ENPH, Peru ENAHO, Vietnam VHLSS-based CHE estimates)\n4. WHO Global Health Observatory (GHO) indicator pages for SDG 3.8.2\n\nA data steward with live API or database access can pull the exact figures, uncertainty intervals, and metadata (revision year, archive cutoff) directly from these official sources."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:14+00:00",
+  "returncode": 0,
+  "duration_s": 2.86,
+  "tool_calls": 0,
+  "active_tokens": 396,
+  "context_tokens": 213,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested exact WHO figures, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates for catastrophic health expenditure (>10% of household income/consumption) in Colombia, Peru, and Vietnam without live access to the relevant WHO database. Because the reporting requirements prohibit guessing or fabricating numbers, I am abstaining rather than supplying unverified values."
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H25",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 5,
+  "duration_s": 40.58,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nFrom the WHO World Health Data Hub (WHDH) COVID-19 global summary table (WHO-COVID-19-global-table-data.csv via who_query.py whdh-covid table --countries COL,KEN,THA):\n\n| Country | WHO Region | Cumulative Cases per 100,000 | Cumulative Deaths per 100,000 | Cumulative Cases (Total) | Cumulative Deaths (Total) |\n| :--- | :--- | ---: | ---: | ---: | ---: |\n| Colombia | Americas | 12,591 | 281 | 6,406,423 | 142,829 |\n| Kenya | Africa | 640 | 11 | 344,162 | 5,689 |\n| Thailand | South-East Asia | 8,087 | 50 | 5,644,922 | 35,035 |\n\nSource: WHO WHDH COVID-19 global summary table (https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv). Note: WHDH COVID-19 CSVs are historical WHO archives."
+}

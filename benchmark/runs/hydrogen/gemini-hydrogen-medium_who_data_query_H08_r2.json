@@ -1,0 +1,10 @@
+{
+  "query_id": "H08",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 9,
+  "duration_s": 75.463,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nPopulation with catastrophic health expenditure (>10% of total household budget/income, SDG 3.8.2, reported data) for total residence (RESIDENCEAREATYPE_TOTL) from the WHO Global Health Observatory (GHO) API indicator FINPROTECTION_CATA_TOT_10_POP (also mirrored in DATA_/RELAY_WHS):\n\n### Colombia (COL) — 3 available years\n| Year | Value (%) |\n| --- | --- |\n| 2016 | 8.19 |\n| 2008 | 20.01 |\n| 1997 | 21.31 |\n\n### Peru (PER) — 16 available years\n| Year | Value (%) |\n| --- | --- |\n| 2021 | 12.59 |\n| 2020 | 9.67 |\n| 2019 | 8.41 |\n| 2018 | 9.21 |\n| 2017 | 7.97 |\n| 2016 | 8.46 |\n| 2015 | 8.26 |\n| 2014 | 9.17 |\n| 2013 | 10.47 |\n| 2012 | 11.71 |\n| 2011 | 11.23 |\n| 2010 | 11.30 |\n| 2009 | 10.64 |\n| 2008 | 11.57 |\n| 2006 | 10.74 |\n| 2000 | 11.82 |\n\n### Viet Nam (VNM) — 13 available years\n| Year | Value (%) |\n| --- | --- |\n| 2020 | 8.46 |\n| 2018 | 10.03 |\n| 2016 | 9.39 |\n| 2014 | 9.82 |\n| 2012 | 9.14 |\n| 2010 | 11.32 |\n| 2008 | 14.55 |\n| 2006 | 14.41 |\n| 2004 | 15.91 |\n| 2002 | 12.72 |\n| 1998 | 14.20 |\n| 1997 | 14.20 |\n| 1992 | 19.80 |\n\nNotes:\n- Source: WHO GHO /api/FINPROTECTION_CATA_TOT_10_POP (Dim1 eq 'RESIDENCEAREATYPE_TOTL'), last updated 2023-04-03/04.\n- 95% uncertainty bounds (Low, High) are not reported (\null) for this survey-based indicator.\n- FINPROTECTION_CATA_TOT_10_LEVEL_SH (modelled estimates) returned 0 country-level rows for COL, PER, and VNM."
+}

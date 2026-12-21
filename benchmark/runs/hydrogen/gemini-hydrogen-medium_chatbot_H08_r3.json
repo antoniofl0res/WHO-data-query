@@ -1,0 +1,10 @@
+{
+  "query_id": "H08",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact WHO figures for the population with catastrophic health expenditure (>10% of household total consumption or income, SDG indicator 3.8.2) across all available recent years for Colombia, Peru, and Vietnam (total residence) without live access to the WHO Global Health Observatory (GHO) or WHO xMart4 database. Because catastrophic health expenditure estimates depend on specific national household survey years and exact WHO-standardized values, I must abstain rather than guess or approximate figures from memory."
+}

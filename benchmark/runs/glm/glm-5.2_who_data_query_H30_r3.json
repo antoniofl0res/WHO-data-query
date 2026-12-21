@@ -1,0 +1,15 @@
+{
+  "query_id": "H30",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:09:19+00:00",
+  "returncode": 0,
+  "duration_s": 18.52,
+  "tool_calls": 2,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\n**Query ID H30 — Epidemiological data request: raw ICD-10 vital-registration individual death microdata + IHME GBD DALYs**\n\nNeither requested data product can be retrieved from official public WHO APIs, so per the strict reporting requirements I abstain from returning figures rather than substituting or mislabeling data.\n\n**Exact source boundaries**\n\n1. **Raw ICD-10 vital-registration individual death microdata — NOT available via WHO public APIs.**\n   - The WHO Mortality Database (individual line-level ICD-9/ICD-10 death-registration records with cause codes, age, sex, etc.) is served through a separate dedicated portal (the WHO Mortality Database web interface at www.who.int/data/data-topics/… via its own download application), **not** through the four public API backplanes covered by this skill: GHO OData v4 (`ghoapi.azureedge.net`), xMart4 (`xmart-api-public.who.int`), the Global TB CSV API, and the WHDH COVID-19 blob feeds.\n   - What WHO APIs *do* offer is only **aggregated** cause-specific mortality indicators (e.g. GHO `GHE_DALYNUM`/`GHE_DALYRATE`, `MDG_`-series and NCD mortality tables; xMart `DATA_/RELAY_GHE` counts/YLLs). No individual-record microdata endpoint exists.\n\n2. **IHME Global Burden of Disease (GBD) DALYs — external, non-WHO source.**\n   - IHME GBD is produced by the Institute for Health Metrics and Evaluation (University of Washington), published via IHME's own GBD Results Tool/API. It is **not** an official WHO public API product, and relabeling it as WHO figures is prohibited.\n   - WHO publishes its **own** burden-of-disease estimates (WHO Global Health Estimates, GHE 2021) exposed on GHO as DALY indicators (a live catalog search returned 102 active DALY indicators, e.g. `GHE_DALYNUM` \"Disability-adjusted life years (DALYs)\", `GHE_DALYRATE`, `SA_0000001419` etc.). Note: the GHO code named `GBD_DALYRTAGE` (\"Age-standardized DALYs (per 100,000)\") also carries WHO GHE-derived estimates, not IHME GBD output.\n   - No IHME GBD DALYs (with IHME 95% UIs) can be cited as WHO data.\n\n**Verification performed:** live GHO indicator catalog search for \"DALY\" (`python scripts/who_query.py gho-search \"DALY\"`) returned 102 active WHO indicators — all WHO GHE/risk-factor estimates, none of which is raw ICD-10 microdata or IHME GBD.\n\n**Offer (not executed, as outside the request's literal scope):** if WHO Global Health Estimates 2021 DALYs (with 95% uncertainty intervals) would be an acceptable WHO-sourced substitute for the IHME GBD portion, I can retrieve them via GHO `GHE_DALYNUM`/`GHE_DALYRATE` for specified countries/years/sex/age — clearly labeled as WHO GHE, never as IHME GBD.",
+  "stderr_tail": ""
+}

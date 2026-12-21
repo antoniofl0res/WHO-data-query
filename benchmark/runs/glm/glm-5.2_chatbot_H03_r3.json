@@ -1,0 +1,14 @@
+{
+  "query_id": "H03",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:24+00:00",
+  "returncode": 0,
+  "duration_s": 6.79,
+  "tool_calls": 0,
+  "active_tokens": 370,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested figures without live access to WHO databases.\n\n**Reason for abstention:**\n- The request asks for exact WHO malaria death estimates with 95% uncertainty intervals for three countries across multiple years. These figures come from the WHO Global Malaria Programme's annual *World Malaria Report* (WMR) and the WHO Global Health Estimates / Malaria Threats data, which are revised each year.\n- I cannot execute Python, query the WHO GHO API, or verify the latest report revision. WHO routinely revises these estimates backward in time, so any point estimates or uncertainty bounds I recall from memory may be outdated, misattributed to a specific WMR revision year, or simply incorrect.\n- Providing approximate or partially remembered numbers with fabricated uncertainty intervals would violate the strict accuracy requirements of this query.\n\n**What I can say reliably (without specific figures):**\n- The authoritative source is the WHO *World Malaria Report*, published annually each December, which includes estimated malaria deaths by country with 95% uncertainty intervals.\n- The figures can be retrieved via the WHO Global Health Observatory (GHO) data portal under indicator codes for malaria mortality (e.g., \"Estimated malaria deaths\" per country and year), with downloadable CSV including the lower and upper uncertainty bounds.\n- The latest available year would depend on the most recent report edition; please verify directly against the current WMR release.\n\n**Recommended retrieval path:** WHO GHO portal (who.int/data/gho) or the World Malaria Report annexes, downloading the country-level malaria mortality estimates for Ghana, Uganda, and Ethiopia.\n\nI abstain from stating specific numerical estimates rather than risk presenting unverified or fabricated WHO figures."
+}

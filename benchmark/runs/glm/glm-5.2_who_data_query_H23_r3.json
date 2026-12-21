@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:53:36+00:00",
+  "returncode": 0,
+  "duration_s": 29.84,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global TB Programme live CSV API — dataset `budget` (`https://extranet.who.int/tme/generateCSV.asp?ds=budget`), retrieved live at query time.\n\n**Variable note:** The requested variable `tot_budget` does not exist in the WHO TB budget dataset. The published total-budget variable is **`budget_tot`** (\"Total budget required, US Dollars\"), used below alongside `budget_cpp_mdr` (\"Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock, US Dollars\").\n\n**Kenya (KEN):**\n\n| Year | budget_tot (US$) | budget_cpp_mdr (US$) |\n|---|---|---|\n| 2018 | 42,132,782 | 1,056 |\n| 2019 | 81,311,640 | 3,000 |\n| 2020 | 75,288,724 | 3,300 |\n| 2021 | 79,457,851 | 1,805 |\n| 2022 | 75,428,341 | 1,499 |\n| 2023 | 66,961,560 | 1,628 |\n| 2024 | 156,619,464 | 437 |\n| 2025 | 137,585,388 | 437 |\n\n**Colombia (COL):**\n\n| Year | budget_tot (US$) | budget_cpp_mdr (US$) |\n|---|---|---|\n| 2018 | 12,100,000 | 2,500 |\n| 2019 | 4,653,190 | 2,487 |\n| 2020 | 6,276,700 | 2,600 |\n| 2021 | 4,248,600 | 950 |\n| 2022 | 5,473,584 | 1,282 |\n| 2023 | 6,533,898 | 700 |\n| 2024 | 6,845,885 | 1,000 |\n| 2025 | 7,441,419 | 1,050 |\n\n**Notes:**\n- No 95% uncertainty intervals are published for these NTP budget/funding variables (they are reported programme budgets, not modeled estimates); uncertainty intervals exist only for TB burden estimation variables (e.g. `e_inc_100k_lo/hi`), not for `budget_tot`/`budget_cpp_mdr`.\n- These data are not stratified by sex/age/residence; they are national programme-level figures as reported.\n- The budget dataset contains one row per (country, year); no revision-year snapshots exist, so no deduplication was required.\n- All values are official WHO Global TB Programme figures retrieved live from the WHO API; no external (e.g. World Bank/IHME) data were used.",
+  "stderr_tail": ""
+}

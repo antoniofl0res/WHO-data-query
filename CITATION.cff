@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use who-data-query or its held-out benchmark harness, please cite it using this metadata."
+title: "who-data-query: Unified CLI, schema-grounded AI skill, and held-out epidemiological retrievability benchmark for public WHO APIs"
+type: software
+authors:
+  - family-names: Flores
+    given-names: Antonio
+version: "0.1.0-dev"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/antoniofl0res/who-data-query"
+keywords:
+  - World Health Organization
+  - global health
+  - epidemiology
+  - OData
+  - GHO
+  - xMart4
+  - tuberculosis
+  - AI benchmark
+  - reproducible research
+# doi: "10.5281/zenodo.XXXXXXX"  # Populate upon v1.0.0 Zenodo release

@@ -1,0 +1,10 @@
+{
+  "query_id": "H15",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact weekly virological influenza surveillance figures for Ethiopia and Argentina for ISO year 2024, weeks 15 to 25, from WHO FLUMART (`VIW_FNT_DATADOT`) without live access to the WHO xMart4 / FluNet API or database. Providing specific weekly counts (such as specimens tested, influenza A/B detections, or subtype breakdowns) from memory would risk fabricating unverified surveillance data."
+}

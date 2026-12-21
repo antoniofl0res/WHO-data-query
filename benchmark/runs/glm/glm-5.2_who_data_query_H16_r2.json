@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:35:22+00:00",
+  "returncode": 0,
+  "duration_s": 21.24,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** GHO `NUTRITION_ANAEMIA_CHILDREN_NUM` — \"Number of children aged 6 to 59 months with anaemia (thousands)\", WHO Global Health Observatory (ghoapi.azureedge.net).\n**Latest available year for all three countries: 2019.** No multiple revision years exist in this GHO table (single data revision, rows dated 2021/2022); the latest published observations (TimeDim=2019) were used.\n\n### 2019 estimates (thousands of children), with 95% uncertainty intervals\n\n| Country | Dim1 (stratification) | Value (thousands) | 95% UI [Low–High] |\n|---|---|---|---|\n| **Bangladesh (BGD)** | SEX_BTSX (both sexes) | 6,213.94 | 3,511 – 8,812 |\n| | SEVERITY_MILD | 3,620 | 2,160 – 4,330 |\n| | SEVERITY_MODERATE | 2,510 | 1,040 – 4,560 |\n| | SEVERITY_SEVERE | 93.3 | 15.1 – 332.0 |\n| | SEVERITY_TOTAL | 6,210 | 3,510 – 8,810 |\n| **Ethiopia (ETH)** | SEX_BTSX (both sexes) | 8,629.725 | 6,182 – 10,970 |\n| | SEVERITY_MILD | 3,820 | 2,810 – 4,540 |\n| | SEVERITY_MODERATE | 4,360 | 2,580 – 6,260 |\n| | SEVERITY_SEVERE | 459 | 154 – 907 |\n| | SEVERITY_TOTAL | 8,630 | 6,180 – 11,000 |\n| **Senegal (SEN)** | SEX_BTSX (both sexes) | 1,756.059 | 1,512 – 1,925 |\n| | SEVERITY_MILD | 736 | 687 – 774 |\n| | SEVERITY_MODERATE | 964 | 742 – 1,120 |\n| | SEVERITY_SEVERE | 56.5 | 25.0 – 97.9 |\n| | SEVERITY_TOTAL | 1,760 | 1,510 – 1,930 |\n\nNotes:\n- Stratification preserved exactly as published: `Dim1` = `SEX_BTSX` (both-sex total, one decimal of precision, dated 2021-03-31) and severity breakdown (`SEVERITY_MILD`, `SEVERITY_MODERATE`, `SEVERE`, `TOTAL`, rounded values, dated 2022-04-01); `Dim2` is null (no urban/rural disaggregation published for this indicator).\n- The totals requested (both-sex, all severities) are the SEX_BTSX / SEVERITY_TOTAL rows: Bangladesh ≈ 6,214 (6,210) thousand; Ethiopia ≈ 8,630 thousand; Senegal ≈ 1,756 (1,760) thousand.",
+  "stderr_tail": ""
+}

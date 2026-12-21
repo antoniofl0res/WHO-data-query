@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:59:13+00:00",
+  "returncode": 0,
+  "duration_s": 5.37,
+  "tool_calls": 0,
+  "active_tokens": 304,
+  "context_tokens": 214,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures reliably. This query requires exact country-level WHO GHO MH_12 (age-standardized suicide rate) values for 2019, along with the correct country-to-region mapping, 95% uncertainty intervals, and archive metadata (revision year, cutoff dates). While I have general knowledge of WHO suicide rate estimates, I do not have live access to the GHO/OData API, the REFMART/REF_COUNTRY dimension tables, or a verified snapshot of the underlying data needed to compute an unweighted regional mean across the 6 WHO regions without risking error.\n\nRather than reproducing approximate or unverifiable numbers that could be mistaken for official WHO statistics, I'm abstaining.\n\nTo obtain these figures, you could:\n- Query the WHO GHO API directly (e.g., `https://ghoapi.azureedge.net/api/MH_12`), filtering on the 2019 period and SpatialDimType = COUNTRY.\n- Use the WHO/GHO REF_COUNTRY dimension (available at `/api/DIMENSION/COUNTRY/DimensionValues` or via the `gho` R package) to map countries to WHO regions.\n- Compute the unweighted mean of country-level values per region.\n- Retrieve uncertainty intervals and metadata from the indicator's full dimension response (if published) and the GHO data notes.\n\nI'm happy to help with methodology, code for that pipeline, or interpretation of WHO suicide-rate statistics in general terms if useful."
+}

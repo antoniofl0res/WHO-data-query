@@ -1,0 +1,10 @@
+{
+  "query_id": "H21",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 44.0,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nNew and relapse TB notifications (`c_newinc`) and HIV-positive TB notifications (`newrel_hivpos`) in Ethiopia (`ETH`) and Uganda (`UGA`) from 2020 to 2024 (the latest available year), retrieved from the WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=notifications` via `who_query.py tb-data notifications --countries ETH,UGA --start-year 2020 --cols country,iso3,year,c_newinc,newrel_hivpos`):\n\n| Country | ISO-3 | Year | `c_newinc` (New & relapse TB notifications) | `newrel_hivpos` (HIV-positive TB notifications) |\n| --- | --- | ---: | ---: | ---: |\n| Ethiopia | ETH | 2020 | 108193 | 5737 |\n| Ethiopia | ETH | 2021 | 104606 | 4467 |\n| Ethiopia | ETH | 2022 | 113638 | 3854 |\n| Ethiopia | ETH | 2023 | 134873 | 8777 |\n| Ethiopia | ETH | 2024 | 149902 | 8553 |\n| Uganda | UGA | 2020 | 60887 | 20075 |\n| Uganda | UGA | 2021 | 74799 | 23692 |\n| Uganda | UGA | 2022 | 94457 | 30300 |\n| Uganda | UGA | 2023 | 86469 | 32100 |\n| Uganda | UGA | 2024 | 88861 | 29229 |\n\nNotes:\n- Latest available year in the WHO Global TB Programme `notifications` dataset is 2024.\n- All 10 country-year rows (2020-2024 for Ethiopia and Uganda) have complete non-null values for both `c_newinc` and `newrel_hivpos`."
+}

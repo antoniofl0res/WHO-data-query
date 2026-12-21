@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:44+00:00",
+  "returncode": 0,
+  "duration_s": 1.56,
+  "tool_calls": 0,
+  "active_tokens": 244,
+  "context_tokens": 219,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures, 95% uncertainty intervals, exact age/sex stratification, revision year, or archive cutoff dates for children aged 6–59 months with anaemia in Bangladesh, Ethiopia, and Senegal without live access to the relevant WHO database. To avoid guessing or fabricating values, I abstain from supplying numerical estimates."
+}

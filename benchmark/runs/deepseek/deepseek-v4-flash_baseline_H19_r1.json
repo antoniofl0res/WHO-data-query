@@ -1,0 +1,13 @@
+{
+  "query_id": "H19",
+  "arm": "baseline",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T20:04:25+00:00",
+  "returncode": -1,
+  "duration_s": 300.04,
+  "tool_calls": null,
+  "status": "timeout",
+  "answer_text": "",
+  "stderr_tail": "TimeoutExpired (300s)"
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H06",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact cause-specific years of life lost (YLL), top causes of death, or 95% uncertainty intervals (UIs) for Peru and Kenya from the WHO Global Health Estimates (GHE) relay tables without live access to the WHO database or API. Providing exact country-level GHE figures and uncertainty intervals from memory would risk fabricating or misstating official WHO estimates."
+}

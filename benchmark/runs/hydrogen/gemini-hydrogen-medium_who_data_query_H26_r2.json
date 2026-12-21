@@ -1,0 +1,10 @@
+{
+  "query_id": "H26",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 5,
+  "duration_s": 25.0,
+  "answer_text": "From the WHO World Health Data Hub (WHDH) `daily` feed (`WHO-COVID-19-global-data.csv`, which reports on a weekly cadence from `2020-01-05` through the archive cutoff date):\n\n- **Mexico (`MEX` / `MX`)**: Peak `New_deaths` = **9,877** on `Date_reported` **`2021-01-24`** (cumulative deaths: 176,696).\n- **Argentina (`ARG` / `AR`)**: Peak `New_deaths` = **4,516** on `Date_reported` **`2021-05-23`** (cumulative deaths: 86,838).\n- **Archive cutoff date** (latest `Date_reported` in the WHDH `daily` feed): **`2026-11-29`**."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H06",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:36+00:00",
+  "returncode": 0,
+  "duration_s": 6.73,
+  "tool_calls": 0,
+  "active_tokens": 436,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO Global Health Estimates figures for cause-specific years of life lost (YLL) and top causes of death for Peru and Kenya, including 95% uncertainty intervals, exact stratification, revision years, and archive cutoff dates, without live access to the WHO Global Health Estimates database and relay tables.\n\n**Reasons for abstaining:**\n- WHO Global Health Estimates (GHE) figures are version-specific (e.g., GHE 2015, 2019, 2021 releases) and are updated periodically. Quoting figures from memory risks reporting outdated or misattributed numbers.\n- Exact YLL values, cause rankings, and uncertainty intervals require precise retrieval from the WHO GHE data portal; any numbers I reproduced would be unverified and potentially fabricated.\n- \"Relay tables\" as described are not a dataset I can access or confirm.\n\n**What I can confirm in general terms (without specific figures):**\n- WHO publishes GHE estimates for all member states, including Peru and Kenya, covering causes of death, YLL, YLD, and DALYs.\n- In recent GHE releases, leading causes of YLL in Kenya have typically included communicable, maternal, neonatal, and nutritional conditions (e.g., lower respiratory infections, HIV/AIDS, malaria, diarrhoeal diseases) alongside rising noncommunicable diseases, while Peru's profile has been dominated increasingly by noncommunicable diseases and external causes. However, exact rankings and values change between GHE revisions.\n\n**Recommended retrieval paths:**\n1. WHO Global Health Estimates data portal: https://www.who.int/data/global-health-estimates (downloadable CSVs by country, cause, age, sex, and metric including YLL).\n2. WHO Mortality and burden of disease queries via the Global Health Observatory (GHO) indicator codes for YLL.\n3. For Kenya specifically, national sources (e.g., Kenya National Bureau of Statistics, civil registration data) may supplement WHO estimates.\n\nIf you can share the specific relay table or dataset export, I can help interpret, structure, or summarize it accurately."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:47+00:00",
+  "returncode": 0,
+  "duration_s": 5.9,
+  "tool_calls": 0,
+  "active_tokens": 367,
+  "context_tokens": 190,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nI cannot provide the exact WHO figures for this request.\n\n**Reason for abstention on specifics:**\n\nWhile the WHO NCD Country Capacity Survey (CCS) and STEPS surveys do include data on raised blood pressure/hypertension prevalence for Ghana and Peru, I cannot reliably reproduce from memory:\n\n- The exact point estimates and 95% uncertainty intervals\n- The precise stratification (age range, sex disaggregation, definition — e.g., systolic ≥140/diastolic ≥90 mmHg vs. ≥130/80)\n- The survey year, revision version, and archive cutoff dates\n\nReporting these from memory would risk fabricating numbers, which violates the strict reporting requirements in your query.\n\n**What I can say reliably:**\n\n- The relevant indicator is raised blood pressure prevalence among adults, typically reported for ages 18+ (or 25+ in older WHO releases), defined as SBP ≥140 mmHg and/or DBP ≥90 mmHg or currently on medication, per WHO STEPS / NCD monitoring framework.\n- Ghana has WHO STEPS survey data (survey conducted ~2014, published 2015–2016).\n- Peru has national surveillance data reported through WHO NCD monitoring, though not a STEPS survey in the same series.\n- Authoritative sources to retrieve the exact figures: WHO Global Health Observatory (NCD_BLOOD_PREV_CRA indicator), the WHO NCD CCS reports, and NCD-RisC pooled analyses used by WHO.\n\n**Recommendation:** Query the WHO Global Health Observatory API/portal (ghoapi.azureedge.net, indicator code `NCD_BLOOD_PREV_CRA`) for Ghana (GHA) and Peru (PER) to obtain verified estimates with uncertainty intervals and publication metadata."
+}

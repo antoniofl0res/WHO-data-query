@@ -1,0 +1,14 @@
+{
+  "query_id": "H22",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:00+00:00",
+  "returncode": 0,
+  "duration_s": 5.7,
+  "tool_calls": 0,
+  "active_tokens": 367,
+  "context_tokens": 207,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the exact requested WHO figures reliably in this response.\n\n**What was requested:**\n- MDR/RR-TB treatment cohort size (mdr_coh) for Peru and Bangladesh, 2019–latest\n- New/relapse TB treatment success rate (c_new_tsr) for Peru and Bangladesh, 2019–latest\n\n**Why I must abstain:**\n- I have no live access to the WHO Global TB Report database, WHO API, or its underlying datasets in this session, and I cannot execute lookups to verify current values.\n- These indicators are revised annually (the WHO Global TB Report is republished each year, and historical cohort data are periodically back-revised). Any figures I might recall from training data could be outdated, misattributed to the wrong revision year, or simply wrong, and I cannot attach verified 95% uncertainty intervals, exact stratification metadata, revision years, or archive cutoff dates without fabrication risk.\n- Guessing exact cohort counts and success rates would violate the reporting requirements you specified.\n\n**Recommended verified sources:**\n1. **WHO Global TB Report data downloads:** https://www.who.int/teams/global-tuberculosis-programme/data — CSV downloads of the TB burden estimates and treatment outcome data, including `mdr_coh` and `c_new_tsr` by country and year.\n2. **WHO Global TB Programme online data portal** (who.int TB data visualizations) for country-specific profiles for Peru and Bangladesh.\n3. **WHO Global Health Observatory (GHO) API** ( Athena endpoint) for programmatic retrieval of these indicator codes if you have data access.\n\nIf you retrieve the data and share it with me, I'm happy to help with interpretation, analysis, or formatting."
+}

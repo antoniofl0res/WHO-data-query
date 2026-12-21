@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:43+00:00",
+  "returncode": 0,
+  "duration_s": 2.57,
+  "tool_calls": 0,
+  "active_tokens": 590,
+  "context_tokens": 208,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably verify the requested WHO NCD Country Capacity Survey qualitative indicator for Ghana and Peru—including exact country responses, revision year, and archive cutoff dates—without live access to the relevant WHO NCD CCS database/API. This indicator is qualitative, not an epidemiological prevalence estimate with 95% uncertainty intervals, so providing exact figures or stratifications would risk fabrication."
+}

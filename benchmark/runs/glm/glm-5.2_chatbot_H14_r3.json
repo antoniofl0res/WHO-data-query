@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:00+00:00",
+  "returncode": 0,
+  "duration_s": 7.1,
+  "tool_calls": 0,
+  "active_tokens": 407,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested figures without live database access.\n\nReasons for abstaining:\n\n1. **No live WHO API access**: I have no ability to query the WHO immunization databases (WIISE/WHO-UNICEF estimates of national immunization coverage, WUENIC) or the pre-deduplicated WIISE view you reference.\n\n2. **Exact-figure risk**: WUENIC estimates are revised annually, and values for MCV2 coverage (and especially their 95% uncertainty intervals) can change between revisions. Reciting figures from memory would risk conflating revision years and providing inaccurate values. Uncertainty intervals in particular are easy to misstate and I do not have them memorized with confidence for either country across all five years.\n\n3. **Archive/revision metadata**: I cannot reliably cite the exact revision year or archive cutoff dates for the specific WIISE view version you're requesting.\n\nWhat I can offer instead (verifiable pointers, not figures):\n\n- The estimates you want are published via WHO's **WHO/UNICEF Estimates of National Immunization Coverage (WUENIC)**, accessible through the WHO Immunization Data portal (immunizationdata.who.int) and the WHO Global Health Observatory, and are also mirrored in UNICEF's data portal.\n- For the pre-deduplicated/archival WIISE view, WHO's data download pages typically expose revision/version metadata (revision year, data release date) alongside the CSV/API exports — I recommend pulling MCV2 for Colombia (COL) and Thailand (THA), years 2019–2023, directly from there.\n- If you can paste the retrieved rows here, I'm happy to help you interpret them, compare trends across the two countries, or discuss caveats (e.g., COVID-19-era coverage disruption in 2020–2021, which broadly affected MCV2 globally)."
+}

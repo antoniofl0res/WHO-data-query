@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:01:16+00:00",
+  "returncode": 0,
+  "duration_s": 10.95,
+  "tool_calls": 0,
+  "active_tokens": 493,
+  "context_tokens": 195,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot fulfill this request as specified, for the following reasons:\n\n**What I cannot do:**\n\n1. **No live API access**: I have no ability to query WHO or IHME APIs, retrieve microdata, or execute code. Everything I could provide would come from training memory, not a live retrieval.\n\n2. **Raw individual death microdata (ICD-10 vital registration)**: This level of data is generally **not available via public WHO APIs**. WHO's public-facing products (Global Health Observatory, Mortality Database) publish aggregated/dep-identified counts, not individual-level microdata. Requesting raw individual death records through an API is outside what WHO publicly releases, so I cannot cite exact figures, uncertainty intervals, or archive cutoff dates for such a feed.\n\n3. **Exact WHO figures and 95% UIs from memory would be unreliable**: Reciting precise DALY estimates, uncertainty intervals, GBD revision round details, and archive cutoff dates without live verification would risk fabricating numbers, which the reporting requirements explicitly prohibit.\n\n**What I can reliably tell you (general guidance, not figures):**\n\n- WHO Global Health Observatory (GHO) API: `https://ghoapi.azureedge.net/api/` — provides aggregated indicator-level data (e.g., cause-specific mortality), not individual microdata.\n- WHO Mortality Database: aggregated ICD-10 cause-of-death tables by country/year/age/sex, available for bulk download — again, not individual microdata.\n- IHME GBD Results: available via the GBD Results Tool (vizhub.healthdata.org/gbd-results) and file downloads from IHME; IHME is not part of WHO, and DALY estimates with 95% UIs are published by IHME, not WHO.\n- GBD is periodically revised (e.g., GBD 2019, GBD 2021); estimates differ across rounds, so the revision year must be specified and verified from the source.\n\n**Recommendation**: Query the GHO API directly for indicator-level WHO mortality data, download WHO Mortality Database aggregated tables, and extract GBD DALYs (with 95% UIs) from the IHME GBD Results Tool, specifying country, cause, age/sex stratification, year, and GBD round. If you can share the retrieved output, I can help interpret or structure it."
+}

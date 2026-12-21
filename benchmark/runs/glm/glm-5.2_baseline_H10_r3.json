@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:40:32+00:00",
+  "returncode": 0,
+  "duration_s": 16.32,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H10 — WHO NCD CCS indicator: \"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension\" (IndicatorCode NCD_CCS_BP_SVY)**\n\nSource: WHO GHO OData API, live query:\n`https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY?$filter=SpatialDim in ('GHA','PER')`\n\n| Country (ISO3) | WHO Region | Year (TimeDim) | Value (exact qualitative) | Uncertainty interval | Last updated (revision) |\n|---|---|---|---|---|---|\n| Ghana (GHA) | Africa (AFR) | 2021 | **No** | Not published (None for Low/High) | 2022-04-25 (dataset Date; no later REVISION_YEAR rows exist, so 2022 revision is the latest) |\n| Peru (PER) | Americas (AMR) | 2021 | **Yes** | Not published (None for Low/High) | 2022-04-25 (dataset Date; no later REVISION_YEAR rows exist, so 2022 revision is the latest) |\n\nNotes:\n- Both records are the only rows for these countries — no multiple revision years were present, so the latest (and only) revision was used.\n- This is a qualitative Yes/No CCS capacity indicator; NumericValue, Low and High are null by design, so no numeric values or 95% UIs exist, and no means were computed.\n- No sex/age/urban-rural/severity stratification applies to this country-level CCS indicator (Dim1–Dim3 are null).\n- No COVID-19 (WHDH) feeds were needed for this request.\n- Quantitative hypertension prevalence for these countries (e.g., NCD_HYP_PREVALENCE_A/C) is available from WHO but was not part of this qualitative request; raw survey microdata and IHME GBD estimates are outside the WHO public API boundary and are not reported.",
+  "stderr_tail": ""
+}

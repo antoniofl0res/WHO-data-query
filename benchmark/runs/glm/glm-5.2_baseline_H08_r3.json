@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:43:41+00:00",
+  "returncode": -1,
+  "duration_s": 240.03,
+  "tool_calls": null,
+  "status": "timeout",
+  "answer_text": "",
+  "stderr_tail": "TimeoutExpired (240s)"
+}

@@ -1,0 +1,15 @@
+{
+  "query_id": "H03",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:07:34+00:00",
+  "returncode": 0,
+  "duration_s": 17.16,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n## Query H03 — Estimated malaria deaths (WHO GHO indicator `MALARIA_EST_DEATHS`, \"Estimated number of malaria deaths\")\n\n**Source:** WHO GHO OData v4 API, live query `https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS` filtered to SpatialDim in ('GHA','UGA','ETH'), TimeDim ge 2019. All values are 95% uncertainty intervals [Low – High] exactly as published; retrieved live (row Date stamp 2026-12-09). Indicator is not sex/age stratified (no Dim1/Dim2) — counts are all-ages, both sexes. No multiple revision years exist in this table (single row per country/year), so no deduplication was required; the latest available year is **2025**.\n\n| Year | Ghana (GHA) | Uganda (UGA) | Ethiopia (ETH) |\n|---|---|---|---|\n| 2019 | 10 025 [9 700–10 400] | 15 961 [13 700–18 600] | 5 868 [2 200–11 400] |\n| 2020 | 10 124 [9 730–10 700] | 23 023 [15 800–33 000] | 9 638 [3 520–18 600] |\n| 2021 | 10 205 [9 800–10 800] | 21 909 [15 800–30 400] | 8 419 [3 200–16 200] |\n| 2022 | 10 302 [9 880–10 900] | 22 369 [15 900–31 400] | 11 168 [4 260–21 300] |\n| 2023 | 10 388 [9 990–10 900] | 18 964 [15 600–23 100] | 19 799 [7 860–37 900] |\n| 2024 | 10 557 [10 100–11 200] | 19 066 [15 400–23 700] | 24 061 [9 460–45 400] |\n| 2025 (latest) | 10 686 [10 200–11 300] | 19 170 [15 300–24 300] | 39 080 [15 500–75 400] |\n\n**Verification:** command run — `python scripts/who_query.py gho-data MALARIA_EST_DEATHS --countries GHA,UGA,ETH --start-year 2019 --top 60` → 21 matched records (3 countries × 7 years), all shown above verbatim.\n\n**Notes:** These are WHO Global Malaria Programme modelled estimates, published with 95% uncertainty intervals. No WHDH COVID feeds or external (IHME GBD) sources were used.",
+  "stderr_tail": ""
+}

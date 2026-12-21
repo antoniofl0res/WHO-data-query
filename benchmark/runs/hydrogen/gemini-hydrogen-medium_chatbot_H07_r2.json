@@ -1,0 +1,10 @@
+{
+  "query_id": "H07",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact WHO figures for nursing and midwifery personnel density (per 10,000 population, e.g., WHO GHO indicator HWF_0006 / National Health Workforce Accounts) across all WHO South-East Asia Region (SEAR) member states for the latest available year per country without live access to the WHO Global Health Observatory (GHO) or NHWA database. Because country reporting years and exact density values change as new NHWA submissions are published, providing figures from memory would risk inaccuracies or outdated values."
+}

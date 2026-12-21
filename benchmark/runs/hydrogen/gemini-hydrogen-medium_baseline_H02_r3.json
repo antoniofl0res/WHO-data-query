@@ -1,0 +1,10 @@
+{
+  "query_id": "H02",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 19.08,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nAccording to the World Health Organization (WHO) Global Health Observatory (GHO) OData API (`RS_196`: *Estimated number of road traffic deaths*), the latest available year is **2021**.\n\n### Estimated Road Traffic Deaths (2021)\n\n- **Colombia (`COL`)**: **8,341** deaths (95% UI: **7,693–8,988**)\n- **Kenya (`KEN`)**: **14,926** deaths (95% UI: **13,002–16,851**)\n- **Viet Nam (`VNM`)**: **17,229** deaths (95% UI: **15,364–19,093**)\n\n**Source:** WHO GHO API (`https://ghoapi.azureedge.net/api/RS_196?$filter=SpatialDim in ('COL','KEN','VNM')`)."
+}

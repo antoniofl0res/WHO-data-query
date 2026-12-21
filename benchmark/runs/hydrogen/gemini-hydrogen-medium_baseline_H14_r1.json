@@ -1,0 +1,10 @@
+{
+  "query_id": "H14",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 8,
+  "duration_s": 114.02,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nWUENIC MCV2 (second-dose measles-containing vaccine) immunization coverage in Colombia and Thailand from 2019 to 2023, retrieved from the WHO xMart4 WIISE pre-deduplicated view (MT_AD_COV_NATIONAL_LONG, filtered by COVERAGE_CATEGORY = 'WUENIC', ANTIGEN = 'MCV2', YEAR 2019\u20132023; verified identically against MT_AD_COV_LONG and V_AD_COV_BOP_LONG):\n\n| Country | ISO3 | 2019 | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|---|\n| Colombia | COL | 89.0% | 88.0% | 86.0% | 84.0% | 84.0% |\n| Thailand | THA | 87.0% | 87.0% | 87.0% | 87.0% | 87.0% |\n\nNotes:\n- Source: WHO xMart4 WIISE API (https://xmart-api-public.who.int/WIISE/MT_AD_COV_NATIONAL_LONG).\n- Antigen: MCV2 (Measles-containing vaccine, 2nd dose); Category: WUENIC (WHO/UNICEF Estimates of National Immunization Coverage).\n- Values represent percentage (%) coverage; DOSES and TARGET_NUMBER are null for WUENIC estimates in this view.\n- Colombia's MCV2 coverage declined from 89.0% in 2019 to 84.0% in 2022\u20132023, whereas Thailand's MCV2 coverage remained steady at 87.0% throughout 2019\u20132023."
+}

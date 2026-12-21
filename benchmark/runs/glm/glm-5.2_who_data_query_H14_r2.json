@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:35:01+00:00",
+  "returncode": 0,
+  "duration_s": 29.42,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**WUENIC MCV2 (second-dose measles-containing vaccine) coverage, 2019–2023 — live data from the WHO xMart4 WIISE API (`https://xmart-api-public.who.int/WIISE/`)**\n\n**Source & deduplication:**\n- Verified against both `WIISE/MT_AD_COV_LONG` (the pre-deduplicated WUENIC view; last commit `2024-07-15`, so it reflects revisions through 2024) and the raw `WIISE/AD_COVERAGES` snapshot table, deduplicated to the maximum `REVISION_YEAR`.\n- **Revision year used: 2025** (the latest `REVISION_YEAR` in `AD_COVERAGES`) — the two sources agree on every value; no revisions changed these figures.\n- The user-requested pre-deduplicated view (`MT_AD_COV_LONG`) returns exactly these same values (its latest commit is 2024-07-15, so its 2023 rows carry the REVISION_YEAR 2024 values, which are identical to the 2025 revisions here).\n\n| Country | 2019 | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|\n| Colombia (COL) | 89% | 88% | 86% | 84% | 84% |\n| Thailand (THA) | 87% | 87% | 87% | 87% | 87% |\n\nNotes:\n- **Uncertainty intervals:** WHO does not publish 95% uncertainty intervals for WUENIC coverage estimates; the `PERCENTAGE`/`COVERAGE` value is the only published figure (no `_NL`/`_NU` columns exist in these WIISE tables). Therefore no intervals are reported — this is an abstention on that element only, per WHO's published output, not a data gap.\n- **Stratification:** WUENIC national-level coverage is not stratified by sex/age/residence; values are national WUENIC estimates (administratively reported, adjusted by WHO), so no sub-strata apply.\n- No WHDH COVID-19 feeds were queried (not applicable to this request).",
+  "stderr_tail": ""
+}

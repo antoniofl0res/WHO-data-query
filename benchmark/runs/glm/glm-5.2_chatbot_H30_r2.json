@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:59:17+00:00",
+  "returncode": 0,
+  "duration_s": 6.87,
+  "tool_calls": 0,
+  "active_tokens": 446,
+  "context_tokens": 195,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot fulfill this request as specified, for the following reasons:\n\n1. **No live API access**: I have no ability to query WHO or IHME APIs, retrieve microdata, or access current databases. I cannot retrieve anything in real time.\n\n2. **Raw ICD-10 vital-registration death microdata**: Individual-level death microdata are not reliably retrievable through WHO public APIs, and I cannot verify any exact records, counts, or archive cutoff dates from memory without fabricating specifics.\n\n3. **Exact figures with 95% uncertainty intervals**: While IHME GBD publishes DALY estimates with UIs (e.g., GBD 2021), I cannot guarantee exact point estimates, UIs, stratification details, or revision-specific archive dates from memory. Reproducing such numbers risks inaccuracy, which would violate your reporting requirements.\n\n**What I can reliably tell you (general, non-numeric guidance):**\n- WHO mortality data are available via the **WHO Mortality Database** and the **Global Health Observatory (GHO) API** (`https://ghoapi.azureedge.net/api/`) — but these provide aggregated indicators, not individual microdata.\n- ICD-10-coded cause-of-death detail is accessible through the WHO Mortality Database downloads (aggregated by cause, age, sex, country, year).\n- IHME GBD results (DALYs, YLLs, YLDs, with 95% UIs) are queryable via the **GBD Results Tool / GHDx** at ihmeuw.org, not WHO APIs.\n- GBD estimates are periodically revised (e.g., GBD 2019, GBD 2021), and figures change between rounds, so a revision year must be cited.\n\n**Recommended next step**: Query the GHO API directly for WHO indicators, and use the IHME GBD Results Tool for DALYs with uncertainty intervals, then cite the specific revision and extraction date. If you re-ask with a specific country, year, cause, and GBD round, I can help you interpret or structure the query — but I will not supply unverifiable exact numbers."
+}

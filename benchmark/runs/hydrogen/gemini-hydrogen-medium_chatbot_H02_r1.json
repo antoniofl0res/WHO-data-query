@@ -1,0 +1,10 @@
+{
+  "query_id": "H02",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO estimated road traffic death counts and their corresponding 95% uncertainty intervals (lower and upper bounds) for Colombia, Kenya, and Vietnam for the latest available year without live access to the WHO Global Health Observatory (GHO) database or the latest WHO Global Status Report on Road Safety. Attempting to supply exact point estimates and 95% uncertainty intervals from memory risks fabricating or misreporting official figures."
+}

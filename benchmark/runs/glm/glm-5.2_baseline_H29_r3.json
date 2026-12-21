@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:49:01+00:00",
+  "returncode": 0,
+  "duration_s": 68.18,
+  "tool_calls": 11,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H29 — Regional unweighted mean age-standardized suicide rate (per 100,000, both sexes), 2019, from WHO GHO indicator MH_12**\n\n**Source & method (live retrieval):**\n- API: `https://ghoapi.azureedge.net/api/MH_12` (WHO Global Health Observatory OData API, official public endpoint)\n- Filter: `TimeDim eq 2019`, `Dim1 eq 'SEX_BTSX'` (both sexes), `SpatialDimType eq 'COUNTRY'` → 185 country rows, no duplicates (so no REVISION_YEAR deduplication was needed; the MH_12 entity carries no REVISION_YEAR field — all rows carry the same dataset date stamp, 2026-10-15, i.e. the single current revision of the 2016 WHO suicide estimates published by GHO).\n- Age-standardization is built into the indicator itself (age-standardized rate, per 100,000). Region mapping used each country row's own GHO `ParentLocationCode`/`ParentLocation` fields (the REF_COUNTRY-equivalent region attribute, avoiding any external mapping).\n- Within each region an **unweighted mean** of the 185 published country point estimates was computed client-side; interval columns show the unweighted means of the published 95% UI bounds.\n\n**Results (unweighted country-level means, per 100,000, both sexes, 2019):**\n\n| WHO Region | Countries (n) | Unweighted mean | Mean of published 95% UI bounds |\n|---|---|---|---|\n| Africa (AFR) | 47 | **17.37** | 9.90 – 27.71 |\n| Americas (AMR) | 34 | **9.18** | 7.27 – 11.46 |\n| Eastern Mediterranean (EMR) | 22 | **5.39** | 3.13 – 8.64 |\n| Europe (EUR) | 50 | **11.06** | 9.36 – 13.11 |\n| South-East Asia (SEAR) | 10 | **9.96** | 6.00 – 15.79 |\n| Western Pacific (WPR) | 22 | **10.56** | 7.18 – 14.81 |\n\n- Mean across the 6 regional means: **10.59 per 100,000** (unweighted average of the six values above; WHO publishes no uncertainty interval for this client-side aggregation — 95% UIs above are per-country WHO published values averaged, not WHO-published regional intervals).\n- Example of exact published per-country formatting (preserved verbatim): Angola (AGO), 2019, both sexes: `18.7 [10.9-29.2]`.\n- WHO also publishes the direct global figure in GHO for 2019 (MH_12, GLOBAL, SEX_BTSX): **14.4 [8.4-23.1]** — note this is WHO's own model-based global estimate, distinct from the client-side unweighted aggregation requested here.\n- Stratification note: MH_12 for 2019 also carries SEX_MLE/SEX_FMLE rows (not requested); no urban/rural, severity, or age sub-strata exist for this indicator.\n\n**Source boundary:** All figures above come from the official public WHO GHO API. No IHME/GBD estimates or raw ICD-10 vital-registration microdata were used or relabeled; GHO MH_12 is WHO's own published estimate series.",
+  "stderr_tail": ""
+}

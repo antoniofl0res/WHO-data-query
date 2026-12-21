@@ -1,0 +1,10 @@
+{
+  "query_id": "H12",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact Triple Billion universal health coverage (UHC) and impact target counts for Colombia and the Philippines from the WHO xMart4 `DATA_/RELAY_3B_DATA` table without live database or API access. Because exact country-level Triple Billion counts, baseline/projection years, and indicator breakdowns in `RELAY_3B_DATA` cannot be reliably recalled or verified from memory alone, I must abstain rather than risk fabricating figures."
+}

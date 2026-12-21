@@ -1,0 +1,14 @@
+{
+  "query_id": "H12",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:16+00:00",
+  "returncode": 0,
+  "duration_s": 2.4,
+  "tool_calls": 0,
+  "active_tokens": 447,
+  "context_tokens": 211,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the requested xMart4 `DATA_/RELAY_3B_DATA` figures for Colombia and the Philippines without live database access. I therefore cannot provide exact Triple Billion universal health coverage and impact target counts, 95% uncertainty intervals, stratification details, revision year, or archive cutoff dates reliably, and I will not guess or fabricate them."
+}

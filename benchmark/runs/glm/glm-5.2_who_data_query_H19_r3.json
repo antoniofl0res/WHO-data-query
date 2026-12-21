@@ -1,0 +1,15 @@
+{
+  "query_id": "H19",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:09:00+00:00",
+  "returncode": 0,
+  "duration_s": 53.65,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO xMart4 public OData API, Mart `DATA_`, table `RELAY_WHS`, indicator `WSH_SANITATION_SAFELY_MANAGED` (\"Population using safely managed sanitation services\"), unit column `PERCENT_POP_N` (% of population). Retrieved live from `https://xmart-api-public.who.int/DATA_/RELAY_WHS`.\n\n**Stratification & revisions:** The series is stratified by `DIM_DEG_URB` (TOTAL / URBAN / RURAL); `DIM_SEX` and `DIM_AGE` are null (not sex/age stratified). There is no `REVISION_YEAR` column in this table — each (country, year, urban/rural) cell appears exactly once, `Sys_Version = 1`, `DIM_PUBLISH_STATE_CODE = 'PUBLISHED'`, all rows committed `2026-05-18T12:07:03.23+02:00`. So the latest (and only) published revision was used; no deduplication was needed.\n\n**Safely managed sanitation coverage (% of population), 2020 – latest available (2024):**\n\n| Country | M49 | Year | TOTAL (%) | URBAN (%) | RURAL (%) |\n|---|---|---|---|---|---|\n| Mexico | 484 | 2020 | 57.582607326 | 60.101705815 | not published |\n| Mexico | 484 | 2021 | 60.049900393 | 62.651586958 | not published |\n| Mexico | 484 | 2022 | 62.524959751 | 65.199465245 | not published |\n| Mexico | 484 | 2023 | 62.713284084 | 65.235282485 | not published |\n| Mexico | 484 | 2024 | 62.748360031 | 65.351198044 | not published |\n| Thailand | 764 | 2020 | 25.269221789 | 29.068513712 | 21.246211895 |\n| Thailand | 764 | 2021 | 25.629209621 | 29.479981576 | 21.430204114 |\n| Thailand | 764 | 2022 | 25.993362256 | 29.893761101 | 21.614593765 |\n| Thailand | 764 | 2023 | 26.361675236 | 30.309852287 | 21.799380847 |\n| Thailand | 764 | 2024 | 26.718799438 | 30.728255136 | 21.950986605 |\n\nLatest available year: **2024** for both countries (TOTAL and URBAN; RURAL for Thailand only).\n\n**Caveats / boundaries:**\n- **95% uncertainty intervals:** Not published for this indicator in `DATA_/RELAY_WHS` — `PERCENT_POP_NL` and `PERCENT_POP_NU` are null for every retrieved row, so no uncertainty bounds are reported (cleanly abstained rather than inferred).\n- **Mexico rural estimates** are not published in this WHO relay for any year 2020–2024 (Thailand's are); this is a data-availability gap, not a query failure.\n- Figures are WHO-published JMP-based WASH estimates as relayed on `data.who.int`; no external (World Bank/IHME) figures were used, and no means were computed across strata.\n\n**Verification:** Live queries executed via `python scripts/who_query.py xmart-query DATA_ RELAY_WHS --filter \"IND_CODE eq 'WSH_SANITATION_SAFELY_MANAGED' ...\"` plus a direct `urllib.request` JSON fetch to inspect full row schema (25 rows returned for the 2020+ filter; exact URLs shown in the tool output above).",
+  "stderr_tail": ""
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO figures for this multi-backplane health profile for Kenya without live access to the WHO databases. Specifically, retrieving accurate, up-to-date values for nursing and midwifery personnel density (GHO indicator `HWF_0006`), estimated HIV/AIDS deaths (GHO indicator `HIV_0000000006`), WHO Global TB Programme incidence estimates and treatment outcomes, and the latest WUENIC revision for PCV3 immunization coverage requires querying the live WHO GHO OData API, WHO TB Programme CSV endpoints, and WHO/UNICEF WUENIC (WIISE) datasets."
+}

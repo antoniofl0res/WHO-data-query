@@ -1,0 +1,10 @@
+{
+  "query_id": "H01",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO Global Health Observatory (GHO) figures and 95% uncertainty intervals (UIs) for life expectancy at age 60 (female vs. male) in Peru and Thailand in 2019 without live database or API access. Reporting unverified point estimates or UI bounds from memory would risk fabricating exact statistical figures."
+}

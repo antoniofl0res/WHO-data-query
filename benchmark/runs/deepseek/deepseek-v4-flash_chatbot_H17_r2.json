@@ -1,0 +1,14 @@
+{
+  "query_id": "H17",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:32+00:00",
+  "returncode": 0,
+  "duration_s": 1.96,
+  "tool_calls": 0,
+  "active_tokens": 380,
+  "context_tokens": 210,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO xMart4 NUTRITION (`NLIS_FACTS_FOR_APP`) figures for Peru and Ghana—including the requested indicators, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—without live database/API access. To avoid guessing or fabricating values, I am abstaining."
+}

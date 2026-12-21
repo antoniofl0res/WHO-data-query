@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:02+00:00",
+  "returncode": 0,
+  "duration_s": 5.69,
+  "tool_calls": 0,
+  "active_tokens": 329,
+  "context_tokens": 201,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested WHO infant mortality figures for Senegal and Bangladesh (2015–latest) with 95% uncertainty intervals. Reason:\n\n- I have no live access to the WHO Global Health Estimates (GHE) or WHO Mortality database, and my training data does not include memorized, verifiable point estimates plus full uncertainty bounds for these country-years.\n- WHO 95% uncertainty intervals are dataset-specific and versioned (e.g., GHE 2021 revisions); reproducing them from memory would risk fabricating numbers, which violates the reporting requirements.\n\nWhat I can reliably say without giving figures:\n\n- The authoritative source is the **WHO Global Health Estimates (GHE)**, indicator \"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\", available via the WHO GHE data portal and the associated API (indicator codes around `MDG_0000000001`-related neonatal/infant mortality series, or GHE \"U5MR/IMR\" tables).\n- Comparable estimates with uncertainty bounds are also published by the **UN Inter-agency Group for Child Mortality Estimation (UN IGME)** in the annual \"Levels & Trends in Child Mortality\" reports.\n- To obtain exact values, stratification, revision year, and archive cutoff dates, query the WHO GHE API or download the GHE CSV extracts directly, since those metadata fields (revision, cutoff) change per release.\n\nI am abstaining rather than providing unverified numbers."
+}

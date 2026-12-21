@@ -1,0 +1,15 @@
+{
+  "query_id": "H13",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T21:59:13+00:00",
+  "returncode": 0,
+  "duration_s": 57.95,
+  "tool_calls": 11,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global Health Observatory (GHO) OData API (`ghoapi.azureedge.net`), live queries on WUENIC indicators:\n- PCV3: `https://ghoapi.azureedge.net/api/PCV3` (\"Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC)\")\n- Hib3: `https://ghoapi.azureedge.net/api/WHS4_129` (\"Hib (Hib3) immunization coverage among 1-year-olds (%) (WUENIC)\")\n\n**Revision used:** The API returns one row per country-year; the latest revision corresponds to the WUENIC 2025 data release (record `Date` = 2025-07-14T16:23:12.92+02:00 for all queried 2020–2023 rows). All values below are from that latest revision.\n\n**PCV3 coverage (%), by year:**\n\n| Country | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|\n| Kenya | 92 | 94 | 93 | 91 |\n| Ghana | 95 | 98 | 99 | 96 |\n| Vietnam | 0 | 0 | 0 | 0 |\n\n**Hib3 coverage among 1-year-olds (%), by year:**\n\n| Country | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|\n| Kenya | 93 | 95 | 94 | 93 |\n| Ghana | 94 | 98 | 99 | 95 |\n| Vietnam | 94 | 83 | 91 | 65 |\n\n**Uncertainty intervals:** None. WHO publishes WUENIC coverage as single point estimates; the GHO `Low`/`High` fields were null for every retrieved record, so no 95% uncertainty intervals are published for these indicators and none are reported here.\n\n**Qualitative/stratification notes:** WUENIC coverage is a national-level, non-stratified estimate (Dim1–Dim3 = null); no sex/age/urban-rural/severity breakdown exists for these indicators, so none is reported. Vietnam's PCV3 = 0 reflects no reported PCV coverage (Vietnam had not introduced PCV into the routine national schedule during this period per WUENIC; the API reports the value 0 with no comment).\n\n**Note:** The API also contains newer years (2024/2025, dated 2026-07-14), but these fall outside the requested 2020–2023 window. No COVID-19 WHDH feeds were queried (not relevant to this request).",
+  "stderr_tail": ""
+}

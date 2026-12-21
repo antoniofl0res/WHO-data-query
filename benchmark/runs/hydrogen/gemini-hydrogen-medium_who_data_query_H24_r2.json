@@ -1,0 +1,10 @@
+{
+  "query_id": "H24",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 91.776,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nOfficial WHO Global TB Programme data dictionary definitions (retrieved from the WHO Global TB Programme dictionary CSV dataset via who_query.py tb-data dictionary):\n\n- **e_inc_tbhiv_100k** (Dataset: Estimates):\n  Estimated incidence of TB cases who are HIV-positive per 100 000 population\n- **\budget_cpp_mdr** (Dataset: Budget):\n  Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars)"
+}

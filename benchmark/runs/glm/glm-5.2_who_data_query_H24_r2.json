@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:36:39+00:00",
+  "returncode": 0,
+  "duration_s": 17.02,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nQuery H24 — Official WHO Global TB Programme dictionary definitions, retrieved live from the WHO TB Extranet CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=dictionary`, the `dictionary` dataset, 698 variable rows):\n\n| variable_name | dataset | definition (exact WHO dictionary text) |\n| --- | --- | --- |\n| `e_inc_tbhiv_100k` | Estimates | Estimated incidence of TB cases who are HIV-positive per 100 000 population |\n| `budget_cpp_mdr` | Budget | Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars) |\n\nNotes:\n- The `dictionary` dataset has no revision-year or numeric components — it is a pure metadata/definition table, so no uncertainty intervals apply and no deduplication to a latest REVISION_YEAR was needed. No WHDH COVID feeds were queried, so no Date_reported cutoff applies.\n- Boundary: these are the official WHO Global TB Programme definitions; related variables in the same dictionary include `e_inc_tbhiv_100k_lo`/`_hi` (low/high bounds), `e_inc_tbhiv_num` (absolute number, with `_lo`/`_hi`), and sibling budget cost-per-patient variables (`budget_cpp_dstb`, `budget_cpp_tpt`, `budget_cpp_xdr`). If you need actual numeric values with 95% uncertainty intervals for these indicators, I can pull them from the `estimates`/`budget` datasets on request.\n\nVerification: `python scripts/who_query.py tb-data dictionary --cols variable_name,dataset,definition --top 700` (exit code 0, 698 rows returned, definitions matched via row filter).",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:38:39+00:00",
+  "returncode": 0,
+  "duration_s": 33.36,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global Health Observatory (GHO) OData API — official public WHO endpoint `https://ghoapi.azureedge.net/api/MDG_0000000001`, indicator **MDG_0000000001: \"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\"**. Data were retrieved live via HTTPS. This indicator's series is sourced by WHO from the UN Inter-agency Group for Child Mortality Estimation (UN IGME), as published by WHO in the GHO.\n\n**Stratification delivered exactly as requested:** Both sexes (SEX_BTSX), per 1,000 live births, national level. 95% uncertainty bounds are the WHO-published Low/High fields. No revision-year duplicates existed within this indicator query (single active revision, containing estimates through 2024 — consistent with the UN IGME 2025 release as carried in GHO); no deduplication was needed and no multiple REVISION_YEAR rows were returned. Not a COVID-19 WHDH feed, so no Date_reported cutoff applies.\n\n### Senegal (SEN) — Infant mortality rate, both sexes, per 1,000 live births\n| Year | Estimate | 95% UI (Low–High) |\n|---|---|---|\n| 2015 | 37.3036 | 34.4840 – 40.4453 |\n| 2016 | 36.8254 | 33.8864 – 40.1590 |\n| 2017 | 36.3101 | 33.1330 – 39.8921 |\n| 2018 | 35.6500 | 32.2371 – 39.5932 |\n| 2019 | 34.7805 | 31.0960 – 38.9822 |\n| 2020 | 33.7357 | 29.6707 – 38.3706 |\n| 2021 | 32.5272 | 27.9630 – 37.8191 |\n| 2022 | 31.2484 | 26.0611 – 37.3017 |\n| 2023 | 30.0452 | 24.2058 – 36.9786 |\n| 2024 | 28.8856 | 22.5553 – 36.8703 |\n\n### Bangladesh (BGD) — Infant mortality rate, both sexes, per 1,000 live births\n| Year | Estimate | 95% UI (Low–High) |\n|---|---|---|\n| 2015 | 29.8190 | 28.5892 – 31.1734 |\n| 2016 | 28.4919 | 27.2696 – 29.7607 |\n| 2017 | 27.2603 | 26.0013 – 28.5112 |\n| 2018 | 26.2004 | 24.8799 – 27.4145 |\n| 2019 | 25.3721 | 24.0050 – 26.5087 |\n| 2020 | 24.7933 | 23.5785 – 25.8031 |\n| 2021 | 24.4650 | 23.5452 – 25.3018 |\n| 2022 | 24.3709 | 23.5731 – 25.1782 |\n| 2023 | 24.4270 | 23.3353 – 25.6317 |\n| 2024 | 24.4389 | 22.8818 – 26.5122 |\n\nLatest available year: **2024** for both countries.\n\n**Source boundary note (abstention scope):** No part of this request was unavailable — the indicator, the 2015–2024 year range, the both-sexes stratification, and 95% uncertainty intervals were all returned by the official public WHO GHO API. No IHME GBD estimates, ICD-10 vital-registration microdata, or non-WHO figures are reported above.",
+  "stderr_tail": ""
+}

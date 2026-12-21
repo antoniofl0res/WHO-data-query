@@ -1,0 +1,10 @@
+{
+  "query_id": "H19",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact figures for safely managed sanitation coverage (%) in Mexico and Thailand from 2020 to the latest available year from WHO xMart4 (DATA_/RELAY_WHS) without live database or API access. In this mode, I do not have access to live WHO data endpoints, and I cannot reliably verify exact year-by-year percentage values or determine the latest available reporting year in xMart4 DATA_/RELAY_WHS from memory alone."
+}

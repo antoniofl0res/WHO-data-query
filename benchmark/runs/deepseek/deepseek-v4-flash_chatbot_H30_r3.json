@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:51+00:00",
+  "returncode": 0,
+  "duration_s": 3.05,
+  "tool_calls": 0,
+  "active_tokens": 626,
+  "context_tokens": 213,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot fulfill Query ID H30 under the stated requirements. The requested data are not retrievable as described through official WHO public APIs:\n\n- **Raw ICD-10 vital-registration individual death microdata**: WHO public APIs/portals do not provide public individual-level death microdata via API. WHO mortality data are generally available as aggregated cause-, age-, sex-, country-, and year-specific tables, with access/use conditions; individual vital-registration microdata would typically require national authority or controlled-access procedures.\n- **IHME GBD DALYs**: These are produced and distributed by IHME, not WHO. GBD DALY estimates and uncertainty intervals are available through IHME’s GBD Results Tool/GHDx under IHME terms, not via WHO public APIs.\n- Without live database access, I cannot reliably verify exact WHO figures, 95% uncertainty intervals, exact stratification, revision year, or archive cutoff dates, and I should not guess or fabricate them.\n\nAccordingly, I cleanly abstain rather than provide unverified numbers."
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Raw WHO snapshots (DO NOT redistribute under MIT; see DATA_LICENSE.md)
+benchmark/_snapshots/
+benchmark/runs/*.raw.json
+*.csv.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+benchmark/_baseline_workdir/
+benchmark/_skill_workdir/
+benchmark/runs/glm54/
+benchmark/runs/neon/
+
+# Superseded local drafts
+manuscript/WHO_Data_Query_Preprint_v[1-4].md
+manuscript/kickoff_status.md
+manuscript/Figure1_Workflow_and_Benchmark.png
+
+

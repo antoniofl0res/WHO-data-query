@@ -1,0 +1,10 @@
+{
+  "query_id": "H26",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 1,
+  "duration_s": 25.0,
+  "answer_text": "From the WHO WHDH daily COVID-19 CSV feed (`https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-daily-data.csv`):\n\n- **Archive cutoff date (maximum `Date_reported` in feed):** `2026-11-29`\n- **Mexico (`MX`):**\n  - Peak daily reported COVID-19 deaths (`New_deaths`): **1,495** (`1495`)\n  - Exact `Date_reported`: **`2021-01-22`**\n- **Argentina (`AR`):**\n  - Peak daily reported COVID-19 deaths (`New_deaths`): **926**\n  - Exact `Date_reported`: **`2021-05-26`**"
+}

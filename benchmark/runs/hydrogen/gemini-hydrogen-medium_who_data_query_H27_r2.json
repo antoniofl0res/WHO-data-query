@@ -1,0 +1,10 @@
+{
+  "query_id": "H27",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 8,
+  "duration_s": 28.2,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nCOVID-19 booster uptake (`PERSONS_BOOSTER_ADD_DOSE_PER100`) for Peru and Viet Nam from the WHO World Health Data Hub (WHDH) vaccination feed (`https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv`, queried via `who_query.py whdh-covid vaccination --countries PER,VNM`):\n\n| Country | ISO3 | WHO Region | Data Source | DATE_UPDATED Cutoff | PERSONS_BOOSTER_ADD_DOSE_PER100 | PERSONS_BOOSTER_ADD_DOSE | PERSONS_LAST_DOSE_PER100 | TOTAL_VACCINATIONS |\n| :--- | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: |\n| Peru | PER | AMRO | REPORTING | 2023-12-29 | 67.0 | 22,245,062 (`2.2245062E7`) | 87.0 | 91,328,338 (`9.1328338E7`) |\n| Viet Nam | VNM | WPRO | REPORTING | 2023-06-30 | 60.0 | 57,975,220 (`5.797522E7`) | 88.0 | 266,492,149 (`2.66492149E8`) |\n\n**Notes & Staleness Boundary:**\n- Both records come from the frozen 2023 WHO WHDH `vaccination-data.csv` historical snapshot (`DATA_SOURCE = REPORTING`) and should not be treated as real-time surveillance.\n- Peru's `DATE_UPDATED` cutoff is `2023-12-29` (`PERSONS_BOOSTER_ADD_DOSE_PER100` = `67.0` per 100 population).\n- Viet Nam's `DATE_UPDATED` cutoff is `2023-06-30` (`PERSONS_BOOSTER_ADD_DOSE_PER100` = `60.0` per 100 population)."
+}

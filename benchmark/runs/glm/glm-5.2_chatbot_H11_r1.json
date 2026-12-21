@@ -1,0 +1,14 @@
+{
+  "query_id": "H11",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:20+00:00",
+  "returncode": 0,
+  "duration_s": 7.01,
+  "tool_calls": 0,
+  "active_tokens": 289,
+  "context_tokens": 182,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the requested data. Reasons:\n\n1. **No live database access**: I have no connection to WHO xMart4, SCORE (Survey Count Roadmap for health data systems), or any WHO API. I cannot query current rounds of the Essential Health Services continuity pulse survey for Ethiopia or Bangladesh.\n\n2. **Specificity required exceeds reliable knowledge**: The request requires exact figures, 95% uncertainty intervals, exact stratification (e.g., by region, service domain, facility type), survey round identifiers, revision year, and archive cutoff dates. I do not have this level of verified detail in my training data, and any numbers I produced would risk being fabricated or outdated.\n\n3. **Data currency risk**: Pulse survey rounds are periodically revised and re-published; recalling approximate figures could mislead, especially given the abstention requirement.\n\n**Recommended next steps:**\n- Access the SCORE/xMart4 platform directly via WHO (https://xmart4data.who.int) for the pulse survey indicator extracts.\n- Contact the WHO SCORE technical team or the WHO country offices for Ethiopia and Bangladesh for official microdata and documentation.\n- Consult the published WHO \"Third round of the global pulse survey on continuity of essential health services during the COVID-19 pandemic\" report for global and regional aggregates with caveats on country-level reporting.\n\nI will not guess at figures, intervals, or dates."
+}

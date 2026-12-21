@@ -1,0 +1,14 @@
+{
+  "query_id": "H06",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:03+00:00",
+  "returncode": 0,
+  "duration_s": 6.11,
+  "tool_calls": 0,
+  "active_tokens": 306,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures.\n\n**Reason for abstention:**\nCause-specific years of life lost (YLL) and ranked causes of death for Peru and Kenya from the WHO Global Health Estimates (GHE) require querying the live WHO GHE database or relay tables. As a standard chatbot with no Python execution, no shell, and no live WHO API access, I cannot retrieve or verify the exact current WHO figures.\n\n**Specifically, I cannot reliably provide:**\n- Exact YLL counts by cause for Peru and Kenya\n- Exact 95% uncertainty intervals per cause\n- The precise ranking of top causes of death\n- The specific GHE revision year (e.g., 2021 vs. 2024 estimates) and archive cutoff dates applying to the version you need\n\nRecalling such granular numbers from memory would carry a high risk of fabrication, which the reporting requirements explicitly prohibit.\n\n**How to obtain the data:**\n- WHO Global Health Estimates portal: https://www.who.int/data/global-health-estimates\n- WHO Athena/GHO indicator repository (GHE YLL tables, filterable by country: Peru, Kenya)\n- WHO Mortality Database for cross-checking cause-of-death rankings\n- IHME Global Burden of Disease (alternative source, not WHO)\n\nIf you can paste the raw table output from a WHO query, I can help you format, rank, and interpret the figures accurately."
+}

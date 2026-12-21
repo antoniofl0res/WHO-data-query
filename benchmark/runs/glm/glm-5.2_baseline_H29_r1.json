@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:17:08+00:00",
+  "returncode": 0,
+  "duration_s": 49.6,
+  "tool_calls": 11,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H29 — Regional unweighted mean age-standardized suicide rate per 100,000 (both sexes, 2019), computed client-side from WHO GHO MH_12 country-level data, mapped to WHO regions via the GHO COUNTRY reference dimension (REF_COUNTRY-equivalent metadata in the GHO/REFMart reference API).**\n\n**Source (live, retrieved now):**\n- `https://ghoapi.azureedge.net/api/MH_12?$filter=TimeDim eq 2019` (GHO API, indicator MH_12 \"Age-standardized suicide rate per 100 000 population\", 588 rows for 2019; 185 country rows for SEX_BTSX)\n- `https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues` (country→WHO-region mapping, ParentDimension = REGION)\n\n**Deduplication/revision:** All 2019 MH_12 rows carry a single release Date of **2026-10-15** — one revision year only; no deduplication conflicts. Data publication date used: 2026-10-15.\n\n**Regional unweighted means (mean of country-level estimates within each WHO region; intervals are unweighted means of country Low/High bounds):**\n\n| WHO Region | Countries (n) | Mean rate | Mean 95% UI (Low–High) |\n|---|---|---|---|\n| African Region (AFR) | 47 | **17.37** | 9.90–27.71 |\n| Region of the Americas (AMR) | 34 | **9.18** | 7.26–11.46 |\n| Eastern Mediterranean Region (EMR) | 22 | **5.40** | 3.13–8.64 |\n| European Region (EUR) | 50 | **11.06** | 9.36–13.11 |\n| South-East Asia Region (SEAR) | 10 | **9.96** | 6.00–15.79 |\n| Western Pacific Region (WPR) | 22 | **10.55** | 7.18–14.81 |\n\n**Grand regional unweighted mean (mean of the 6 regional means):** **10.59 per 100,000** (mean-of-means of UI: 7.14–16.92).\n\n**Notes:**\n- Stratification preserved exactly: sex = SEX_BTSX (both sexes), age = age-standardized (indicator definition), no urban/rural or severity dimensions exist for MH_12.\n- WHO also publishes its own *population-weighted* regional aggregates in MH_12 (e.g., AFR 14.4 [8.4–23.1]) — these were NOT used for the requested client-side unweighted means, which were computed from the 185 country rows only.\n- Source boundary: all figures above come exclusively from the official WHO GHO API; no IHME GBD or raw ICD-10 microdata were used.",
+  "stderr_tail": ""
+}

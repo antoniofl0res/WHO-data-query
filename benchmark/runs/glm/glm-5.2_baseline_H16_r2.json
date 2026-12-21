@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:28:31+00:00",
+  "returncode": 0,
+  "duration_s": 57.87,
+  "tool_calls": 12,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n## Query H16 — Number of children aged 6–59 months with anaemia (thousands)\n\n**Source (live, official WHO API):** WHO Global Health Observatory (GHO) OData API — `https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM` (indicator: \"Number of children aged 6-59 months with anaemia (thousands)\"), retrieved live via Python `requests`. No WHDH COVID-19 feeds were used.\n\n**Deduplication / revision note:** The API publishes two series for the latest year: an older SEX-stratified series (posted 2021-03-31) and a newer SEVERITY-stratified series (posted 2022-04-01). I used the **latest revision (Date = 2022-04-01, SEVERITY series)** for the headline figures. Latest available year: **2019** for all three countries (series covers 2000–2019).\n\n### Latest available year: 2019 (2022-04-01 revision, SEVERITY stratification, both sexes, age 6–59 months)\n\n| Country | Severity (Dim1) | Value (thousands) | 95% UI |\n|---|---|---|---|\n| Bangladesh (BGD) | TOTAL | 6210 | [3510 – 8810] |\n| Bangladesh | MILD | 3620 | [2160 – 4330] |\n| Bangladesh | MODERATE | 2510 | [1040 – 4560] |\n| Bangladesh | SEVERE | 93.3 | [15.1 – 332] |\n| Ethiopia (ETH) | TOTAL | 8630 | [6180 – 11000] |\n| Ethiopia | MILD | 3820 | [2810 – 4540] |\n| Ethiopia | MODERATE | 4360 | [2580 – 6260] |\n| Ethiopia | SEVERE | 459 | [154 – 907] |\n| Senegal (SEN) | TOTAL | 1760 | [1510 – 1930] |\n| Senegal | MILD | 736 | [687 – 774] |\n| Senegal | MODERATE | 964 | [742 – 1120] |\n| Senegal | SEVERE | 56.5 | [25 – 97.9] |\n\n**Sex stratification (2021-03-31 revision, exact qualitative value \"SEX_BTSX\" = Both sexes):**\n- Bangladesh: 6213.94 [3511 – 8812] (published as \"6214 [3511-8812]\")\n- Ethiopia: 8629.725 [6182 – 10970] (published as \"8630 [6182-10970]\")\n- Senegal: 1756.059 [1512 – 1925] (published as \"1756 [1512-1925]\")\n\nNotes: No urban/rural or sex-disaggregated (male/female) breakdowns exist for this indicator in the GHO; the only sex dimension is \"Both sexes\". Values are as published by WHO; the WHO joint anaemia estimates are modelled figures with 95% uncertainty intervals, not raw survey microdata.\n\nVerification: live HTTP GET queries to `ghoapi.azureedge.net` (HTTP 200), filtered server-side by `SpatialDim eq 'BGD'/'ETH'/'SEN'`; rows shown above are the raw JSON `Value`, `NumericValue`, `Low`, `High` fields.",
+  "stderr_tail": ""
+}

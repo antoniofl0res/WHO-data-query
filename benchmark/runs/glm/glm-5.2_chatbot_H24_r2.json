@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:59:00+00:00",
+  "returncode": 0,
+  "duration_s": 8.08,
+  "tool_calls": 0,
+  "active_tokens": 486,
+  "context_tokens": 186,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the official, verbatim WHO Global TB Programme dictionary definitions, exact revision metadata, or archive cutoff dates for these two variables without live access to the WHO TB data dictionary and database.\n\nWhat I can offer is general, unverified context, which should NOT be treated as official definitions:\n\n- **e_inc_tbhiv_100k**: In WHO TB reporting, this variable name conventionally refers to the estimated number of incident TB cases co-infected with HIV, expressed per 100,000 population. It is a modeled estimate (not a directly counted figure) and would typically carry uncertainty intervals produced by WHO's estimation process. However, I cannot verify the exact dictionary wording, the current revision, or the precise uncertainty interval methodology.\n\n- **budget_cpp_mdr**: This name conventionally suggests a budget/cost-per-patient figure related to MDR-TB (multidrug-resistant TB) treatment. I cannot confirm the exact denominator (e.g., patients enrolled, treated, or notified), the currency, the cost components included, or the official dictionary definition. Details like whether it covers only second-line drugs or the full treatment package materially change the meaning and I cannot verify them.\n\nTo obtain authoritative answers, I recommend:\n1. The WHO Global TB Programme's \"Definitions and reporting framework for tuberculosis\" (current revision, WHO/HTM/TB) and the companion data dictionary published with the annual Global TB Report data downloads (available at who.int/tb).\n2. The WHO Global TB Database web interface (extranet.who.int) and its downloadable data dictionary/codebook, which lists each variable, its unit, stratification (e.g., country × year), and last-updated dates.\n3. Direct correspondence with the WHO Global TB Programme (tbdata@who.int) for revision and archive cutoff confirmations.\n\nI am abstaining from providing exact definitions, figures, uncertainty intervals, or revision dates because doing so without live verification would risk fabricating official-sounding content."
+}

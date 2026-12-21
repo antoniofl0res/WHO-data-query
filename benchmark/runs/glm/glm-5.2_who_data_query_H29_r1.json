@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:23:27+00:00",
+  "returncode": 0,
+  "duration_s": 82.25,
+  "tool_calls": 14,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n## Query H29 — Regional unweighted mean age-standardized suicide rate (per 100,000, both sexes, 2019)\n\n**Data sources (live, official WHO APIs):**\n- GHO OData v4: `https://ghoapi.azureedge.net/api/MH_12` — 185 country-level observations, filtered `TimeDim eq 2019 and Dim1 eq 'SEX_BTSX' and SpatialDimType eq 'COUNTRY'` (stratification preserved exactly: sex = both sexes; MH_12 is age-standardized by construction; no additional sex/age/urban-rural/severity breakdowns apply to this indicator).\n- Region mapping: `https://xmart-api-public.who.int/REFMART/REF_COUNTRY` (249 rows; `CODE_ISO_3` → `GRP_WHO_REGION`), joined client-side on the GHO ISO-3 `SpatialDim`. All 185 countries mapped; 0 unmapped.\n- Aggregation: unweighted mean computed client-side (per skill rule, no server-side `$apply` on GHO). This is a client-side statistic, not a WHO-published regional figure.\n\n**Results (unweighted mean of country-level MH_12 values per WHO region):**\n\n| WHO region | n countries | Mean rate (per 100,000) | Mean of 95% UI lower bounds | Mean of 95% UI upper bounds |\n|---|---|---|---|---|\n| AFR (Africa) | 47 | 17.37 | 9.90 | 27.71 |\n| AMR (Americas) | 34 | 9.18 | 7.26 | 11.46 |\n| SEAR (South-East Asia) | 10 | 9.96 | 6.00 | 15.79 |\n| EUR (Europe) | 50 | 11.06 | 9.36 | 13.11 |\n| EMR (Eastern Mediterranean) | 22 | 5.40 | 3.13 | 8.64 |\n| WPR (Western Pacific) | 22 | 10.55 | 7.18 | 14.81 |\n\n**Uncertainty intervals:** Every country-level row carries WHO-published 95% UIs (`Low`/`High`, e.g., AGO 18.7 [10.9–29.2]). Since the request asks for a client-side unweighted mean, I also report the unweighted mean of the published lower and upper bounds (middle columns above). Note these are arithmetic means of bounds, not a propagated interval — WHO publishes its own population-weighted regional aggregates separately in GHO (e.g., AFR 2019 both sexes: 14.4 [8.4–23.1]).\n\n**Revision handling:** MH_12 (GHO) has no `REVISION_YEAR` dimension — each (country, 2019, SEX_BTSX) appears exactly once (row `Date` = 2026-10-15 publication timestamp), so no deduplication was needed; the single published revision was used.\n\n**Boundaries:** All figures above originate from the WHO GHO API and the WHO xMart4 REFMART reference mart. No IHME/GBD, World Bank, or ICD-10 microdata sources were used or relabeled.",
+  "stderr_tail": ""
+}

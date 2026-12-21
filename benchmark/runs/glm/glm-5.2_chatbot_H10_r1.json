@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:13+00:00",
+  "returncode": 0,
+  "duration_s": 4.69,
+  "tool_calls": 0,
+  "active_tokens": 243,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the exact WHO figures for this request (raised blood pressure/hypertension prevalence among adults in Ghana and Peru from the WHO NCD Country Capacity Survey / national risk-factor surveys) with the required precision — including exact point estimates, 95% uncertainty intervals, stratification details, revision year, and archive cutoff dates — because I have no live access to WHO databases or APIs, and I cannot reliably recall these specific numbers from memory without risk of fabricating values.\n\nProviding guessed estimates for a quantitative epidemiological data request would violate the reporting requirements you specified.\n\n**Suggested authoritative sources for this query:**\n- WHO Global Health Observatory (GHO) data repository — NCD risk factors (raised blood pressure)\n- WHO NCD Country Capacity Survey (CCS) reports and WHO Global Report on Hypertension (2023)\n- WHO Global NCD Progress Monitor for Ghana and Peru\n- STEPS surveys conducted in-country (e.g., Ghana STEPS, Peru national NCD surveys)\n\nThese can be accessed directly at who.int data portals for verified, citable figures with intervals and metadata."
+}

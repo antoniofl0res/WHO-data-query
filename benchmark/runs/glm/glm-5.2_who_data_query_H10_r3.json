@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:50:54+00:00",
+  "returncode": 0,
+  "duration_s": 15.9,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H10 — WHO NCD Country Capacity Survey indicator: \"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension\" (GHO indicator `NCD_CCS_BP_SVY`)**\n\nData retrieved live from the official WHO GHO OData v4 API (`https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY`), filtered to `SpatialDim in ('GHA','PER')`.\n\n| Country | SpatialDimType | WHO Region (Parent) | Survey Year (TimeDim) | Dim1/Dim2 | NumericValue | Low | High | Value (qualitative) | Date published |\n|---|---|---|---|---|---|---|---|---|---|\n| Ghana (GHA) | COUNTRY | AFR | 2021 | none | null | null | null | **No** | 2022-04-25 |\n| Peru (PER) | COUNTRY | AMR | 2021 | none | null | null | null | **Yes** | 2022-04-25 |\n\nNotes per reporting requirements:\n- **Qualitative indicator:** `NumericValue` is null by design; the published text values are reported verbatim (\"No\" for Ghana, \"Yes\" for Peru). No numeric means or transformations were computed.\n- **95% uncertainty intervals:** None published by WHO for this indicator (`Low`/`High` are null).\n- **Stratification:** The indicator is not disaggregated by sex, age, urban/rural, or severity (Dim1/Dim2 empty).\n- **Revisions:** Only one row per country exists (latest revision: 2021 survey round, NCD CCS 2021 cycle, published 2022-04-25) — no deduplication needed; 2021 is the revision year used.\n- **Source boundary:** This is the official WHO NCD Country Capacity Survey qualitative indicator. Raw national survey microdata (e.g., STEPS microdata) are not served via these public WHO APIs and were not requested here; no external (IHME GBD, national ministry) data was used. No WHDH COVID-19 feeds were queried, so no archive cutoff applies.\n\nVerification: command run — `python scripts/who_query.py gho-data NCD_CCS_BP_SVY --countries GHA,PER --top 50` (exit code 0; @odata.count = 2 rows, as shown above).",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H17",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:37+00:00",
+  "returncode": 0,
+  "duration_s": 5.34,
+  "tool_calls": 0,
+  "active_tokens": 233,
+  "context_tokens": 189,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures for Query ID H17.\n\n**Reason for abstention:**\n- I have no live access to the WHO xMart4 NUTRITION (NLIS_FACTS_FOR_APP) database, and I cannot execute API queries or run code.\n- While I have general knowledge that Peru and Ghana have nutrition indicators tracked by WHO (e.g., stunting, wasting, overweight prevalence among children under 5, anemia, exclusive breastfeeding), I cannot reliably reproduce the exact point estimates, 95% uncertainty intervals, stratification breakdowns, revision years, or archive cutoff dates from that specific database without verification.\n- Providing recalled figures from memory would risk fabricating or misattributing numbers that do not match the current xMart4 extract, which violates the strict reporting requirements.\n\n**Recommended next step:**\nQuery the WHO xMart4 NUTRITION data mart directly (via the WHO GHO/xMart data portal or the Global Health Observatory) filtering on `COUNTRY IN ('PER','GHA')`, or contact the WHO Nutrition team for the official extract with uncertainty intervals and metadata."
+}

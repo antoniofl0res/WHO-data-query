@@ -1,0 +1,10 @@
+{
+  "query_id": "H10",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 5,
+  "duration_s": 18.5,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n### Recent National Adult Risk-Factor Survey Covering Raised Blood Pressure / Hypertension (WHO NCD CCS)\n\n- **Source:** WHO Global Health Observatory (GHO) OData v4 API (`https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY`)\n- **Indicator Code:** `NCD_CCS_BP_SVY`\n- **Indicator Name:** *Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension* (Status: `ACTIVE`)\n- **Indicator Type:** Qualitative / policy indicator (`NumericValue = null`; categorical response stored in `Value`; 0 applicable disaggregation dimensions)\n\n#### Country Results (`TimeDim = 2021`, all available records)\n\n| Country | ISO-3 (`SpatialDim`) | WHO Region (`ParentLocationCode`) | Year (`TimeDim`) | Response (`Value`) | `NumericValue` | Last Updated (`Date`) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ghana | `GHA` | `AFR` | 2021 | **No** | `null` | `2022-04-25T15:23:45+02:00` |\n| Peru | `PER` | `AMR` | 2021 | **Yes** | `null` | `2022-04-25T15:23:46+02:00` |\n\n**Summary:** According to the WHO NCD Country Capacity Survey (CCS) data for 2021, **Peru** reported having conducted a recent national adult risk-factor survey covering raised blood pressure/hypertension (`Value = \"Yes\"`), whereas **Ghana** reported that it had not (`Value = \"No\"`)."
+}

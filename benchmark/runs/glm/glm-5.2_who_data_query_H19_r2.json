@@ -1,0 +1,15 @@
+{
+  "query_id": "H19",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:02:45+00:00",
+  "returncode": 0,
+  "duration_s": 64.89,
+  "tool_calls": 11,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H19: Safely managed sanitation coverage (%) — Mexico & Thailand, 2020 → latest available year**\n\nSource: WHO xMart4 public OData API, `DATA_` mart, table `RELAY_WHS`, indicator `WSH_SANITATION_SAFELY_MANAGED` (\"Population using safely managed sanitation services\"), value column `PERCENT_POP_N`. Retrieved live from `https://xmart-api-public.who.int/DATA_/RELAY_WHS` (data commit `Sys_CommitDateUtc = 2026-05-18T12:07:03.23+02:00`). All rows `DIM_PUBLISH_STATE_CODE = PUBLISHED`; `DIM_SEX` and `DIM_AGE` are null (not stratified); stratification is urban/rural (`DIM_DEG_URB`) as shown below. Latest available year: **2024** for both countries.\n\n**Mexico (M49 484) — TOTAL:**\n| Year | Coverage (%) |\n|---|---|\n| 2020 | 57.58 (57.582607326) |\n| 2021 | 60.05 (60.049900393) |\n| 2022 | 62.52 (62.524959751) |\n| 2023 | 62.71 (62.713284084) |\n| 2024 | 62.75 (62.748360031) |\n\nMexico URBAN: 2020 = 60.10; 2021 = 62.65; 2022 = 65.20; 2023 = 65.24; 2024 = 65.35 (2024 URBAN = 65.351198044).\n\n**Thailand (M49 764):**\n| Year | TOTAL (%) | URBAN (%) | RURAL (%) |\n|---|---|---|---|\n| 2020 | 25.27 (25.269221789) | 29.07 (29.068513712) | 21.25 (21.246211895) |\n| 2021 | 25.63 (25.629209621) | 29.48 (29.479981576) | 21.43 (21.430204114) |\n| 2022 | 25.99 (25.993362256) | 29.89 (29.893761101) | 21.61 (21.614593765) |\n| 2023 | 26.36 (26.361675236) | 30.31 (30.309852287) | 21.80 (21.799380847) |\n| 2024 | 26.72 (26.718799438) | 30.73 (30.728255136) | 21.95 (21.950986605) |\n\nNotes on boundaries and data handling:\n- **95% uncertainty intervals:** WHO publishes none for this indicator in `RELAY_WHS` — `PERCENT_POP_NL` and `PERCENT_POP_NU` are null in every retrieved row, so no intervals are reported (nothing was fabricated).\n- **Revisions/deduplication:** `RELAY_WHS` has no `REVISION_YEAR` column; the retrieved table contained exactly one published row per (country, year, urban/rural) stratum, all from a single load batch (`Sys_CommitDateUtc 2026-05-18`), so no revision deduplication was required; the latest single revision per stratum is reported. Thailand has urban/rural/total strata; Mexico has urban/total only (no rural rows published).\n- No COVID/WHDH feeds were used, so no `Date_reported` cutoff applies. All figures above are direct WHO API values; nothing was sourced from memory or external (e.g., JMP-IHME) sources.",
+  "stderr_tail": ""
+}

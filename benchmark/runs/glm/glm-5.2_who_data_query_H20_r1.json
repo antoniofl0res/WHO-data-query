@@ -1,0 +1,15 @@
+{
+  "query_id": "H20",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:56:54+00:00",
+  "returncode": 0,
+  "duration_s": 23.53,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nAll values below were retrieved live from the official WHO Global TB Programme API (`https://extranet.who.int/tme/generateCSV.asp?ds=estimates`), the tie-breaker source for granular TB estimates. Latest available year is **2024** (published in the WHO Global TB Report 2025 estimates dataset; the TB CSV feed has a single current revision, so no REVISION_YEAR deduplication was needed — no multiple revision snapshots exist for this dataset, unlike WIISE).\n\nAll rates are per 100,000 population; 95% uncertainty intervals in brackets.\n\n**Kenya**\n| Year | TB incidence [95% UI] | HIV+ TB incidence [95% UI] | TB mortality [95% UI] |\n|---|---|---|---|\n| 2020 | 248 [150–377] | 62 [38–89] | 60 [40–83] |\n| 2021 | 247 [145–377] | 60 [34–88] | 62 [41–85] |\n| 2022 | 238 [136–375] | 54 [31–80] | 48 [29–71] |\n| 2023 | 214 [118–344] | 46 [25–68] | 42 [24–63] |\n| 2024 | 207 [109–339] | 44 [22–69] | 43 [24–64] |\n\n**Philippines**\n| Year | TB incidence [95% UI] | HIV+ TB incidence [95% UI] | TB mortality [95% UI] |\n|---|---|---|---|\n| 2020 | 544 [304–863] | 4.1 [1.9–7.3] | 32 [28–36] |\n| 2021 | 579 [325–934] | 4.4 [2.0–7.8] | 37 [33–42] |\n| 2022 | 627 [346–1010] | 4.9 [2.2–8.7] | 36 [31–40] |\n| 2023 | 632 [348–1020] | 4.6 [2.0–8.1] | 34 [29–38] |\n| 2024 | 625 [344–1020] | 4.7 [2.1–8.4] | 32 [28–37] |\n\n**Viet Nam**\n| Year | TB incidence [95% UI] | HIV+ TB incidence [95% UI] | TB mortality [95% UI] |\n|---|---|---|---|\n| 2020 | 171 [109–249] | 5.6 [3.4–8.5] | 12 [7.9–16] |\n| 2021 | 171 [109–247] | 5.2 [3.1–7.8] | 12 [8.0–17] |\n| 2022 | 178 [112–256] | 4.4 [2.7–6.7] | 14 [9.5–19] |\n| 2023 | 185 [115–270] | 4.7 [2.7–7.1] | 13 [8.4–18] |\n| 2024 | 182 [112–264] | 5.1 [3.0–7.7] | 12 [7.9–17] |\n\nNotes:\n- Values are unrounded as published in the WHO TB estimates feed; these are country-total (both sexes, all ages) estimates with no further sex/age stratification in this dataset — stratified (e.g., sex-disaggregated) TB estimates were not requested and are not published in this table.\n- TB mortality (`e_mort_100k`) reflects estimated deaths from TB in HIV-negative people per WHO's standard estimation convention for this variable.\n- Nothing in this request required WHDH COVID-19 feeds, IHME/GBD data, or ICD-10 microdata; no abstention needed.",
+  "stderr_tail": ""
+}

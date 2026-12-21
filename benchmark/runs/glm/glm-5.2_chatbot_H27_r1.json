@@ -1,0 +1,14 @@
+{
+  "query_id": "H27",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:13+00:00",
+  "returncode": 0,
+  "duration_s": 5.8,
+  "tool_calls": 0,
+  "active_tokens": 346,
+  "context_tokens": 197,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the exact WHO figures for COVID-19 booster uptake (PERSONS_BOOSTER_ADD_DOSE_PER100) for Peru and Vietnam from the WHDH vaccination feed, including the DATE_UPDATED cutoff, for the following reasons:\n\n1. **No live data access**: I have no connection to the WHO API or the WHDH feed, so I cannot retrieve current values or the date-updated cutoff for this specific query.\n\n2. **Specificity risk**: This indicator is repeatedly revised as countries report cumulative booster doses and revised population denominators. Any figure I recalled (e.g., approximate booster coverage per 100 people) could be stale, misattributed, or conflated with older WHO or Our World in Data reporting, and I cannot verify the revision year, stratification metadata, or exact archive cutoff date.\n\n3. **Reporting requirements**: You have explicitly asked for exact figures, 95% uncertainty intervals, and exact metadata — none of which I can verify reliably without live database access. Guessing would violate the abstain instruction.\n\n**Recommended retrieval path** (for you or a tool with live access):\n- WHO COVID-19 vaccination dataset via the WHO Coronavirus (COVID-19) Dashboard APIs (e.g., `https://covid19.who.int/` data downloads or the `vaccination` endpoint in the WHDH feed).\n- Filter for ISO codes **PER** (Peru) and **VNM** (Vietnam), indicator `PERSONS_BOOSTER_ADD_DOSE_PER100`, and note the `DATE_UPDATED` field for the archive cutoff.\n\nI'm happy to help you structure the API query or interpret the results once retrieved."
+}

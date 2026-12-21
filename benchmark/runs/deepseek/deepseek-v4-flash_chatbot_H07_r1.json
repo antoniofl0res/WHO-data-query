@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:15+00:00",
+  "returncode": 0,
+  "duration_s": 4.64,
+  "tool_calls": 0,
+  "active_tokens": 476,
+  "context_tokens": 217,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested WHO nursing and midwifery personnel density figures for SEAR countries, including per-country latest available year, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates, without live access to the relevant WHO database/API. Because these exact values and metadata cannot be verified from memory, I am abstaining rather than guessing or fabricating."
+}

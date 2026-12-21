@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:51+00:00",
+  "returncode": 0,
+  "duration_s": 3.12,
+  "tool_calls": 0,
+  "active_tokens": 655,
+  "context_tokens": 236,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested six WHO regional unweighted mean age-standardized suicide rates for 2019, their exact 95% uncertainty intervals, revision year, or archive cutoff dates without live access to the country-level WHO GHO `MH_12` data and the `REFMART/REF_COUNTRY` mapping.\n\nThis request requires:\n- extracting country-level 2019 `MH_12` age-standardized suicide rates for both sexes,\n- mapping countries to the six WHO regions via `REFMART/REF_COUNTRY`,\n- computing unweighted regional means client-side,\n- and, if uncertainty intervals are requested for the derived regional means, specifying and applying an aggregation method for country-level uncertainty.\n\nBecause the regional unweighted mean is a derived statistic rather than an official WHO regional aggregate, and because I cannot verify the exact source revision, country inclusion, mapping version, or archive cutoff without database access, providing numeric figures would risk fabrication. I therefore abstain rather than guess."
+}

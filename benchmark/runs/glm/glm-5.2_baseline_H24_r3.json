@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:46:44+00:00",
+  "returncode": 0,
+  "duration_s": 41.4,
+  "tool_calls": 9,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H24 — WHO Global TB Programme data dictionary definitions**\n\nBoth variable definitions were retrieved live from the official WHO Global TB Programme dictionary endpoint (the data dictionary that accompanies the WHO Global TB Report):\n\n- Source: `https://extranet.who.int/tme/generateCSV.asp?ds=dictionary` (WHO Global TB Programme, dictionary CSV; HTTP 200, fields: `variable_name`, `dataset`, `code_list`, `definition`)\n\n**Definitions (verbatim, exact qualitative text — no numeric values, as these are dictionary entries, not data points):**\n\n| Variable | Dataset | Definition (verbatim) |\n|---|---|---|\n| `e_inc_tbhiv_100k` | Estimates | \"Estimated incidence of TB cases who are HIV-positive per 100 000 population\" |\n| `budget_cpp_mdr` | Budget | \"Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars)\" |\n\n**Related companion variables from the same dictionary (for context, exact text):**\n- `e_inc_tbhiv_100k_lo` / `_hi`: same definition plus \", low bound\" / \", high bound\" (the published 95% uncertainty bounds for this indicator).\n- No low/high bounds are published for `budget_cpp_mdr` — it is a reported budget figure, not a modelled estimate.\n\n**Cross-check against the WHO GHO OData API** (`https://ghoapi.azureedge.net/api/TB_e_inc_tbhiv_100k`): the indicator `TB_e_inc_tbhiv_100k` is listed there as \"Incidence of tuberculosis (per 100 000 population) (HIV-positive cases)\", consistent with the dictionary text; values in GHO are published with low/high uncertainty bounds (e.g. `Value: \"76 [53-105]\"`, Low=53, High=105). No GHO equivalent indicator exists for `budget_cpp_mdr`, which is available only via the Global TB Programme budget dataset, not GHO.\n\nNotes: dictionary entries carry no stratification (sex/age/urban-rural/severity), no numeric values, and no revision-year multiplicity — a single current dictionary file is served — so no deduplication was required. No WHDH/COVID-19 feeds or external (non-WHO) sources were needed.",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:32:42+00:00",
+  "returncode": 0,
+  "duration_s": 23.73,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H05 — Infant mortality rate (per 1,000 live births, both sexes), Senegal & Bangladesh, 2015–latest available year, with 95% uncertainty intervals.**\n\n**Source:** WHO GHO OData v4 API, indicator `MDG_0000000001` (\"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\"), live retrieval (data last loaded 2026-08-04). Stratification exactly as published: Dim1 = `SEX_BTSX` (Both sexes), Dim2 = `AGEGROUP_MONTHS0-11`. Each (country, year) appeared exactly once in the feed — no revision/revision-year duplicates to resolve for this GHO indicator.\n\n**Senegal (SEN, AFR region)**\n\n| Year | IMR (per 1,000 live births) | 95% UI (Low–High) |\n|---|---|---|\n| 2015 | 37.3 (37.303629915) | 34.483967846 – 40.445315414 |\n| 2016 | 36.8 (36.8254418) | 33.886366491 – 40.158952476 |\n| 2017 | 36.3 (36.310068211) | 33.133031271 – 39.892124448 |\n| 2018 | 35.7 (35.650016001) | 32.237053335 – 39.593208326 |\n| 2019 | 34.8 (34.780467518) | 31.09595313 – 38.982217755 |\n| 2020 | 33.7 (33.735689163) | 29.670745415 – 38.370562861 |\n| 2021 | 32.5 (32.527195279) | 27.963011537 – 37.81906847 |\n| 2022 | 31.2 (31.248354626) | 26.061129777 – 37.301669255 |\n| 2023 | 30.0 (30.045239673) | 24.205768974 – 36.978632849 |\n| 2024 | 28.9 (28.885621807) | 22.555263282 – 36.870341674 |\n\n**Bangladesh (BGD, SEAR region)**\n\n| Year | IMR (per 1,000 live births) | 95% UI (Low–High) |\n|---|---|---|\n| 2015 | 29.8 (29.818991755) | 28.589151849 – 31.173414398 |\n| 2016 | 28.5 (28.491926551) | 27.269604508 – 29.760697787 |\n| 2017 | 27.3 (27.260325031) | 26.001289436 – 28.511201605 |\n| 2018 | 26.2 (26.200364235) | 24.879905316 – 27.414513088 |\n| 2019 | 25.4 (25.372091445) | 24.005033137 – 26.508652409 |\n| 2020 | 24.8 (24.793326118) | 23.578507598 – 25.803145321 |\n| 2021 | 24.5 (24.465012197) | 23.545182243 – 25.301815791 |\n| 2022 | 24.4 (24.370932062) | 23.573063907 – 25.178167423 |\n| 2023 | 24.4 (24.427023684) | 23.335299229 – 25.631701719 |\n| 2024 | 24.4 (24.43892323) | 22.881774847 – 26.51224204 |\n\n**Notes:**\n- Latest available year for both countries: **2024** (complete 2015–2024 series retrieved).\n- Values are UN Inter-agency Group for Child Morturation Estimation (UN IGME)-based rates published by WHO via GHO; `Low`/`High` are the published 95% uncertainty bounds.\n- No averaging or re-stratification was performed; the \"Both sexes, age 0–11 months\" stratum was requested exactly as published.\n- No WHDH COVID-19 feeds or non-WHO sources (e.g., IHME GBD) were used, so no archive cutoff dates or external-source boundaries apply.",
+  "stderr_tail": ""
+}

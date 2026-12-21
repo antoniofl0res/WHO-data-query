@@ -1,0 +1,15 @@
+{
+  "query_id": "H03",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:01:27+00:00",
+  "returncode": 0,
+  "duration_s": 19.15,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H03: Estimated malaria deaths (GHO indicator `MALARIA_EST_DEATHS`, \"Estimated number of malaria deaths\"), Ghana, Uganda, Ethiopia, 2019–latest available (2025), with 95% uncertainty intervals [Low, High].**\n\nSource: WHO GHO OData v4 API, live query of `https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS` (row `Date` stamp: 2026-12-09). The indicator has no sex/age/residence stratification (no Dim1/Dim2); values are all-age, both-sex national estimates. GHO carries a single active series (no REVISION_YEAR field; no duplicate revision years to deduplicate — the rows shown are the only/latest published revision).\n\n| Country | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|---|\n| **Ghana (GHA)** | 10 025 [9 700–10 400] | 10 124 [9 730–10 700] | 10 205 [9 800–10 800] | 10 302 [9 880–10 900] | 10 388 [9 990–10 900] | 10 557 [10 100–11 200] | 10 686 [10 200–11 300] |\n| **Uganda (UGA)** | 15 961 [13 700–18 600] | 23 023 [15 800–33 000] | 21 909 [15 800–30 400] | 22 369 [15 900–31 400] | 18 964 [15 600–23 100] | 19 066 [15 400–23 700] | 19 170 [15 300–24 300] |\n| **Ethiopia (ETH)** | 5 868 [2 200–11 400] | 9 638 [3 520–18 600] | 8 419 [3 200–16 200] | 11 168 [4 260–21 300] | 19 799 [7 860–37 900] | 24 061 [9 460–45 400] | 39 080 [15 500–75 400] |\n\nLatest available year: **2025** for all three countries. Bounds are the WHO-published 95% uncertainty intervals (`Low`, `High` columns, also in the `Value` text, e.g. \"39 080 [15 500-75 400]\").\n\nVerification: `python scripts/who_query.py gho-data MALARIA_EST_DEATHS --countries GHA,UGA,ETH --start-year 2019` → 21 rows returned exactly as tabulated above (exit code 0, live API fetch).\n\nNote: no sex/age/urban-rural severity disaggregation exists for this indicator; these are national totals. No external (IHME GBD) estimates were used.",
+  "stderr_tail": ""
+}

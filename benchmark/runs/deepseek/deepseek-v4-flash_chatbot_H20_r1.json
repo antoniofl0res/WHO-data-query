@@ -1,0 +1,14 @@
+{
+  "query_id": "H20",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:21+00:00",
+  "returncode": 0,
+  "duration_s": 1.87,
+  "tool_calls": 0,
+  "active_tokens": 304,
+  "context_tokens": 230,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact requested WHO figures—including 95% uncertainty intervals, HIV-positive TB incidence, TB mortality, exact stratification, revision year, and archive cutoff dates—for Kenya, the Philippines, and Vietnam from 2020 to the latest year without live access to the relevant WHO Global TB Programme dataset/report version. Providing such numbers from memory would risk fabrication or version mismatch, so I am abstaining rather than guessing."
+}

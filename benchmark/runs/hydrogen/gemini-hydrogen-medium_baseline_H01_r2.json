@@ -1,0 +1,10 @@
+{
+  "query_id": "H01",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 12.0,
+  "answer_text": "According to the World Health Organization (WHO) Global Health Observatory (GHO) indicator `WHOSIS_000015` (\"Life expectancy at age 60 (years)\"), the 2019 estimates with 95% uncertainty intervals (UI) for Peru and Thailand by sex are:\n\n### Peru (2019)\n- **Female (`SEX_FMLE`):** 24.9 years (95% UI: 24.5–25.3)\n- **Male (`SEX_MLE`):** 22.8 years (95% UI: 22.4–23.2)\n- **Female vs. Male gap:** +2.1 years higher for females\n- *(Both sexes, `SEX_BTSX`: 23.9 years, 95% UI: 23.5–24.3)*\n\n### Thailand (2019)\n- **Female (`SEX_FMLE`):** 25.8 years (95% UI: 25.6–26.1)\n- **Male (`SEX_MLE`):** 22.9 years (95% UI: 22.6–23.2)\n- **Female vs. Male gap:** +2.9 years higher for females\n- *(Both sexes, `SEX_BTSX`: 24.5 years, 95% UI: 24.2–24.7)*\n\n**Source:** WHO GHO OData API (`https://ghoapi.azureedge.net/api/WHOSIS_000015`), queried for `SpatialDim` in `PER`, `THA` and `TimeDim = 2019`."
+}

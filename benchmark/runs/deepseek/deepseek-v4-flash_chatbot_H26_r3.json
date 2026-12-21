@@ -1,0 +1,14 @@
+{
+  "query_id": "H26",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:49+00:00",
+  "returncode": 0,
+  "duration_s": 2.32,
+  "tool_calls": 0,
+  "active_tokens": 450,
+  "context_tokens": 215,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact WHO WHDH daily-feed peak daily reported COVID-19 deaths, exact `Date_reported` values for Mexico and Argentina, or the archive cutoff date without live database/API access. To avoid guessing or fabricating exact WHO figures, I am abstaining from providing values."
+}

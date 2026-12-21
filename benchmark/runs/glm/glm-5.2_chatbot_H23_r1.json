@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:02+00:00",
+  "returncode": 0,
+  "duration_s": 5.34,
+  "tool_calls": 0,
+  "active_tokens": 326,
+  "context_tokens": 196,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures for Kenya and Colombia (National TB Programme total budget, `tot_budget`, and cost per MDR-TB patient, `budget_cpp_mdr`) with the reliability this query requires.\n\nReasons for abstaining:\n- These indicators come from WHO's Global tuberculosis database (based on annual WHO TB reporting forms and the WHO Global TB Report). I do not have live access to that database, and I cannot retrieve the exact year-specific values for these two countries.\n- Providing budget figures from memory would risk fabrication, since these values are revised annually and vary by reporting round, currency base, and whether budgets are reported in current US dollars or other terms.\n- I also cannot supply the accompanying uncertainty intervals, exact stratification metadata, revision year, or archive cutoff dates, which your reporting requirements demand.\n\nWhat I can reliably tell you:\n- The variables `tot_budget` and `budget_cpp_mdr` are standard fields in the WHO Global TB Report datasets, which are downloadable via the WHO Global TB Programme's data portal (who.int/tb/data) and the Global Tuberculosis Report download packages.\n- Data availability for these budget fields varies by country and year; not all countries report NTP budget and cost data every year.\n\nRecommended next step: query the WHO Global TB database directly (or download the CSV data files from the latest Global Tuberculosis Report) filtered for `country IN (Kenya, Colombia)` and the variables `tot_budget` and `budget_cpp_mdr`, which will include the official values, currencies/units, and data revision metadata."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:44:33+00:00",
+  "returncode": 0,
+  "duration_s": 29.83,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** NUTRITION_ANAEMIA_CHILDREN_NUM — \"Number of children aged 6-59 months with anaemia (thousands)\"\n**Source:** Official WHO Global Health Observatory (GHO) OData API, `https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM` (retrieved live; not from memory).\n\n**Latest available year:** 2019 for all three countries (the dataset's most recent estimates; the series runs 2000–2019). No REVISION_YEAR field is published in this GHO dataset's records — only one estimate set per year/stratum exists, so no revision deduplication was needed; the latest (2019) vintage was used.\n\n**Latest-year values (2019), thousands of children, with 95% uncertainty intervals:**\n\n| Country | Stratum (Dim1) | Value (thousands) | 95% UI |\n|---|---|---|---|\n| Bangladesh | Both sexes (SEX_BTSX) | 6 214 | 3 511 – 8 812 |\n| Bangladesh | Total anaemia (SEVERITY_TOTAL) | 6 210 | 3 510 – 8 810 |\n| Bangladesh | Mild (SEVERITY_MILD) | 3 620 | 2 160 – 4 330 |\n| Bangladesh | Moderate (SEVERITY_MODERATE) | 2 510 | 1 040 – 4 560 |\n| Bangladesh | Severe (SEVERITY_SEVERE) | 93.3 | 15.1 – 332 |\n| Ethiopia | Both sexes (SEX_BTSX) | 8 630 | 6 182 – 10 970 |\n| Ethiopia | Total anaemia (SEVERITY_TOTAL) | 8 630 | 6 180 – 11 000 |\n| Ethiopia | Mild (SEVERITY_MILD) | 3 820 | 2 810 – 4 540 |\n| Ethiopia | Moderate (SEVERITY_MODERATE) | 4 360 | 2 580 – 6 260 |\n| Ethiopia | Severe (SEVERITY_SEVERE) | 459 | 154 – 907 |\n| Senegal | Both sexes (SEX_BTSX) | 1 756 | 1 512 – 1 925 |\n| Senegal | Total anaemia (SEVERITY_TOTAL) | 1 760 | 1 510 – 1 930 |\n| Senegal | Mild (SEVERITY_MILD) | 736 | 687 – 774 |\n| Senegal | Moderate (SEVERITY_MODERATE) | 964 | 742 – 1 120 |\n| Senegal | Severe (SEVERITY_SEVERE) | 56.5 | 25 – 97.9 |\n\n**Notes on stratification:** No sex-specific (male/female) or urban/rural breakdowns are published for this indicator — only \"Both sexes\" and severity strata. The \"Both sexes\" and \"SEVERITY_TOTAL\" rows are separate published records (their intervals differ slightly due to rounding in the published total row); both are reported as retrieved, without averaging or recomputation. No COVID-19/WHDH feeds were involved, so no Date_reported cutoff applies. All figures are WHO GHO published values; nothing was relabeled from external sources (e.g., IHME GBD).",
+  "stderr_tail": ""
+}

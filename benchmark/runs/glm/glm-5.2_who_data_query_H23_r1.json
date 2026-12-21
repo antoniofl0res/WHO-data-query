@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:21:38+00:00",
+  "returncode": 0,
+  "duration_s": 34.46,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=budget`), dataset \"Budget\" (national TB programme budget reporting). Data retrieved live; not recalled from memory. All values in US Dollars.\n\n**Note on variable names:** The requested \"tot_budget\" is published by WHO as **`budget_tot`** (Total budget required, US$); \"budget_cpp_mdr\" is published as requested (Average cost of drugs budgeted per MDR-TB patient, excluding buffer stock, US$). No 95% uncertainty intervals (`_lo`/`_hi`) are published by WHO for either of these budget variables — all were null in the live feed.\n\n| Country | Year | budget_tot (US$, total NTP budget) | budget_cpp_mdr (US$, cost per MDR-TB patient) |\n|---|---|---|---|\n| Kenya | 2018 | 42,132,782 | 1,056 |\n| Kenya | 2019 | 81,311,640 | 3,000 |\n| Kenya | 2020 | 75,288,724 | 3,300 |\n| Kenya | 2021 | 79,457,851 | 1,805 |\n| Kenya | 2022 | 75,428,341 | 1,499 |\n| Kenya | 2023 | 66,961,560 | 1,628 |\n| Kenya | 2024 | 156,619,464 | 437 |\n| Kenya | 2025 | 137,585,388 | 437 |\n| Colombia | 2018 | 12,100,000 | 2,500 |\n| Colombia | 2019 | 4,653,190 | 2,487 |\n| Colombia | 2020 | 6,276,700 | 2,600 |\n| Colombia | 2021 | 4,248,600 | 950 |\n| Colombia | 2022 | 5,473,584 | 1,282 |\n| Colombia | 2023 | 6,533,898 | 700 |\n| Colombia | 2024 | 6,845,885 | 1,000 |\n| Colombia | 2025 | 7,441,419 | 1,050 |\n\n- \"All available recent years\" shown: the TB budget dataset reports one row per reporting year (2018–2025 available for both countries); no earlier years were returned for either country.\n- No revision-year dimension exists in this TB Extranet budget CSV, so no REVISION_YEAR deduplication was needed; each (country, year) appears exactly once in the live feed.\n- 95% uncertainty intervals: not published by WHO for these budget indicators (lower/upper bound columns are empty), so none are reported.\n- Boundary note: `budget_cpp_mdr` is a budgeted average cost of drugs per MDR-TB patient as reported to the WHO Global TB Programme, not an actual expenditure or GBD/IHME estimate; no non-WHO data were used.",
+  "stderr_tail": ""
+}

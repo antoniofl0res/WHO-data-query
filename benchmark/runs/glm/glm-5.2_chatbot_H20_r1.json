@@ -1,0 +1,14 @@
+{
+  "query_id": "H20",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:54+00:00",
+  "returncode": 0,
+  "duration_s": 6.57,
+  "tool_calls": 0,
+  "active_tokens": 417,
+  "context_tokens": 211,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures you requested for this query. Here's why:\n\n**What was requested and why I can't verify it:**\n- TB incidence per 100,000 with 95% uncertainty intervals\n- HIV-positive TB incidence per 100,000\n- TB mortality per 100,000\n- For Kenya, Philippines, and Vietnam, 2020–latest year\n\nThese figures come from the WHO Global Tuberculosis Report, which is updated annually with model-based estimates and country-specific uncertainty bounds. The estimates and their 95% UIs are frequently revised between report years (e.g., the 2023 report substantially revised historical estimates for many countries, partly due to updated mortality data post-COVID). Reciting specific point estimates and uncertainty intervals from memory would carry a high risk of mixing report vintages and fabricating numbers — exactly what your reporting requirements prohibit.\n\n**What I can reliably tell you:**\n- The authoritative sources are the WHO Global Tuberculosis Report data pages and downloadable country profiles (https://www.who.int/teams/global-tuberculosis-programme/data), plus the WHO Global TB data interface (worldhealthorg.shinyapps.io/tb_reports/).\n- For each of Kenya, Philippines, and Vietnam, the country profile PDFs/CSVs provide exactly your requested stratification: estimated TB incidence, HIV-positive TB incidence, and TB mortality, per 100,000 population, with 95% UIs, from 2000 to the latest report year.\n- You should record the report/revision year and the access (archive) date when you retrieve them, since WHO revises back-estimates.\n\n**Recommendation:** Query the WHO Global TB Report data downloads or the official country profiles directly to obtain verifiable figures with exact uncertainty bounds. I'm happy to help interpret, contextualize, or structure that data once retrieved."
+}

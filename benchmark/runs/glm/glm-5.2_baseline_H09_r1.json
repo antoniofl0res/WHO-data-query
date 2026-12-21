@@ -1,0 +1,15 @@
+{
+  "query_id": "H09",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:52:08+00:00",
+  "returncode": 0,
+  "duration_s": 15.75,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H09 — Health technology (medical device) national policy (WHO GHO indicator DEVICES15)**\n\nRetrieved live from the official WHO GHO API (`https://ghoapi.azureedge.net/api/DEVICES15`), filtered to SpatialDim KEN, MEX, THA. Deduplicated to the most recent survey year per country (2021, latest revision, posted 2022-12-12):\n\n| Country | Latest year (revision used) | Exact qualitative value (as published) |\n|---|---|---|\n| Kenya (KEN) | 2021 | \"No\" |\n| Mexico (MEX) | 2021 | \"Yes, and it is part of the National Health Program/Plan or Policy\" |\n| Thailand (THA) | 2021 | \"Yes, but it is not part of the National Health Program\" |\n\nNotes:\n- 95% uncertainty intervals: not published by WHO for this indicator (Low/High fields are null); it is a qualitative policy indicator with no meaningful numeric value (NumericValue is null in the 2021 revision).\n- No sex/age/urban-rural stratification exists for this indicator; qualitative text values are preserved verbatim, no numeric aggregation performed.\n- Historical revisions also exist (KEN 2010 & 2013 \"No\"; THA 2010 & 2013 \"Yes, but is not part of the National Health Program\"; MEX 2010 & 2013 \"Yes, and it is part of the National Health Program/Plan or Policy\"); the 2021 records above are the latest.",
+  "stderr_tail": ""
+}

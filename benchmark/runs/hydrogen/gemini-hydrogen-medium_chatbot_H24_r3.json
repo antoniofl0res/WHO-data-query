@@ -1,0 +1,10 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nWithout access to the live WHO Global TB Programme data dictionary, I cannot provide verified, exact official dictionary definitions for the variables `e_inc_tbhiv_100k` and `budget_cpp_mdr`."
+}

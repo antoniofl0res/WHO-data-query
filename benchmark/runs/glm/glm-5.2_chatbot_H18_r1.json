@@ -1,0 +1,14 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:42+00:00",
+  "returncode": 0,
+  "duration_s": 5.1,
+  "tool_calls": 0,
+  "active_tokens": 276,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably answer this query. Providing country-by-country dracunculiasis (DRA) and trachoma (TRA) elimination/certification status for WHO African Region countries from the NTD/V_FACT_WHO_REGISTRY would require live access to that database, which I do not have.\n\nSpecifically, I cannot verify:\n- The exact registry contents or structure of NTD/V_FACT_WHO_REGISTRY\n- Precise current certification/elimination statuses per country\n- 95% uncertainty intervals, revision years, and archive cutoff dates\n\nWhat I can say at a general level (not to be treated as registry figures):\n- Dracunculiasis: The WHO International Commission for the Certification of Dracunculiasis Eradication has certified several African countries as free of transmission; countries like Angola, Chad, Ethiopia, Mali, South Sudan, and Sudan have had recent indigenous cases. Ghana was certified dracunculiasis-free in 2015.\n- Trachoma: Multiple African countries have achieved WHO-validated elimination of trachoma as a public health problem, with others still implementing SAFE strategy interventions.\n\nFor authoritative, up-to-date figures, please consult the WHO Global Health Observatory, WHO NTD portal, or the weekly/monthly dracunculiasis eradication reports directly."
+}

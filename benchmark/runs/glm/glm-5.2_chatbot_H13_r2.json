@@ -1,0 +1,14 @@
+{
+  "query_id": "H13",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:26+00:00",
+  "returncode": 0,
+  "duration_s": 6.34,
+  "tool_calls": 0,
+  "active_tokens": 374,
+  "context_tokens": 197,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WUENIC estimates you requested without live access to the WHO immunization databases.\n\nWhat I know reliably:\n- WUENIC (WHO/UNICEF Estimates of National Immunization Coverage) is published annually in July, with each release providing revised estimates for prior years.\n- PCV3 and Hib3 coverage estimates are available for Kenya, Ghana, and Vietnam for 2020–2023, and these figures exist in the WHO Immunization Data portal and UNICEF/WUENIC datasets.\n- WUENIC point estimates are published, but formal 95% uncertainty intervals around national point estimates are not part of the standard published tables I can reliably reproduce from memory.\n\nWhat I cannot do:\n- Recite the exact coverage percentages for each antigen, country, and year with confidence that they match the latest official revision.\n- Provide the correct latest revision year per data point (e.g., whether a 2023 figure was revised in the 2024 release).\n- Provide archive cutoff dates or uncertainty intervals.\n\nReproducing specific numbers from memory in this context carries a high risk of error, and per your instructions I will not guess.\n\nRecommended retrieval path:\n1. WHO Immunization Data portal: https://immunizationdata.who.int (select \"Coverage\" → antigen PCV3 / Hib3 → countries → years 2020–2023).\n2. WUENIC country profiles / WHO/UNICEF joint estimates download files, which include revision timestamps and methodology notes.\n3. UNICEF Data Warehouse (data.unicef.org) for mirrored WUENIC estimates.\n\nIf you can share the exported tables, I can help with interpretation, comparison, and trend analysis."
+}

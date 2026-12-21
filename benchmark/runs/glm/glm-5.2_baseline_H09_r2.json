@@ -1,0 +1,15 @@
+{
+  "query_id": "H09",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T21:58:15+00:00",
+  "returncode": 0,
+  "duration_s": 15.13,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H09 — National medical device health-technology policy status (Kenya, Mexico, Thailand)**\nSource: WHO Global Health Observatory API (official public WHO API), indicator **DEVICES15 — \"Health technology (medical device) national policy\"** (https://ghoapi.azureedge.net/api/DEVICES15), retrieved live.\n\nLatest available survey/revision year per country (no duplicate revision rows remain after deduplication to the most recent data year):\n\n| Country | Latest year | Qualitative value (exact WHO text) | Numeric value | 95% uncertainty interval |\n|---|---|---|---|---|\n| Kenya (KEN) | 2021 | \"No\" | None published | None published |\n| Mexico (MEX) | 2021 | \"Yes, and it is part of the National Health Program/Plan or Policy\" | None published | None published |\n| Thailand (THA) | 2021 | \"Yes, but it is not part of the National Health Program\" | None published | None published |\n\nNotes:\n- Revision years used: all three countries' latest records are the 2021 survey wave (record Date 2022-12-12). Historical waves (2010, 2013) were dropped per the deduplication rule.\n- This is a qualitative policy indicator; no stratification (sex/age/urban-rural/severity) applies, and WHO publishes no numeric values or uncertainty intervals for the 2021 wave — no means were computed on qualitative text.\n- No external (e.g., IHME) data were used; figures above are verbatim WHO GHO API responses.",
+  "stderr_tail": ""
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:33:16+00:00",
+  "returncode": 0,
+  "duration_s": 33.79,
+  "tool_calls": 8,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H07 — Nursing and midwifery personnel density (per 10,000 population), WHO South-East Asia Region (SEAR), latest available year per country**\n\n**Source:** WHO GHO OData v4 API, indicator `HWF_0006` — \"Nursing and midwifery personnel (per 10,000)\", filtered `ParentLocationCode eq 'SEAR' and SpatialDimType eq 'COUNTRY'` (167 matching rows). Data snapshot date (GHO `Date` field): **2026-01-23**. This indicator has no sex/age/residence stratification (`Dim1`/`Dim2` are null — country-level totals only).\n\n| Country (ISO-3) | Latest year | Density per 10,000 pop. | 95% uncertainty interval |\n|---|---|---|---|\n| Maldives (MDV) | 2021 | 59.63 | Not published (Low/High null) |\n| DPR Korea (PRK) | 2024 | 44.46 | Not published (Low/High null) |\n| Nepal (NPL) | 2024 | 41.62 | Not published (Low/High null) |\n| Thailand (THA) | 2023 | 35.72 | Not published (Low/High null) |\n| India (IND) | 2024 | 27.15 | Not published (Low/High null) |\n| Sri Lanka (LKA) | 2023 | 22.58 | Not published (Low/High null) |\n| Bhutan (BTN) | 2022 | 20.52 | Not published (Low/High null) |\n| Timor-Leste (TLS) | 2023 | 15.17 | Not published (Low/High null) |\n| Bangladesh (BGD) | 2023 | 6.64 | Not published (Low/High null) |\n| Myanmar (MMR) | 2022 | 2.05 | Not published (Low/High null) |\n\n**Notes and source boundaries:**\n- WHO does **not** publish 95% uncertainty intervals for this indicator in GHO (`Low` and `High` fields are null for all rows); values are point estimates.\n- **Revision years:** `HWF_0006` carries no `REVISION_YEAR` dimension — each (country, year) appears once in the current snapshot (published 2026-01-23), so no deduplication was required; values are the latest GHO publication.\n- **Indonesia** is classified in the WPR region by GHO (`ParentLocationCode = 'WPR'`, latest value 33.0 in 2024), so it does not appear in the SEAR-filtered set; the 10 countries above constitute the full GHO SEAR membership for this indicator. No other SEAR countries are missing data.\n- All figures are official WHO GHO values retrieved live; no external (e.g., IHME/OECD/national) estimates were used.",
+  "stderr_tail": ""
+}

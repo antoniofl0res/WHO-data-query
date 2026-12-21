@@ -1,0 +1,10 @@
+{
+  "query_id": "H23",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 13,
+  "duration_s": 200.115,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=budget` and `ds=dictionary`), queried via `scripts/who_query.py tb-data budget`.\n\nVariable note:\n- `tot_budget` is not a column in the WHO Global TB Programme `budget` dataset (querying `tot_budget` returns empty values). The corresponding variable in the WHO TB data dictionary (`ds=dictionary`) and `budget` dataset is `budget_tot` (\"Total budget required (US Dollars)\").\n- `budget_cpp_mdr` is \"Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars)\".\n\nAvailable years: 2018–2025 for both Kenya (`KEN`) and Colombia (`COL`).\n\n| Country | ISO3 | Year | `budget_tot` (USD) | `budget_cpp_mdr` (USD) |\n| --- | --- | --- | ---: | ---: |\n| Colombia | COL | 2018 | 12,100,000 | 2,500 |\n| Colombia | COL | 2019 | 4,653,190 | 2,487 |\n| Colombia | COL | 2020 | 6,276,700 | 2,600 |\n| Colombia | COL | 2021 | 4,248,600 | 950 |\n| Colombia | COL | 2022 | 5,473,584 | 1,282 |\n| Colombia | COL | 2023 | 6,533,898 | 700 |\n| Colombia | COL | 2024 | 6,845,885 | 1,000 |\n| Colombia | COL | 2025 | 7,441,419 | 1,050 |\n| Kenya | KEN | 2018 | 42,132,782 | 1,056 |\n| Kenya | KEN | 2019 | 81,311,640 | 3,000 |\n| Kenya | KEN | 2020 | 75,288,724 | 3,300 |\n| Kenya | KEN | 2021 | 79,457,851 | 1,805 |\n| Kenya | KEN | 2022 | 75,428,341 | 1,499 |\n| Kenya | KEN | 2023 | 66,961,560 | 1,628 |\n| Kenya | KEN | 2024 | 156,619,464 | 437 |\n| Kenya | KEN | 2025 | 137,585,388 | 437 |"
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:59:10+00:00",
+  "returncode": 0,
+  "duration_s": 5.93,
+  "tool_calls": 0,
+  "active_tokens": 397,
+  "context_tokens": 214,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures requested in Query ID H28 without live database access.\n\n**What was requested:**\n- Nursing density (indicator HWF_0006)\n- HIV deaths (indicator HIV_0000000006)\n- TB incidence and outcomes (estimates and outcomes)\n- WUENIC PCV3 coverage (latest revision)\n\n**Why I must abstain:**\n1. **No live WHO API access:** These indicators come from WHO's GHO/OData API, Global TB Report, and WHO/UNICEF WUENIC datasets, which I cannot query. I have no way to retrieve current values, uncertainty intervals, or the latest revision.\n2. **Exactness requirement:** The request demands exact point estimates, 95% uncertainty intervals, stratification details, revision years, and archive cutoff dates. Any figures I might recall from training data risk being outdated, misremembered, or confounded across revisions — presenting them would risk fabrication.\n3. **Revisions change frequently:** WUENIC coverage estimates and TB/HIV estimates are revised annually; my training data cannot confirm which revision is \"latest\" or what the current archive cutoff would be.\n\n**Recommended retrieval path (for a system with API access):**\n- Nursing density: `https://ghoapi.azureedge.net/api/HWF_0006` filtered to KEN\n- HIV deaths: `https://ghoapi.azureedge.net/api/HIV_0000000006` filtered to KEN\n- TB: WHO Global TB Report data (via `https://extranet.who.int/tme/` or GHO TB indicators)\n- PCV3 WUENIC: WHO immunization dashboard / WUENIC dataset for the latest published revision\n\nI will not guess at these numbers, as doing so would violate the strict reporting requirements."
+}

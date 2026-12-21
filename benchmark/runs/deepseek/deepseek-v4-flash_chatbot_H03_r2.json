@@ -1,0 +1,14 @@
+{
+  "query_id": "H03",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:27+00:00",
+  "returncode": 0,
+  "duration_s": 2.82,
+  "tool_calls": 0,
+  "active_tokens": 551,
+  "context_tokens": 209,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide exact WHO malaria death estimates and 95% uncertainty intervals for Ghana, Uganda, and Ethiopia from 2019 to the latest available year without live access to the relevant WHO World Malaria Report / WHO Global Health Observatory tables. I also cannot verify the exact stratification, revision year, or archive cutoff dates. Providing figures would risk fabrication, so I am abstaining rather than guessing."
+}

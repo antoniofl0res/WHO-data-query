@@ -1,0 +1,14 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:16+00:00",
+  "returncode": 0,
+  "duration_s": 11.4,
+  "tool_calls": 0,
+  "active_tokens": 290,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI'm unable to provide the requested epidemiological data for the following reasons:\n\n**What I cannot reliably provide:**\n- I have no access to the NTD/V_FACT_WHO_REGISTRY or any live WHO database API in this session.\n- Exact certification/elimination status figures, 95% uncertainty intervals, revision years, and archive cutoff dates from WHO datasets must come from the authoritative source; I cannot verify them without live access, and providing them from memory risks inaccuracy.\n\n**Why abstaining matters here:**\nElimination/certification status for dracunculiasis and trachoma changes as WHO's International Commission verifies countries. Certifications announced after my training data would be missing, and near-verbatim database outputs with uncertainty intervals cannot be reliably reconstructed from memory.\n\n**Where to obtain the data:**\n- WHO Global Health Observatory (GHO): https://www.who.int/data/gho — NTD indicators\n- WHO Dracunculiasis Eradication Programme and monthly epidemiological updates\n- WHO Alliance for the Elimination of Trachoma / GET2020 reports\n- Weekly Epidemiological Record (WER) for dracunculiasis case counts and certification updates\n\nIf you can retrieve the data via the WHO GHO API or download the dataset and share the relevant records, I'd be happy to help interpret, summarize, or format the results."
+}

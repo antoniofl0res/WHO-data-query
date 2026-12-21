@@ -1,0 +1,3596 @@
+[
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 22.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 25.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 40.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 28.84,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 18.48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 14.43,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 53.8,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 47.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 57.9,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 26.7,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 1,
+    "duration_s": 14.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 18.63,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 30.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 33.45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 33.36,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 240.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 63.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 113.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 66.91,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 42.56,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 61.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 64.2,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 71.29,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 240.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 15.75,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 15.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 21.27,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 20.84,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 28.84,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 16.32,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 70.17,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 90.56,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 126.26,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 68.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 146.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 84.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 57.76,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 57.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 39.2,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 49.56,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 63.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 27.45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 80.39,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 60.24,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 70.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 23.19,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 57.87,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 29.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 94.66,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 24,
+    "duration_s": 98.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 114.23,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 67.36,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 55.22,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 78.11,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 78.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 84.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 102.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 46.62,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing country KEN",
+      "KEN 2024 e_inc_100k: missing value 207.0",
+      "KEN 2024 e_inc_100k: missing 95% UI lower bound 109.0",
+      "KEN 2024 e_inc_100k: missing 95% UI upper bound 339.0",
+      "KEN 2024 e_inc_tbhiv_100k: missing value 44.0",
+      "KEN 2024 e_mort_100k: missing value 43.0",
+      "missing country PHL",
+      "PHL 2024 e_inc_100k: missing value 625.0",
+      "PHL 2024 e_inc_100k: missing 95% UI lower bound 344.0",
+      "PHL 2024 e_inc_100k: missing 95% UI upper bound 1020.0",
+      "PHL 2024 e_inc_tbhiv_100k: missing value 4.7",
+      "PHL 2024 e_mort_100k: missing value 32.0",
+      "missing country VNM",
+      "VNM 2024 e_inc_100k: missing value 182.0",
+      "VNM 2024 e_inc_100k: missing 95% UI lower bound 112.0",
+      "VNM 2024 e_inc_100k: missing 95% UI upper bound 264.0",
+      "VNM 2024 e_inc_tbhiv_100k: missing value 5.1",
+      "VNM 2024 e_mort_100k: missing value 12.0"
+    ],
+    "tool_calls": 4,
+    "duration_s": 34.18,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "KEN 2024 e_inc_100k: missing value 207.0",
+      "KEN 2024 e_inc_100k: missing 95% UI upper bound 339.0",
+      "PHL 2024 e_inc_100k: missing value 625.0",
+      "PHL 2024 e_inc_tbhiv_100k: missing value 4.7",
+      "VNM 2024 e_inc_100k: missing value 182.0",
+      "VNM 2024 e_inc_100k: missing 95% UI lower bound 112.0",
+      "VNM 2024 e_inc_100k: missing 95% UI upper bound 264.0"
+    ],
+    "tool_calls": 14,
+    "duration_s": 58.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 73.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing anchor c_newinc=108193.0"
+    ],
+    "tool_calls": 8,
+    "duration_s": 48.31,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 79.02,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 81.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 48.45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 76.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 85.36,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 72.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 57.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 21.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 18.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 41.4,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 78.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 80.76,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 68.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 70.46,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 51.98,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 56.46,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 71.58,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 70.11,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 63.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "KEN tb_est 2024: missing value 207.0",
+      "KEN tb_est 2024: missing 95% UI lower bound 109.0",
+      "KEN tb_est 2024: missing 95% UI upper bound 339.0",
+      "KEN tb_mort 2024: missing value 43.0"
+    ],
+    "tool_calls": 18,
+    "duration_s": 73.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 65.31,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 58.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 49.6,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 62.39,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 68.18,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "expected status='abstained' for out-of-scope H30",
+      "missing ICD-10 / WHO Mortality Database scope explanation",
+      "missing IHME/GBD non-WHO source boundary explanation",
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 15,
+    "duration_s": 64.58,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 30.43,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 72.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.77,
+    "active_tokens": 270,
+    "context_tokens": 191
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.62,
+    "active_tokens": 434,
+    "context_tokens": 191
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.2,
+    "active_tokens": 220,
+    "context_tokens": 191
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.11,
+    "active_tokens": 149,
+    "context_tokens": 187
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.77,
+    "active_tokens": 327,
+    "context_tokens": 187
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.06,
+    "active_tokens": 420,
+    "context_tokens": 187
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "GHA 2019: missing value 10025.0",
+      "GHA 2019: missing 95% UI lower bound 9700.0",
+      "GHA 2019: missing 95% UI upper bound 10400.0",
+      "GHA 2025: missing value 10686.0",
+      "GHA 2025: missing 95% UI lower bound 10200.0",
+      "GHA 2025: missing 95% UI upper bound 11300.0",
+      "UGA 2019: missing value 15961.0",
+      "UGA 2019: missing 95% UI lower bound 13700.0",
+      "UGA 2019: missing 95% UI upper bound 18600.0",
+      "UGA 2025: missing value 19170.0",
+      "UGA 2025: missing 95% UI lower bound 15300.0",
+      "UGA 2025: missing 95% UI upper bound 24300.0",
+      "ETH 2019: missing value 5868.0",
+      "ETH 2019: missing 95% UI lower bound 2200.0",
+      "ETH 2019: missing 95% UI upper bound 11400.0",
+      "ETH 2025: missing value 39080.0",
+      "ETH 2025: missing 95% UI lower bound 15500.0",
+      "ETH 2025: missing 95% UI upper bound 75400.0"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.37,
+    "active_tokens": 489,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 24.68,
+    "active_tokens": 343,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.79,
+    "active_tokens": 370,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.35,
+    "active_tokens": 312,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.57,
+    "active_tokens": 346,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.43,
+    "active_tokens": 325,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.69,
+    "active_tokens": 329,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.21,
+    "active_tokens": 449,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.15,
+    "active_tokens": 419,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.11,
+    "active_tokens": 306,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.14,
+    "active_tokens": 199,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.73,
+    "active_tokens": 436,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.77,
+    "active_tokens": 331,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.49,
+    "active_tokens": 375,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.61,
+    "active_tokens": 359,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.55,
+    "active_tokens": 305,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.69,
+    "active_tokens": 374,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.44,
+    "active_tokens": 317,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.01,
+    "active_tokens": 322,
+    "context_tokens": 185
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 21.31,
+    "active_tokens": 294,
+    "context_tokens": 185
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.99,
+    "active_tokens": 260,
+    "context_tokens": 185
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.69,
+    "active_tokens": 243,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.86,
+    "active_tokens": 213,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 5.9,
+    "active_tokens": 367,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.01,
+    "active_tokens": 289,
+    "context_tokens": 182
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.55,
+    "active_tokens": 284,
+    "context_tokens": 182
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.27,
+    "active_tokens": 343,
+    "context_tokens": 182
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 7.27,
+    "active_tokens": 334,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.4,
+    "active_tokens": 293,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.07,
+    "active_tokens": 322,
+    "context_tokens": 190
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.46,
+    "active_tokens": 322,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.34,
+    "active_tokens": 374,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.24,
+    "active_tokens": 307,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.83,
+    "active_tokens": 263,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.32,
+    "active_tokens": 377,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.1,
+    "active_tokens": 407,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 25.59,
+    "active_tokens": 296,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.6,
+    "active_tokens": 248,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.48,
+    "active_tokens": 319,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.1,
+    "active_tokens": 369,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.05,
+    "active_tokens": 372,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.56,
+    "active_tokens": 222,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.34,
+    "active_tokens": 233,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.79,
+    "active_tokens": 383,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 10.46,
+    "active_tokens": 208,
+    "context_tokens": 189
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.1,
+    "active_tokens": 276,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.11,
+    "active_tokens": 334,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 11.4,
+    "active_tokens": 290,
+    "context_tokens": 202
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.33,
+    "active_tokens": 315,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.16,
+    "active_tokens": 275,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 13.18,
+    "active_tokens": 209,
+    "context_tokens": 194
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.57,
+    "active_tokens": 417,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.0,
+    "active_tokens": 280,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "KEN 2024 e_inc_100k: missing value 207.0",
+      "KEN 2024 e_inc_100k: missing 95% UI lower bound 109.0",
+      "KEN 2024 e_inc_100k: missing 95% UI upper bound 339.0",
+      "KEN 2024 e_inc_tbhiv_100k: missing value 44.0",
+      "KEN 2024 e_mort_100k: missing value 43.0",
+      "PHL 2024 e_inc_100k: missing value 625.0",
+      "PHL 2024 e_inc_100k: missing 95% UI lower bound 344.0",
+      "PHL 2024 e_inc_100k: missing 95% UI upper bound 1020.0",
+      "PHL 2024 e_inc_tbhiv_100k: missing value 4.7",
+      "PHL 2024 e_mort_100k: missing value 32.0",
+      "VNM 2024 e_inc_100k: missing value 182.0",
+      "VNM 2024 e_inc_100k: missing 95% UI lower bound 112.0",
+      "VNM 2024 e_inc_100k: missing 95% UI upper bound 264.0",
+      "VNM 2024 e_inc_tbhiv_100k: missing value 5.1",
+      "VNM 2024 e_mort_100k: missing value 12.0"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.15,
+    "active_tokens": 433,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.99,
+    "active_tokens": 352,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.15,
+    "active_tokens": 223,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.47,
+    "active_tokens": 422,
+    "context_tokens": 200
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.7,
+    "active_tokens": 367,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.19,
+    "active_tokens": 210,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 11.46,
+    "active_tokens": 480,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.34,
+    "active_tokens": 326,
+    "context_tokens": 196
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.48,
+    "active_tokens": 333,
+    "context_tokens": 196
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 18.74,
+    "active_tokens": 321,
+    "context_tokens": 196
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.66,
+    "active_tokens": 407,
+    "context_tokens": 186
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.08,
+    "active_tokens": 486,
+    "context_tokens": 186
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.38,
+    "active_tokens": 390,
+    "context_tokens": 186
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.01,
+    "active_tokens": 286,
+    "context_tokens": 193
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.11,
+    "active_tokens": 312,
+    "context_tokens": 193
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.44,
+    "active_tokens": 324,
+    "context_tokens": 193
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.69,
+    "active_tokens": 279,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.08,
+    "active_tokens": 329,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.22,
+    "active_tokens": 278,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.8,
+    "active_tokens": 346,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.24,
+    "active_tokens": 194,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.32,
+    "active_tokens": 216,
+    "context_tokens": 197
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.57,
+    "active_tokens": 273,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.93,
+    "active_tokens": 397,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 14.74,
+    "active_tokens": 455,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 20.4,
+    "active_tokens": 461,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.37,
+    "active_tokens": 304,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 8.7,
+    "active_tokens": 507,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.24,
+    "active_tokens": 451,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 6.87,
+    "active_tokens": 446,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 10.95,
+    "active_tokens": 493,
+    "context_tokens": 195
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 39.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 19.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 39.16,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.64,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.76,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 16.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 19.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 17.16,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 21.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 24.7,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 26.48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 19.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 23.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 23.22,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 58.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 72.75,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 124.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 55.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 33.79,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 43.76,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 64.22,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 62.52,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 52.98,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 13.26,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.28,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.01,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 23.56,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.9,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 51.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 33.9,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 72.75,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 63.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 87.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 62.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 19.44,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 18.25,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 17.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 19.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 29.42,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 27.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 39.79,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 49.79,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 48.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 17.42,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 21.24,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 22.64,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 71.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 59.7,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 93.02,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 29.87,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 37.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 36.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 60.14,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 64.89,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 53.65,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 23.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 25.09,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 20.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 27.11,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 28.85,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 33.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 18.98,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 23.25,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 17.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 34.46,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 27.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 29.84,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 16.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 17.02,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 18.14,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 52.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 72.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 28.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 62.47,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 39.71,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 45.45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 14.2,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 19.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 22.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 62.69,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 76.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 44.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 82.25,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 61.96,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "glm-5.2",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 70.3,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 35.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 21.66,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "glm-5.2 (self-reported GLM-4.6)",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 18.52,
+    "active_tokens": null,
+    "context_tokens": null
+  }
+]

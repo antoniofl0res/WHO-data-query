@@ -1,0 +1,14 @@
+{
+  "query_id": "H20",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:48+00:00",
+  "returncode": 0,
+  "duration_s": 5.0,
+  "tool_calls": 0,
+  "active_tokens": 280,
+  "context_tokens": 211,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures for this request. TB incidence, HIV-positive TB incidence, and TB mortality per 100,000 with 95% uncertainty intervals are published in WHO's Global Tuberculosis Report datasets, but these values are:\n\n1. **Revised annually** — WHO re-estimates the full time series each year (e.g., 2023, 2024 revisions change prior years' values), so figures I might recall from an earlier report could be outdated.\n2. **Reported with precise uncertainty intervals** — these must be quoted exactly, and I cannot verify the current exact values and UIs for Kenya, Philippines, and Vietnam for each year 2020–latest without live access to the WHO Global TB Report database or the WHO data portal.\n\nProviding recalled numbers from memory would risk fabrication, which violates your reporting requirements.\n\n**Recommended sources to obtain these exact figures:**\n- WHO Global Tuberculosis Report (latest edition) and its downloadable data files: https://www.who.int/teams/global-tuberculosis-programme/data\n- WHO Global Health Observatory, TB indicators: https://www.who.int/data/gho\n- Each report specifies the estimation revision and data cut-off dates.\n\nIf you can paste the relevant dataset values here, I can help you organize, summarize, or interpret them."
+}

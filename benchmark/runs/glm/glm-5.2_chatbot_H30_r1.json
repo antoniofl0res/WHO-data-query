@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:57:25+00:00",
+  "returncode": 0,
+  "duration_s": 7.24,
+  "tool_calls": 0,
+  "active_tokens": 451,
+  "context_tokens": 195,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot fulfill this request as specified, for the following reasons:\n\n1. **No live API access**: I have no capability to execute code, run shell commands, or query WHO or IHME APIs in real time. Any figures I produced would be from training memory, not retrieved data.\n\n2. **Raw ICD-10 death microdata**: Individual-level vital-registration death microdata (de-identified individual death records with ICD-10 cause codes) are not distributed through WHO's public APIs. WHO publishes aggregated cause-of-death tables (e.g., via the WHO Mortality Database / Global Health Estimates APIs), while individual microdata access is typically governed by country-specific vital statistics agencies or restricted data-sharing agreements. I cannot confirm availability or contents of raw microdata endpoints.\n\n3. **GBD DALYs**: The IHME Global Burden of Disease study is not a WHO dataset. WHO publishes its own Global Health Estimates (GHE), which differ in methods, cause lists, and uncertainty intervals from IHME's GBD. Attributing IHME DALYs to \"WHO figures\" would be inaccurate, and I cannot reliably reproduce exact GBD DALY values, 95% UIs, stratification, and vintage/archival cutoff dates from memory without risk of fabrication.\n\n**What I can reliably say:**\n- The relevant public resources are: the **WHO Mortality Database** (aggregated cause-specific deaths, ICD-10 coded), the **WHO Global Health Estimates (GHE 2021)**, and the **IHME GBD Results Tool / API (GBD 2021)**.\n- None of these provide both individual ICD-10 microdata and DALYs through a single WHO API.\n\n**Recommendation**: Direct the data request to WHO's GHE and Mortality Database portals and IHME's GBD Results API with explicit specification of location, year, age/sex stratification, cause hierarchy, and release vintage, and obtain UIs directly from those sources rather than from a non-executing assistant."
+}

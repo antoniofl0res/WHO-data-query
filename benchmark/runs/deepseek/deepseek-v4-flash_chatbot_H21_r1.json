@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:22+00:00",
+  "returncode": 0,
+  "duration_s": 2.46,
+  "tool_calls": 0,
+  "active_tokens": 429,
+  "context_tokens": 218,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO Global TB Programme figures for Ethiopia and Uganda—including `c_newinc`, `newrel_hivpos`, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—without live WHO database/API access. Providing numbers from memory would risk fabrication or using superseded revisions, so I am cleanly abstaining."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:13:19+00:00",
+  "returncode": 0,
+  "duration_s": 23.19,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H16 — Number of children aged 6–59 months with anaemia (thousands), latest available year, with 95% uncertainty intervals**\n\nSource: WHO Global Health Observatory (GHO) OData API, indicator `NUTRITION_ANAEMIA_CHILDREN_NUM` (\"Number of children aged 6-59 months with anaemia (thousands)\"), endpoint `https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM` — retrieved live. The latest available data year for all three countries is **2019** (series runs 2000–2019). The 2019 rows carry two complementary stratifications (both total anaemia, i.e. haemoglobin <11 g/dL, children aged 6–59 months, both sexes \"SEX_BTSX\"; \"SEVERITY_TOTAL\" = all severities combined); these are duplicate representations of the same total and agree to rounding.\n\n| Country | Year | Stratification | Value (thousands) | 95% uncertainty interval |\n|---|---|---|---|---|\n| Bangladesh (BGD) | 2019 | Both sexes (SEX_BTSX), children 6–59 months, all severities | 6214 | 3511 – 8812 |\n| Bangladesh (BGD) | 2019 | Severity = total (all severities) | 6210 | 3510 – 8810 |\n| Ethiopia (ETH) | 2019 | Both sexes (SEX_BTSX), children 6–59 months, all severities | 8630 | 6182 – 10970 |\n| Ethiopia (ETH) | 2019 | Severity = total (all severities) | 8630 | 6180 – 11000 |\n| Senegal (SEN) | 2019 | Both sexes (SEX_BTSX), children 6–59 months, all severities | 1756 | 1512 – 1925 |\n| Senegal (SEN) | 2019 | Severity = total (all severities) | 1760 | 1510 – 1930 |\n\nAdditional 2019 severity breakdown (ETH and SEN only; Bangladesh 2019 also has mild/moderate/severe rows):\n\n- Ethiopia 2019: mild 3820 [2810–4540]; moderate 4360 [2580–6260]; severe 459 [154–907] (thousands).\n- Senegal 2019: mild 736 [687–774]; moderate 964 [742–1120]; severe 56.5 [25–97.9] (thousands).\n- Bangladesh 2019: mild 3620 [2160–4330]; moderate 2510 [1040–4560]; severe 93.3 [15.1–332] (thousands).\n\nNotes and source boundaries:\n- Data published as WHO estimates (WHO Global Health Observatory / VMNIS anaemia estimates); no sub-national urban/rural or sex-disaggregated split is published for this indicator in the GHO API (only \"Both sexes\" and severity breakdowns), so no urban/rural figures are reported — clean abstention on that dimension.\n- No multiple REVISION_YEAR entries were present in the retrieved records for these country/year rows; the values shown are as currently published in the GHO feed. No deduplication beyond the SEX_BTSX/SEVERITY_TOTAL cross-check was needed.\n- Uncertainty intervals are as published (\"Value\" field shows \"estimate [low–high]\"); no computation was performed on these figures.",
+  "stderr_tail": ""
+}

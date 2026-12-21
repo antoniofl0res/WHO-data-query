@@ -1,0 +1,14 @@
+{
+  "query_id": "H13",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:53+00:00",
+  "returncode": 0,
+  "duration_s": 5.24,
+  "tool_calls": 0,
+  "active_tokens": 307,
+  "context_tokens": 197,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures reliably.\n\nReasons for abstaining:\n1. **No live data access**: I have no connection to the WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) database or WHO API, so I cannot retrieve or verify the latest official revision of PCV3 and Hib3 coverage for Kenya, Ghana, and Vietnam (2020–2023).\n2. **Exact figures with 95% uncertainty intervals**: WUENIC publishes point estimates with uncertainty intervals and revision metadata (revision year, archive cutoff dates). I do not have these memorized with sufficient confidence for all three antigens, three countries, and four years. Recalling approximate values would risk fabricating numbers, which your requirements explicitly prohibit.\n3. **Risk of revision confusion**: WUENIC estimates are periodically revised; citing figures without confirming the current official revision could mislead.\n\nRecommendation for obtaining the data:\n- WHO Global Health Observatory / WUENIC data portal (official estimates and uncertainty intervals, downloadable by antigen, country, and year)\n- UNICEF Data Warehouse (immunization tables, WUENIC-based)\n- Direct citation: WHO and UNICEF, \"Estimates of National Immunization Coverage\" — check the latest revision and archival date on the dataset landing page."
+}

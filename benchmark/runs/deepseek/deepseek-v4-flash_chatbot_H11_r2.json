@@ -1,0 +1,14 @@
+{
+  "query_id": "H11",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:30+00:00",
+  "returncode": 0,
+  "duration_s": 1.69,
+  "tool_calls": 0,
+  "active_tokens": 251,
+  "context_tokens": 201,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO xMart4 SCORE figures for Ethiopia and Bangladesh—including 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—without live access to the WHO database. To avoid fabricating or misstating official WHO values, I am abstaining rather than guessing."
+}

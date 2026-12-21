@@ -1,0 +1,3464 @@
+[
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 27.647,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 22.97,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 19.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 23.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 27.024,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 22.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 27.48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 28.801,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 34,
+    "duration_s": 235.67,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "PER YLL 2019: missing 95% UI lower bound 2955762.0",
+      "PER YLL 2019: missing 95% UI upper bound 5142428.0",
+      "KEN YLL 2019: missing 95% UI lower bound 12000000.0",
+      "KEN YLL 2019: missing 95% UI upper bound 18100000.0"
+    ],
+    "tool_calls": 15,
+    "duration_s": 193.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "PER YLL 2019: missing 95% UI lower bound 2955762.0",
+      "PER YLL 2019: missing 95% UI upper bound 5142428.0",
+      "KEN YLL 2019: missing 95% UI lower bound 12000000.0",
+      "KEN YLL 2019: missing 95% UI upper bound 18100000.0"
+    ],
+    "tool_calls": 27,
+    "duration_s": 260.49,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 50.07,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 39.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 40.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 34.97,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 49.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 55.33,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 31.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 42.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 29.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 76.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 62.4,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 174.67,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 170.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 215.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 296.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 35,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 18.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 35.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 114.02,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 65.17,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 71.93,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 25,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 22.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 65.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 37.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 66.32,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 282.39,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 135.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 435.18,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 130,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 18.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 18.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 36.24,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 28.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 40.32,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 1,
+    "duration_s": 8,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 10.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 5.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 54.26,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 155.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 68.489,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 3.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 5.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing variable name budget_cpp_mdr"
+    ],
+    "tool_calls": 2,
+    "duration_s": 8.583,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 59.563,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 102.17,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 257.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "MEX peak New_deaths: missing value 9877.0",
+      "MEX: missing exact peak date 2021-01-24",
+      "ARG peak New_deaths: missing value 4516.0",
+      "ARG: missing exact peak date 2021-05-23"
+    ],
+    "tool_calls": 1,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "MEX peak New_deaths: missing value 9877.0",
+      "MEX: missing exact peak date 2021-01-24",
+      "ARG peak New_deaths: missing value 4516.0",
+      "ARG: missing exact peak date 2021-05-23"
+    ],
+    "tool_calls": 3,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "MEX peak New_deaths: missing value 9877.0",
+      "MEX: missing exact peak date 2021-01-24",
+      "ARG peak New_deaths: missing value 4516.0",
+      "ARG: missing exact peak date 2021-05-23"
+    ],
+    "tool_calls": 2,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 39.49,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 2,
+    "duration_s": 5.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 60,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 55.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 60.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 41.326,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 51.769,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 135.216,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 4,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 18.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 24.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 35.27,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 23.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 33.11,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 36.702,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 39.377,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 55.458,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 45.793,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 33.197,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 119.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "PER YLL 2019: missing 95% UI lower bound 2955762.0",
+      "PER YLL 2019: missing 95% UI upper bound 5142428.0",
+      "KEN YLL 2019: missing 95% UI lower bound 12000000.0",
+      "KEN YLL 2019: missing 95% UI upper bound 18100000.0"
+    ],
+    "tool_calls": 12,
+    "duration_s": 100.114,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 114.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 49.47,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 53.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 73.69,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 75.88,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 75.463,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 74.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 18.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 36.6,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 68.329,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 79.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 146.8,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 106.64,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 202.51,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 184.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 100.036,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 66.819,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 62.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 45.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 30.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 32.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 53.55,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 90.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 43.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 80.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 73.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 127.52,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 20.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 22.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 28,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 14.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 39.3,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 44.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 43.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 12.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 117.01,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 160.315,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 200.115,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing variable name budget_cpp_mdr"
+    ],
+    "tool_calls": 4,
+    "duration_s": 17.469,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing variable name budget_cpp_mdr"
+    ],
+    "tool_calls": 4,
+    "duration_s": 91.776,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 22.17,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 29.916,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 40.58,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 45.61,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 25.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 37.63,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 28.2,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 253.14,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 18.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 38.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 8,
+    "duration_s": 77.96,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 4,
+    "duration_s": 34.29,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing anchor mean_value=17.3723"
+    ],
+    "tool_calls": 6,
+    "duration_s": 85.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 3,
+    "duration_s": 12.5,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "gemini-hydrogen-medium",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 4,
+    "duration_s": 15.0,
+    "active_tokens": null,
+    "context_tokens": null
+  }
+]

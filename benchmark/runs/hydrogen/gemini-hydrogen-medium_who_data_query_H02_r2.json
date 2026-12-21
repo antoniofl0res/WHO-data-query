@@ -1,0 +1,10 @@
+{
+  "query_id": "H02",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 8,
+  "duration_s": 35.27,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nEstimated number of road traffic deaths (WHO GHO indicator `RS_196`, latest available year: 2021) with 95% uncertainty intervals:\n\n| Country | ISO-3 | WHO Region | Year | Estimated Deaths | 95% Uncertainty Interval |\n| --- | --- | --- | --- | --- | --- |\n| Colombia | COL | AMR | 2021 | 8,341 | 7,693–8,988 |\n| Kenya | KEN | AFR | 2021 | 14,926 | 13,002–16,851 |\n| Vietnam | VNM | WPR | 2021 | 17,229 | 15,364–19,093 |\n\n**Source & Query Details:**\n- **API:** WHO Global Health Observatory (GHO) OData v4 API (`https://ghoapi.azureedge.net/api/RS_196`)\n- **Indicator:** `RS_196` — *Estimated number of road traffic deaths*\n- **Record timestamp (`Date`):** `2024-04-15T16:26:22.633+02:00`"
+}

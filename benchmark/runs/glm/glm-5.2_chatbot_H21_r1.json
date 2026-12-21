@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:57+00:00",
+  "returncode": 0,
+  "duration_s": 5.99,
+  "tool_calls": 0,
+  "active_tokens": 352,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures you requested. Here's why:\n\n**What I cannot verify without live access:**\n- Exact values of c_newinc and newrel_hivpos for Ethiopia and Uganda, 2020–latest year, from the WHO Global TB Database / Global TB Report\n- 95% uncertainty intervals for these estimates\n- The precise latest available data year, revision cycle, and archive cutoff dates\n\n**Why abstaining is the right call:**\n- I have no live connection to the WHO Global TB Programme database (who.int/teams/global-tuberculosis-programme/data) or its API\n- TB notification counts are revised annually; figures from different report editions can differ materially for the same year\n- Recalling numbers from training data risks presenting stale or inaccurate values as exact, which violates your strict reporting requirements\n\n**How you can get authoritative figures:**\n1. **WHO Global TB Report data downloads**: https://www.who.int/teams/global-tuberculosis-programme/data — CSV files with country-level notification data (c_newinc, newrel_hivpos) for all years\n2. **WHO Global TB Database web interface**: https://extranet.who.int/tme/ — filter by country, indicator, and year; shows data revisions and download history\n3. **WHO Athena/GHO portal** (gho.unep.org / apps.who.int/gho) for TB indicator queries\n4. Check the latest *Global TB Report* (published each October) for the current data revision year and any restated historical values.\n\nIf you retrieve the raw data, I'm happy to help interpret, tabulate, or analyze it."
+}

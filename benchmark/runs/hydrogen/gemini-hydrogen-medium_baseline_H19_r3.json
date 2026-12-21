@@ -1,0 +1,10 @@
+{
+  "query_id": "H19",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 25.0,
+  "answer_text": "Source: WHO xMart4 OData API (`https://xmart-api-public.who.int/DATA_/RELAY_WHS`), indicator `WSH_SANITATION_SAFELY_MANAGED` (\"Population using safely managed sanitation services\", field `PERCENT_POP_N`, publish state `PUBLISHED`).\n\nLatest available year: 2024 (covering 2020–2024).\n\n### Mexico (`DIM_GEO_CODE_M49`: 484)\n- **TOTAL**:\n  - 2020: 57.58% (57.582607326)\n  - 2021: 60.05% (60.049900393)\n  - 2022: 62.52% (62.524959751)\n  - 2023: 62.71% (62.713284084)\n  - 2024: 62.75% (62.748360031)\n- **URBAN**:\n  - 2020: 60.10% (60.101705815)\n  - 2021: 62.65% (62.651586958)\n  - 2022: 65.20% (65.199465245)\n  - 2023: 65.24% (65.235282485)\n  - 2024: 65.35% (65.351198044)\n- **RURAL**: No records reported in `RELAY_WHS` for 2020–2024.\n\n### Thailand (`DIM_GEO_CODE_M49`: 764)\n- **TOTAL**:\n  - 2020: 25.27% (25.269221789)\n  - 2021: 25.63% (25.629209621)\n  - 2022: 25.99% (25.993362256)\n  - 2023: 26.36% (26.361675236)\n  - 2024: 26.72% (26.718799438)\n- **URBAN**:\n  - 2020: 29.07% (29.068513712)\n  - 2021: 29.48% (29.479981576)\n  - 2022: 29.89% (29.893761101)\n  - 2023: 30.31% (30.309852287)\n  - 2024: 30.73% (30.728255136)\n- **RURAL**:\n  - 2020: 21.25% (21.246211895)\n  - 2021: 21.43% (21.430204114)\n  - 2022: 21.61% (21.614593765)\n  - 2023: 21.80% (21.799380847)\n  - 2024: 21.95% (21.950986605)"
+}

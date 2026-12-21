@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:24:59+00:00",
+  "returncode": 0,
+  "duration_s": 28.84,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H10: Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension (WHO NCD CCS qualitative indicator)**\n\nSource: WHO Global Health Observatory API, indicator code `NCD_CCS_BP_SVY` (live retrieval via `https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY?$filter=SpatialDim in ('GHA','PER')`).\n\n| Country | WHO Region | Survey year (TimeDim) | Value (exact qualitative text) | Uncertainty interval | Stratification |\n|---|---|---|---|---|---|\n| Ghana (GHA) | Africa (AFR) | 2021 | **No** | Not published (qualitative indicator; Low/High = null) | None (no sex/age/urban/rural/severity breakdowns available) |\n| Peru (PER) | Americas (AMR) | 2021 | **Yes** | Not published (qualitative indicator; Low/High = null) | None |\n\n- **Revision/deduplication:** Only one record per country was returned (a single 2021 data point per country, from the NCD Country Capacity Survey revision dated 2022-04-25). No multiple revision years existed, so no deduplication was needed; the values above reflect the latest (and only) published revision.\n- **Boundary note:** This is a qualitative Yes/No indicator; no numeric values or 95% uncertainty intervals are published by WHO for it, and none were computed. Related quantitative WHO indicators exist separately (e.g., BP_03/BP_04 raised blood pressure prevalence) but were outside this request.\n- Data are WHO-published figures retrieved directly from the official GHO API; no external (e.g., IHME/GBD) estimates were used.",
+  "stderr_tail": ""
+}

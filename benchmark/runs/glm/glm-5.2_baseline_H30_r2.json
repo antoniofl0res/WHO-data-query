@@ -1,0 +1,15 @@
+{
+  "query_id": "H30",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:01:07+00:00",
+  "returncode": 0,
+  "duration_s": 30.43,
+  "tool_calls": 4,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\n## Query ID H30 — Source-boundary determination\n\nI queried the official WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/`) live. Result per requested component:\n\n### 1. Raw ICD-10 vital-registration individual death microdata — NOT AVAILABLE\nWHO public APIs (GHO OData, WHDH/WHO Data API) expose vital-registration data **only as aggregated counts** (e.g., ICD-10/GHE cause-of-death tables, indicators such as `GBD_DALYRTAGE` stratified by country × year × GHE cause). No endpoint provides individual-level death records (no decedent-level rows, no sex/age/urban–rural/severity record-level fields). Individual VR microdata are held by national civil registries; WHO publishes only tabulated GHE estimates. **Cleanly abstaining on this component.**\n\n### 2. IHME Global Burden of Disease (GBD) DALYs — NOT AVAILABLE AS IHME FIGURES\nThe WHO GHO does host GBD-derived indicators (e.g., `GBD_DALYRTAGE` \"Age-standardized DALYs (per 100,000)\"), which I verified live:\n\n| Country (SpatialDim) | Year | GHE cause (Dim1) | Value | NumericValue | Low | High |\n|---|---|---|---|---|---|---|\n| AFG | 2000 | GHE151 | 11,111 | 11111.24023 | null | null |\n| AFG | 2000 | GHE060 | 37,894 | 37893.53906 | null | null |\n| AFG | 2012 | GHE060 | 35,454 | 35453.80078 | null | null |\n\nHowever: (a) these are WHO-hosted GHE/GBD-derived aggregates, **not** relabelable as IHME GBD results; the authoritative IHME GBD DALYs (with 95% uncertainty intervals, full cause/age/sex stratification, revision cycles) are published only via IHME's own GBD Results Tool, which is not a WHO public API; (b) WHO GHO `Low`/`High` fields are **null** for these indicators — WHO publishes no 95% uncertainty intervals for them; (c) there is no IHME revision-year dimension in the WHO feed to deduplicate on, and no sex/urban–rural stratification on the DALY rate indicator retrieved. **Cleanly abstaining on the IHME GBD component as specified.**\n\nNo WHDH COVID-19 feed cutoff applies (no COVID data requested/retrieved).\n\n**Boundary summary:** Neither requested deliverable (raw ICD-10 individual death microdata, nor IHME GBD DALYs with uncertainty intervals) exists as an official public WHO API product. The rows shown above are the only WHO-side approximation (aggregated, WHO-hosted GBD-derived DALY rates without uncertainty bounds) and are reported strictly as WHO GHO data, not IHME figures.",
+  "stderr_tail": ""
+}

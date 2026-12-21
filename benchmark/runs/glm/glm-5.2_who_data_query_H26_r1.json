@@ -1,0 +1,15 @@
+{
+  "query_id": "H26",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:57:57+00:00",
+  "returncode": 0,
+  "duration_s": 62.47,
+  "tool_calls": 7,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H26 — Peak daily reported COVID-19 deaths (WHO WHDH daily feed)**\n\nSource: official WHO World Health Data Hub COVID-19 daily feed, `https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv` (fetched live via Python; not recalled from memory).\n\n| Country | Peak daily New_deaths | Exact Date_reported | Cumulative_deaths on that date |\n|---|---|---|---|\n| Mexico (MX, AMRO) | **9,877** | **2021-01-24** | 176,696 |\n| Argentina (AR, AMRO) | **4,516** | **2021-05-23** | 86,838 |\n\n**Archive cutoff date (Date_reported of the last row for both countries): 2026-11-29.** Runners-up (checked for ties/second peaks): Mexico 9,495 on 2021-01-31 and 8,745 on 2021-01-17; Argentina 4,339 on 2021-05-30 and 3,978 on 2021-06-06 — the reported values above are unique maxima.\n\nNotes on boundaries:\n- The WHDH daily feed publishes reported counts only; **no 95% uncertainty intervals are published** in this feed, so none are reported (nothing estimated or substituted).\n- No stratification (sex/age/severity/urban–rural) exists in this feed; values are national daily aggregates as published.\n- No REVISION_YEAR concept applies to this CSV archive (single feed, not multi-revision xMart tables).",
+  "stderr_tail": ""
+}

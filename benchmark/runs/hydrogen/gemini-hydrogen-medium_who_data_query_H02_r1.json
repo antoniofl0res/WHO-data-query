@@ -1,0 +1,10 @@
+{
+  "query_id": "H02",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 24.74,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nEstimated number of road traffic deaths for the latest available year (2021) from the WHO Global Health Observatory (GHO) API (RS_196: *Estimated number of road traffic deaths*, last updated 2024-04-15T16:26:22.633+02:00):\n\n| Country | ISO-3 | WHO Region | Year | Estimated Deaths | 95% Uncertainty Interval |\n| --- | --- | --- | --- | --- | --- |\n| Colombia | COL | AMR | 2021 | 8,341 | [7,693 - 8,988] |\n| Kenya | KEN | AFR | 2021 | 14,926 | [13,002 - 16,851] |\n| Viet Nam (Vietnam) | VNM | WPR | 2021 | 17,229 | [15,364 - 19,093] |\n\nSource: WHO GHO OData v4 API (https://ghoapi.azureedge.net/api/RS_196), queried for SpatialDim in ('COL','KEN','VNM') (3 matched records, all for 2021)."
+}

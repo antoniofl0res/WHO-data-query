@@ -1,0 +1,14 @@
+{
+  "query_id": "H02",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:48:08+00:00",
+  "returncode": 0,
+  "duration_s": 14.81,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H02: Estimated road traffic deaths (RS_196, WHO GHO OData API)**\n\nLatest available data year: **2021** for all three countries (no revision-year multiplicity in this GHO indicator; observations dated 2024-04-15, GHO status ACTIVE).\n\n| Country (ISO-3) | Year | Estimated deaths | 95% uncertainty interval |\n|---|---|---|---|\n| Colombia (COL) | 2021 | 8,341 | 7,693 – 8,988 |\n| Kenya (KEN) | 2021 | 14,926 | 13,002 – 16,851 |\n| Vietnam (VNM) | 2021 | 17,229 | 15,364 – 19,093 |\n\n- Source: WHO Global Health Observatory, indicator `RS_196` \"Estimated number of road traffic deaths\", retrieved live from `https://ghoapi.azureedge.net/api/RS_196` via the bundled query tool (filter: `SpatialDim in ('COL','KEN','VNM')`, ordered by time desc; 3 records matched, all year 2021).\n- Values are `NumericValue` with WHO-published `Low`/`High` 95% uncertainty bounds, unmodified.\n- Stratification note: RS_196 for these countries carries no sex/age/residence disaggregation (Dim1/Dim2 empty); the figures are all-ages, both-sexes, national estimates.\n- Boundary note: rates (RS_198), alcohol-attributable deaths, and IHME GBD road-injury estimates were not part of this request and are not reported; no external (non-WHO) data was used.",
+  "stderr_tail": ""
+}

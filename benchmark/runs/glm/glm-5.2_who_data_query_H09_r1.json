@@ -1,0 +1,15 @@
+{
+  "query_id": "H09",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:55:51+00:00",
+  "returncode": 0,
+  "duration_s": 13.26,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H09 — National health technology (medical device) policy status (WHO GHO indicator `DEVICES15`)**\n\nSource: WHO GHO OData v4 API (`https://ghoapi.azureedge.net/api/DEVICES15`), retrieved live. This is a qualitative policy indicator: `NumericValue` is null (except a placeholder 0.0 in 2010 rows) and no 95% uncertainty intervals are published; exact text values are reported verbatim. No sex/age/urban–rural stratification exists for this indicator (Dim1/Dim2 empty).\n\nLatest observation year: **2021** (publication date 2022-12-12) — used for the answer; earlier 2013 and 2010 survey rounds exist and are consistent with the 2021 values.\n\n| Country (ISO-3) | Year | Value (exact WHO text) |\n|---|---|---|\n| Kenya (KEN, AFR) | 2021 | \"No\" |\n| Mexico (MEX, AMR) | 2021 | \"Yes, and it is part of the National Health Program/Plan or Policy\" |\n| Thailand (THA, SEAR) | 2021 | \"Yes, but it is not part of the National Health Program\" |\n\nHistorical rounds (for reference, same qualitative values): all three countries 2013 and 2010.\n\nNo WHDH COVID-19 feeds or IHME/GBD sources were involved; no external data was relabeled as WHO data.",
+  "stderr_tail": ""
+}

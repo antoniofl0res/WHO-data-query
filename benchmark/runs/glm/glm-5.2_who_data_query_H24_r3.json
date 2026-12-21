@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:53:54+00:00",
+  "returncode": 0,
+  "duration_s": 18.14,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nOfficial WHO Global TB Programme dictionary definitions, retrieved live from the WHO TB Extranet CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=dictionary`):\n\n| variable_name | dataset | code_list | definition (verbatim) |\n| --- | --- | --- | --- |\n| `e_inc_tbhiv_100k` | Estimates | — | Estimated incidence of TB cases who are HIV-positive per 100 000 population |\n| `budget_cpp_mdr` | Budget | — | Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars) |\n\nNotes:\n- Related companion variables also published in the dictionary (uncertainty bounds for the first indicator): `e_inc_tbhiv_100k_hi` = \"Estimated incidence of TB cases who are HIV-positive per 100 000 population, high bound\"; `e_inc_tbhiv_100k_lo` = \"…low bound\".\n- The request is for dictionary definitions only, so no numeric observations, uncertainty intervals, or revision-year deduplication apply here; the `code_list` column is empty for both variables.\n- Source boundary: both definitions come directly from the official WHO Global TB Programme dictionary feed; no external (non-WHO) sources were used.\n\nVerification: `python scripts/who_query.py tb-data dictionary --keyword e_inc_tbhiv_100k` (3 rows matched) and `--keyword budget_cpp_mdr` (1 row matched), both fetching live from extranet.who.int.",
+  "stderr_tail": ""
+}

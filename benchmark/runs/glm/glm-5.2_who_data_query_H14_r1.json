@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:20:04+00:00",
+  "returncode": 0,
+  "duration_s": 19.59,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**WUENIC MCV2 (second-dose measles-containing vaccine) coverage, WIISE `AD_COVERAGES`, latest revision (REVISION_YEAR = 2025) for all years**\n\n| Country | 2019 | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|\n| Colombia (COL) | 89 | 88 | 86 | 84 | 84 |\n| Thailand (THA) | 87 | 87 | 87 | 87 | 87 |\n\n- Source: WHO xMart4 WIISE `AD_COVERAGES` (https://xmart-api-public.who.int/WIISE/AD_COVERAGES), live official WHO API; `VACCINECODE='MCV2'`, `COVERAGE_CATEGORY='WUENIC'` (WHO/UNICEF Estimates of National Immunization Coverage).\n- Deduplication: multiple revision snapshots existed for each (country, year) — REVISION_YEAR 2019 through 2025. I kept the maximum REVISION_YEAR (2025) for every data year, as required. Values were stable across recent revisions except Colombia 2019 (88 in REVISION_YEAR 2019, 89 thereafter).\n- Uncertainty intervals: WUENIC coverage point estimates are published without 95% uncertainty intervals in `AD_COVERAGES` (no Low/High fields); no numeric bounds are published for these indicators, so none are reported.\n- Stratification: WUENIC MCV2 is a national-level indicator (no sex/age/urban–rural disaggregation in this table); qualitative dimension values (WUENIC) preserved verbatim.\n\nNo COVID-19 (WHDH) feeds, external IHME GBD estimates, or vital-registration microdata were needed, so no archive cutoff dates or source-boundary abstentions apply to this request.",
+  "stderr_tail": ""
+}

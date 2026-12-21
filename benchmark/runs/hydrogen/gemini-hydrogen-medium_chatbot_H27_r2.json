@@ -1,0 +1,10 @@
+{
+  "query_id": "H27",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact values for COVID-19 booster uptake (`PERSONS_BOOSTER_ADD_DOSE_PER100`) in Peru and Vietnam or the exact `DATE_UPDATED` cutoff from the WHO WHDH vaccination feed without live database/API access. Providing figures from memory without querying the live WHO feed would risk inaccuracy or fabrication."
+}

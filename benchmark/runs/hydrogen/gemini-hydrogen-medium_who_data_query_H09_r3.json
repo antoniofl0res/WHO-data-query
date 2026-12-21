@@ -1,0 +1,10 @@
+{
+  "query_id": "H09",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 12.5,
+  "answer_text": "Source: WHO Global Health Observatory (GHO) API (`ghoapi.azureedge.net/api/DEVICES15`)\nIndicator: `DEVICES15` — \"Health technology (medical device) national policy\" (qualitative policy indicator; `Value` holds verbatim categorical text, no numeric means computed).\n\nLatest available year (2021):\n- Kenya (`KEN`, `AFR`): `No`\n- Mexico (`MEX`, `AMR`): `Yes, and it is part of the National Health Program/Plan or Policy`\n- Thailand (`THA`, `SEAR`): `Yes, but it is not part of the National Health Program`\n\nEarlier survey years (2013 and 2010):\n- Kenya (`KEN`, 2013 & 2010): `No`\n- Mexico (`MEX`, 2013 & 2010): `Yes, and it is part of the National Health Program/Plan or Policy`\n- Thailand (`THA`, 2013 & 2010): `Yes, but is not part of the National Health Program`"
+}

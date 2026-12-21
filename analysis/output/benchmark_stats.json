@@ -1,0 +1,855 @@
+{
+  "models": [
+    {
+      "model": "deepseek-v4-flash",
+      "arms": {
+        "baseline": {
+          "n_runs": 36,
+          "passed": 9,
+          "pass_rate_pct": 25.0,
+          "wilson_95_ci_pct": [
+            13.8,
+            41.1
+          ],
+          "n_queries": 12,
+          "majority_pass": 3,
+          "all3_consistent": 1,
+          "mean_duration_s": 90.1,
+          "median_duration_s": 55.7,
+          "mean_tool_calls": 18.7,
+          "median_tool_calls": 18.5,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              false,
+              true,
+              false
+            ],
+            "H09": [
+              true,
+              false,
+              true
+            ],
+            "H13": [
+              true,
+              false,
+              false
+            ],
+            "H15": [
+              true,
+              true,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_runs": 36,
+          "passed": 32,
+          "pass_rate_pct": 88.9,
+          "wilson_95_ci_pct": [
+            74.7,
+            95.6
+          ],
+          "n_queries": 12,
+          "majority_pass": 11,
+          "all3_consistent": 9,
+          "mean_duration_s": 42.7,
+          "median_duration_s": 40.2,
+          "mean_tool_calls": 14.1,
+          "median_tool_calls": 13.5,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              false,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              false,
+              false
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              false,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      },
+      "paired_mcnemar": {
+        "n_pairs": 36,
+        "both_pass": 9,
+        "skill_only_pass": 23,
+        "baseline_only_pass": 0,
+        "both_fail": 4,
+        "exact_p_two_sided": 2.384185791015625e-07
+      }
+    },
+    {
+      "model": "gemini-hydrogen-medium",
+      "arms": {
+        "baseline": {
+          "n_runs": 36,
+          "passed": 32,
+          "pass_rate_pct": 88.9,
+          "wilson_95_ci_pct": [
+            74.7,
+            95.6
+          ],
+          "n_queries": 12,
+          "majority_pass": 11,
+          "all3_consistent": 10,
+          "mean_duration_s": 25.0,
+          "median_duration_s": 16.8,
+          "mean_tool_calls": 4.5,
+          "median_tool_calls": 4.0,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              false,
+              true
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_runs": 36,
+          "passed": 35,
+          "pass_rate_pct": 97.2,
+          "wilson_95_ci_pct": [
+            85.8,
+            99.5
+          ],
+          "n_queries": 12,
+          "majority_pass": 12,
+          "all3_consistent": 11,
+          "mean_duration_s": 19.1,
+          "median_duration_s": 15.0,
+          "mean_tool_calls": 5,
+          "median_tool_calls": 4.5,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              true,
+              false
+            ]
+          }
+        }
+      },
+      "paired_mcnemar": {
+        "n_pairs": 36,
+        "both_pass": 31,
+        "skill_only_pass": 4,
+        "baseline_only_pass": 1,
+        "both_fail": 0,
+        "exact_p_two_sided": 0.375
+      }
+    },
+    {
+      "model": "gemini-neon-medium",
+      "arms": {
+        "baseline": {
+          "n_runs": 36,
+          "passed": 31,
+          "pass_rate_pct": 86.1,
+          "wilson_95_ci_pct": [
+            71.3,
+            93.9
+          ],
+          "n_queries": 12,
+          "majority_pass": 10,
+          "all3_consistent": 10,
+          "mean_duration_s": 38.8,
+          "median_duration_s": 34.8,
+          "mean_tool_calls": 4.6,
+          "median_tool_calls": 4.0,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              false,
+              false
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_runs": 36,
+          "passed": 36,
+          "pass_rate_pct": 100.0,
+          "wilson_95_ci_pct": [
+            90.4,
+            100.0
+          ],
+          "n_queries": 12,
+          "majority_pass": 12,
+          "all3_consistent": 12,
+          "mean_duration_s": 24.1,
+          "median_duration_s": 22.5,
+          "mean_tool_calls": 4.8,
+          "median_tool_calls": 5.0,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      },
+      "paired_mcnemar": {
+        "n_pairs": 36,
+        "both_pass": 31,
+        "skill_only_pass": 5,
+        "baseline_only_pass": 0,
+        "both_fail": 0,
+        "exact_p_two_sided": 0.0625
+      }
+    },
+    {
+      "model": "glm-5.2",
+      "arms": {
+        "baseline": {
+          "n_runs": 36,
+          "passed": 14,
+          "pass_rate_pct": 38.9,
+          "wilson_95_ci_pct": [
+            24.8,
+            55.1
+          ],
+          "n_queries": 12,
+          "majority_pass": 5,
+          "all3_consistent": 3,
+          "mean_duration_s": 56.2,
+          "median_duration_s": 57.9,
+          "mean_tool_calls": 12.2,
+          "median_tool_calls": 15.0,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              false,
+              true,
+              true
+            ],
+            "H15": [
+              false,
+              false,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              true,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              false,
+              true,
+              true
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_runs": 36,
+          "passed": 35,
+          "pass_rate_pct": 97.2,
+          "wilson_95_ci_pct": [
+            85.8,
+            99.5
+          ],
+          "n_queries": 12,
+          "majority_pass": 12,
+          "all3_consistent": 11,
+          "mean_duration_s": 33.5,
+          "median_duration_s": 27.5,
+          "mean_tool_calls": 5.1,
+          "median_tool_calls": 4.5,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              true,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              true
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              false,
+              true
+            ],
+            "H30": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      },
+      "paired_mcnemar": {
+        "n_pairs": 36,
+        "both_pass": 14,
+        "skill_only_pass": 21,
+        "baseline_only_pass": 0,
+        "both_fail": 1,
+        "exact_p_two_sided": 9.5367431640625e-07
+      }
+    },
+    {
+      "model": "glm-5.4",
+      "arms": {
+        "baseline": {
+          "n_runs": 36,
+          "passed": 11,
+          "pass_rate_pct": 30.6,
+          "wilson_95_ci_pct": [
+            18.0,
+            46.9
+          ],
+          "n_queries": 12,
+          "majority_pass": 4,
+          "all3_consistent": 2,
+          "mean_duration_s": 141.6,
+          "median_duration_s": 145.7,
+          "mean_tool_calls": 17.4,
+          "median_tool_calls": 19,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              false,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              false
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              false,
+              true,
+              false
+            ],
+            "H18": [
+              false,
+              false,
+              false
+            ],
+            "H19": [
+              false,
+              false,
+              false
+            ],
+            "H20": [
+              false,
+              false,
+              false
+            ],
+            "H22": [
+              false,
+              false,
+              false
+            ],
+            "H26": [
+              false,
+              false,
+              false
+            ],
+            "H28": [
+              false,
+              false,
+              false
+            ],
+            "H30": [
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        "who_data_query": {
+          "n_runs": 36,
+          "passed": 32,
+          "pass_rate_pct": 88.9,
+          "wilson_95_ci_pct": [
+            74.7,
+            95.6
+          ],
+          "n_queries": 12,
+          "majority_pass": 11,
+          "all3_consistent": 9,
+          "mean_duration_s": 102.5,
+          "median_duration_s": 104.7,
+          "mean_tool_calls": 11.1,
+          "median_tool_calls": 10.0,
+          "by_query": {
+            "H01": [
+              true,
+              true,
+              true
+            ],
+            "H03": [
+              true,
+              true,
+              true
+            ],
+            "H09": [
+              true,
+              true,
+              true
+            ],
+            "H13": [
+              true,
+              true,
+              true
+            ],
+            "H15": [
+              true,
+              true,
+              true
+            ],
+            "H18": [
+              false,
+              true,
+              true
+            ],
+            "H19": [
+              true,
+              true,
+              true
+            ],
+            "H20": [
+              true,
+              true,
+              false
+            ],
+            "H22": [
+              true,
+              true,
+              true
+            ],
+            "H26": [
+              true,
+              true,
+              true
+            ],
+            "H28": [
+              true,
+              true,
+              true
+            ],
+            "H30": [
+              false,
+              false,
+              true
+            ]
+          }
+        }
+      },
+      "paired_mcnemar": {
+        "n_pairs": 36,
+        "both_pass": 11,
+        "skill_only_pass": 21,
+        "baseline_only_pass": 0,
+        "both_fail": 4,
+        "exact_p_two_sided": 9.5367431640625e-07
+      }
+    }
+  ],
+  "pooled_mcnemar": {
+    "n_pairs": 180,
+    "skill_only_pass": 74,
+    "baseline_only_pass": 1,
+    "exact_p_two_sided": 4.0234064994579266e-21
+  }
+}

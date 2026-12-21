@@ -1,0 +1,10 @@
+{
+  "query_id": "H21",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 3,
+  "duration_s": 40.32,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nNew and relapse TB notifications (c_newinc) and HIV-positive TB notifications (newrel_hivpos) for Ethiopia (ETH) and Uganda (UGA) from 2020 to 2024 (latest available year), retrieved live from the official WHO Global Tuberculosis Programme Notifications API (https://extranet.who.int/tme/generateCSV.asp?ds=notifications):\n\n| Country | ISO3 | Year | New & Relapse TB (c_newinc) | HIV-Positive TB (newrel_hivpos) |\n|---------|------|------|----------------------------:|--------------------------------:|\n| Ethiopia | ETH | 2020 | 108,193 | 5,737 |\n| Ethiopia | ETH | 2021 | 104,606 | 4,467 |\n| Ethiopia | ETH | 2022 | 113,638 | 3,854 |\n| Ethiopia | ETH | 2023 | 134,873 | 8,777 |\n| Ethiopia | ETH | 2024 | 149,902 | 8,553 |\n| Uganda | UGA | 2020 | 60,887 | 20,075 |\n| Uganda | UGA | 2021 | 74,799 | 23,692 |\n| Uganda | UGA | 2022 | 94,457 | 30,300 |\n| Uganda | UGA | 2023 | 86,469 | 32,100 |\n| Uganda | UGA | 2024 | 88,861 | 29,229 |\n\nNotes:\n- Source: WHO Global TB Programme (ds=notifications), queried live.\n- Latest available year in the dataset is 2024.\n- All values represent annual case notification counts."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:19:32+00:00",
+  "returncode": 0,
+  "duration_s": 64.22,
+  "tool_calls": 12,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n## Query H08 — Catastrophic health expenditure (>10% of household spending), SDG 3.8.2\n\n**Source:** WHO GHO OData API, `https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP` — \"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)\". Live rows retrieved via direct API query (filter: `SpatialDim in ('COL','PER','VNM') and Dim1 eq 'RESIDENCEAREATYPE_TOTL'`, 32 matching records).\n\n**Stratification preserved:** all rows below are Dim1 = `RESIDENCEAREATYPE_TOTL` (Total residence), national level. No sex/age disaggregation applies to this cut (sex/age/household-composition breakdowns exist separately in the same indicator but are not part of \"total residence\").\n\n**Uncertainty intervals:** WHO publishes NO 95% UIs for this reported-data series (all `Low`/`High` fields are null for every row). The companion estimated-data series (`FINPROTECTION_CATA_TOT_10_LEVEL_SH`) carries no country-level rows for COL/PER/VNM (0 records), so no WHO-published uncertainty values exist for these countries.\n\n**Revision note:** This GHO table contains no `REVISION_YEAR` field; rows are single-observation per (country, year, dimension), last loaded 2023-06-20 (Date field) — no deduplication needed. No WHDH COVID feeds were used, so no archive cutoff applies.\n\n### Colombia (COL)\n| Year | Value (% of population) |\n|---|---|\n| 2016 | 8.19 |\n| 2008 | 20.01 |\n| 1997 | 21.31 |\n\nMost recent: **8.19% (2016)**. (COL had no reported-data observations after 2016.)\n\n### Peru (PER)\n| Year | Value (%) |\n|---|---|\n| 2021 | 12.59 |\n| 2020 | 9.67 |\n| 2019 | 8.41 |\n| 2018 | 9.21 |\n| 2017 | 7.97 |\n| 2016 | 8.46 |\n| 2015 | 8.26 |\n| 2014 | 9.17 |\n| 2013 | 10.47 |\n| 2012 | 11.71 |\n| 2011 | 11.23 |\n| 2010 | 11.30 |\n| 2009 | 10.64 |\n| 2008 | 11.57 |\n| 2006 | 10.74 |\n| 2000 | 11.82 |\n\nMost recent: **12.59% (2021)**.\n\n### Vietnam (VNM)\n| Year | Value (%) |\n|---|---|\n| 2020 | 8.46 |\n| 2018 | 10.03 |\n| 2016 | 9.39 |\n| 2014 | 9.82 |\n| 2012 | 9.14 |\n| 2010 | 11.32 |\n| 2008 | 14.55 |\n| 2006 | 14.41 |\n| 2004 | 15.91 |\n| 2002 | 12.72 |\n| 1998 | 14.20 |\n| 1997 | 14.20 |\n| 1992 | 19.80 |\n\nMost recent: **8.46% (2020)**.\n\n**Notes/boundaries:** These are official WHO-published SDG 3.8.2 reported-data values (household survey based). WHO does not publish 95% uncertainty intervals for them via the GHO API, so none are shown. The >10% threshold in SDG 3.8.2 is defined against total household expenditure/budget, which is the closest WHO indicator to the requested \">10% of household income/consumption\" formulation.",
+  "stderr_tail": ""
+}

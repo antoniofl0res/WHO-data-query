@@ -1,0 +1,10 @@
+{
+  "query_id": "H26",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact peak daily reported COVID-19 deaths (exact values and Date_reported) for Mexico and Argentina or the exact archive cutoff date from the WHO WHDH daily feed without live access to the WHO WHDH dataset or API. Exact daily reporting peaks, batch-reconciliation spikes, and feed archive cutoff dates cannot be reliably verified from memory alone."
+}

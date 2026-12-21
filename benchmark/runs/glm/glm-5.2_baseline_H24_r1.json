@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:15:00+00:00",
+  "returncode": 0,
+  "duration_s": 21.04,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source boundary:** Both definitions were retrieved live from the official WHO Global TB Programme data dictionary API (`https://extranet.who.int/tme/generateCSV.asp?ds=dictionary`, HTTP 200). Note that `gateway.api.who.int` was not resolvable from this environment, but the TB dictionary endpoint (extranet.who.int) worked directly.\n\n**Verified dictionary rows (exact qualitative text, verbatim):**\n\n| variable_name | dataset | code_list | definition (verbatim) |\n|---|---|---|---|\n| `e_inc_tbhiv_100k` | Estimates | (none) | \"Estimated incidence of TB cases who are HIV-positive per 100 000 population\" |\n| `budget_cpp_mdr` | Budget | (none) | \"Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars)\" |\n\n**Notes:**\n- This was a definitions-only request (H24), so no numeric values or 95% uncertainty intervals are published in the dictionary feed itself; by design no numbers are reported here and none were guessed.\n- The dictionary CSV carries no revision-year column for these rows (single current revision; no deduplication needed).\n- No COVID-19 (WHDH) feeds were queried, so no Date_reported/DATE_UPDATED cutoff applies.",
+  "stderr_tail": ""
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, complete, and up-to-date country-by-country elimination/certification status records for dracunculiasis (DRA) and trachoma (TRA) across all WHO African Region countries from the WHO `NTD/V_FACT_WHO_REGISTRY` table without live WHO API or database access. Because elimination validations and certifications are updated periodically and the exact registry fields, status classifications, and country coverage in `NTD/V_FACT_WHO_REGISTRY` cannot be verified from static knowledge alone, I am abstaining rather than risking incomplete or outdated figures."
+}

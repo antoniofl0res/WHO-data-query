@@ -1,0 +1,10 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WUENIC MCV2 (second-dose measles) immunization coverage figures for Colombia and Thailand from 2019 to 2023 from the pre-deduplicated WHO WIISE view without live access to the WHO WIISE API or database. Without querying the live dataset, I cannot verify the exact annual percentages or confirm the pre-deduplicated WIISE values and any retrospective revisions."
+}

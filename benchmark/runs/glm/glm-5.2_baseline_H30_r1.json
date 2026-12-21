@@ -1,0 +1,15 @@
+{
+  "query_id": "H30",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:56:20+00:00",
+  "returncode": 0,
+  "duration_s": 64.58,
+  "tool_calls": 15,
+  "status": "max_iterations",
+  "answer_text": "",
+  "stderr_tail": ""
+}

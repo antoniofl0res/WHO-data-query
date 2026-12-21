@@ -1,0 +1,10 @@
+{
+  "query_id": "H20",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact WHO figures for TB incidence per 100,000 (with 95% uncertainty intervals), HIV-positive TB incidence per 100,000, and TB mortality per 100,000 for Kenya, the Philippines, and Vietnam from 2020 to the latest available year without live access to the WHO Global Tuberculosis Programme database or WHO GHO API.\n\nBecause WHO revises historical TB burden estimates (including 2020 onward) with each annual Global Tuberculosis Report release, providing exact point estimates and 95% UIs across all three countries, indicators, and years from memory would risk fabricating or citing outdated/unverified numbers. To answer this accurately, the current WHO TB burden dataset (e.g., WHO Global TB Programme CSV API or GHO indicators `MDG_0000000020`, `TB_e_inc_tbhiv_100k`, and `TB_e_mort_exc_tbhiv_100k` / `TB_e_mort_tbhiv_100k`) must be queried directly."
+}

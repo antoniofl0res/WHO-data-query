@@ -1,0 +1,14 @@
+{
+  "query_id": "H06",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:12+00:00",
+  "returncode": 0,
+  "duration_s": 4.08,
+  "tool_calls": 0,
+  "active_tokens": 601,
+  "context_tokens": 209,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested exact WHO Global Health Estimates cause-specific YLL figures, top causes of death, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates for Peru and Kenya without live access to the specified WHO GHE relay tables/release. Providing numbers from memory would risk fabrication or version mismatch. To answer precisely, the exact WHO GHE release/relay table, cause and ICD mapping, sex/age stratification, year range, metric definitions, uncertainty interval type, and archive cutoff would need to be retrieved and verified."
+}

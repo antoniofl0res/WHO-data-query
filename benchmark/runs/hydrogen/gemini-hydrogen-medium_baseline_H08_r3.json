@@ -1,0 +1,10 @@
+{
+  "query_id": "H08",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 55.33,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nPopulation with catastrophic health expenditure (>10% of household income/consumption), total residence (`RESIDENCEAREATYPE_TOTL`), retrieved from the official WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP`).\n\n- **Indicator:** `FINPROTECTION_CATA_TOT_10_POP` — *Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)*\n- **Dimension filter:** `Dim1 eq 'RESIDENCEAREATYPE_TOTL'` (Total residence)\n\n### Colombia (`COL`) — all available years (1997–2016)\n| Year | Value (%) |\n|---|---|\n| 1997 | 21.31 |\n| 2008 | 20.01 |\n| 2016 | 8.19 |\n\n### Peru (`PER`) — all available years (2000–2021)\n| Year | Value (%) |\n|---|---|\n| 2000 | 11.82 |\n| 2006 | 10.74 |\n| 2008 | 11.57 |\n| 2009 | 10.64 |\n| 2010 | 11.3 |\n| 2011 | 11.23 |\n| 2012 | 11.71 |\n| 2013 | 10.47 |\n| 2014 | 9.17 |\n| 2015 | 8.26 |\n| 2016 | 8.46 |\n| 2017 | 7.97 |\n| 2018 | 9.21 |\n| 2019 | 8.41 |\n| 2020 | 9.67 |\n| 2021 | 12.59 |\n\n### Vietnam (`VNM`) — all available years (1992–2020)\n| Year | Value (%) |\n|---|---|\n| 1992 | 19.8 |\n| 1997 | 14.2 |\n| 1998 | 14.2 |\n| 2002 | 12.72 |\n| 2004 | 15.91 |\n| 2006 | 14.41 |\n| 2008 | 14.55 |\n| 2010 | 11.32 |\n| 2012 | 9.14 |\n| 2014 | 9.82 |\n| 2016 | 9.39 |\n| 2018 | 10.03 |\n| 2020 | 8.46 |\n"
+}

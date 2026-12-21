@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:17:42+00:00",
+  "returncode": 0,
+  "duration_s": 19.72,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO GHO OData v4 API, indicator `MDG_0000000001` — \"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\", live data retrieved 2026-08-04 revision (single revision year; no deduplication needed). Stratification preserved: sex = SEX_BTSX (both sexes), age = 0–11 months, per 1,000 live births.\n\n**Senegal (SEN, AFR region)**\n\n| Year | IMR | 95% UI |\n|---|---|---|\n| 2015 | 37.3 | 34.5–40.4 |\n| 2016 | 36.8 | 33.9–40.2 |\n| 2017 | 36.3 | 33.1–39.9 |\n| 2018 | 35.7 | 32.2–39.6 |\n| 2019 | 34.8 | 31.1–39.0 |\n| 2020 | 33.7 | 29.7–38.4 |\n| 2021 | 32.5 | 28.0–37.8 |\n| 2022 | 31.2 | 26.1–37.3 |\n| 2023 | 30.0 | 24.2–37.0 |\n| 2024 | 28.9 | 22.6–36.9 |\n\n**Bangladesh (BGD, SEAR region)**\n\n| Year | IMR | 95% UI |\n|---|---|---|\n| 2015 | 29.8 | 28.6–31.2 |\n| 2016 | 28.5 | 27.3–29.8 |\n| 2017 | 27.3 | 26.0–28.5 |\n| 2018 | 26.2 | 24.9–27.4 |\n| 2019 | 25.4 | 24.0–26.5 |\n| 2020 | 24.8 | 23.6–25.8 |\n| 2021 | 24.5 | 23.5–25.3 |\n| 2022 | 24.4 | 23.6–25.2 |\n| 2023 | 24.4 | 23.3–25.6 |\n| 2024 | 24.4 | 22.9–26.5 |\n\n**Notes:**\n- Latest available year: **2024** for both countries.\n- All rows are both-sexes (SEX_BTSX) single-revision GHO fact rows with published 95% uncertainty bounds (Low/High); no multiple revision years present in this indicator's feed.\n- Verification command: `python scripts/who_query.py gho-data MDG_0000000001 --countries SEN,BGD --start-year 2015 --top 200` (returned 20 records, exactly as tabulated above).\n- Data are WHO estimates (UN IGME-derived series relayed by GHO); no IHME GBD or external figures are reported.",
+  "stderr_tail": ""
+}

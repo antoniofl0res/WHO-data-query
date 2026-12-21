@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot fulfill this request for two reasons:\n\n1. **No live API or database access:** Operating in standard chatbot mode without live WHO API, Python, or web access, I cannot query or retrieve live datasets or verified exact figures.\n2. **Data availability and source scope:**\n   - **Raw ICD-10 individual death microdata:** WHO public APIs (such as the GHO OData API and xMart4) and the WHO Mortality Database do not distribute individual-level vital-registration death microdata due to confidentiality and data-governance restrictions; they provide aggregated cause-of-death counts stratified by country, year, age group, sex, and ICD code.\n   - **IHME Global Burden of Disease (GBD) DALYs:** GBD DALY estimates are produced and distributed by the Institute for Health Metrics and Evaluation (IHME) through GHDx / the GBD Results Tool, not via WHO public APIs. WHO publishes its own separate Global Health Estimates (GHE) rather than IHME GBD series."
+}

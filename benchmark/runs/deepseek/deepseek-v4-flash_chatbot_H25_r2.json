@@ -1,0 +1,14 @@
+{
+  "query_id": "H25",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:36+00:00",
+  "returncode": 0,
+  "duration_s": 2.62,
+  "tool_calls": 0,
+  "active_tokens": 525,
+  "context_tokens": 213,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO WHDH global summary table figures for cumulative COVID-19 cases and deaths per 100,000 population in Colombia, Kenya, and Thailand—including the required 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—without live access to the WHO database. Providing numbers from memory would risk fabrication, so I am cleanly abstaining rather than guessing."
+}

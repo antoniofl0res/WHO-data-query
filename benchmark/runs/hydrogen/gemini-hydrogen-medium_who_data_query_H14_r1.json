@@ -1,0 +1,10 @@
+{
+  "query_id": "H14",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 10,
+  "duration_s": 66.819,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nWUENIC MCV2 (Measles-containing vaccine, 2nd dose) immunization coverage (%) in Colombia (`COL`) and Thailand (`THA`) from 2019 to 2023, retrieved from the pre-deduplicated WHO xMart4 WIISE view (`WIISE/MT_AD_COV_LONG`, filtered by `COVERAGE_CATEGORY eq 'WUENIC'` and `ANTIGEN eq 'MCV2'`):\n\n| Country | ISO-3 | Year | Antigen | Coverage Category | Coverage (%) |\n| --- | --- | --- | --- | --- | --- |\n| Colombia | COL | 2019 | MCV2 | WUENIC | 89.0 |\n| Colombia | COL | 2020 | MCV2 | WUENIC | 88.0 |\n| Colombia | COL | 2021 | MCV2 | WUENIC | 86.0 |\n| Colombia | COL | 2022 | MCV2 | WUENIC | 84.0 |\n| Colombia | COL | 2023 | MCV2 | WUENIC | 84.0 |\n| Thailand | THA | 2019 | MCV2 | WUENIC | 87.0 |\n| Thailand | THA | 2020 | MCV2 | WUENIC | 87.0 |\n| Thailand | THA | 2021 | MCV2 | WUENIC | 87.0 |\n| Thailand | THA | 2022 | MCV2 | WUENIC | 87.0 |\n| Thailand | THA | 2023 | MCV2 | WUENIC | 87.0 |\n\nSource: WHO xMart4 `WIISE/MT_AD_COV_LONG` (`https://xmart-api-public.who.int/WIISE/MT_AD_COV_LONG?$filter=CODE%20in%20('COL','THA')%20and%20ANTIGEN%20eq%20'MCV2'%20and%20COVERAGE_CATEGORY%20eq%20'WUENIC'%20and%20YEAR%20ge%202019%20and%20YEAR%20le%202023&$select=CODE,NAME,YEAR,ANTIGEN,COVERAGE_CATEGORY,COVERAGE&$orderby=CODE%20asc,YEAR%20asc&$top=50`)."
+}

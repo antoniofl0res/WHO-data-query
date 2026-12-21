@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:04+00:00",
+  "returncode": 0,
+  "duration_s": 8.49,
+  "tool_calls": 0,
+  "active_tokens": 375,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested figures.\n\nReason for abstention:\n- I have no live access to WHO's Global Health Observatory (GHO) / NHWA (National Health Workforce Accounts) databases, and no way to verify the exact \"latest available year\" per country, since these are updated periodically.\n- Nursing and midwifery personnel density figures for WHO South-East Asia Region countries are published as point estimates, but the precise values, per-country reporting years, and any associated uncertainty intervals would need to be confirmed against the current GHO records. Reproducing them from memory risks reporting stale or inaccurate values, which would violate your reporting requirements for exact figures.\n- 95% uncertainty intervals are generally not provided for this indicator in the standard GHO dataset (values are administrative/survey-reported densities), and I cannot confirm which stratification or revision applies without live access.\n\nWhat I can tell you reliably:\n- The relevant indicator is the WHO GHO indicator \"Nursing and midwifery personnel density (per 10,000 population)\" (NHWA/HWF indicator 1-03).\n- The data source is the WHO National Health Workforce Accounts, compiled in the GHO, covering SEAR member states (Bangladesh, Bhutan, DPR Korea, India, Indonesia, Maldives, Myanmar, Nepal, Sri Lanka, Thailand, Timor-Leste).\n- The data can be retrieved directly via the WHO GHO OData API, e.g.:\n  `https://ghoapi.azureedge.net/api/NHWA_03` (indicator code may vary by revision)\n\nRecommended next step: query the GHO API or the GHO indicator page for this indicator to obtain the authoritative per-country values and reference years."
+}

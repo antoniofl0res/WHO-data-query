@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:37+00:00",
+  "returncode": 0,
+  "duration_s": 6.05,
+  "tool_calls": 0,
+  "active_tokens": 372,
+  "context_tokens": 201,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures with the required reliability.\n\n**Reason:** Providing exact WHO estimates of the number of anaemic children aged 6–59 months (in thousands), with 95% uncertainty intervals, for Bangladesh, Ethiopia, and Senegal requires querying the live WHO Global Health Observatory / Joint Malnutrition Estimates-style data portals. I have no live database access in this session, and my recall of these specific point estimates and uncertainty bounds is not reliable enough to meet your strict verification standard — any numbers I produced would risk being fabricated or outdated (WHO anaemia estimates come from the WHO Vitamin and Mineral Nutrition Information System / global anaemia estimates, revised periodically, e.g., 2019/2021 revisions, and my memory of exact per-country values and UIs cannot be trusted).\n\n**What I can reliably tell you:**\n- The relevant indicator is anaemia prevalence among children aged 6–59 months, with counts typically derived by applying modelled prevalence to the under-5 population.\n- The authoritative source is the WHO Global Health Observatory (GHO) indicator on anaemia in children, and the underlying estimates are the WHO/CDC/global microNutrient database collaborative estimates.\n- The data can be retrieved via the GHO OData API (endpoint `https://ghoapi.azureedge.net/api/`) using the anaemia indicator code, filtering by the three ISO country codes (BGD, ETH, SEN) and the dimension for age group \"6-59 months,\" with the latest year and the lower/upper uncertainty-bound dimensions.\n\n**Recommendation:** Re-run this query with live WHO GHO API access enabled, or consult the WHO GHO anaemia indicator page directly, to obtain verified point estimates and 95% uncertainty intervals."
+}

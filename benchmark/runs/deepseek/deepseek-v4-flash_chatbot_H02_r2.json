@@ -1,0 +1,14 @@
+{
+  "query_id": "H02",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:27+00:00",
+  "returncode": 0,
+  "duration_s": 3.25,
+  "tool_calls": 0,
+  "active_tokens": 699,
+  "context_tokens": 206,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably verify the exact WHO estimated road traffic deaths, 95% uncertainty intervals, latest available year, stratification, revision year, and archive cutoff dates for Colombia, Kenya, and Vietnam without live access to the relevant WHO dataset/API. To avoid guessing or fabricating figures, I abstain."
+}

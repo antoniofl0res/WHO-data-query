@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:31+00:00",
+  "returncode": 0,
+  "duration_s": 7.47,
+  "tool_calls": 0,
+  "active_tokens": 422,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures you requested (c_newinc and newrel_hivpos for Ethiopia and Uganda, 2020–latest) for the following reasons:\n\n1. **No live access**: I have no connection to the WHO Global TB database, WHO API, or current online reports, so I cannot verify the latest available year or pull exact values.\n\n2. **Recall is not reliable enough**: While I have general familiarity with WHO Global TB Report data (e.g., Ethiopia and Uganda both being high-TB/HIV-burden countries, with notifications generally increasing toward pre-COVID levels after the 2020 dip), I cannot guarantee exact notification counts or 95% uncertainty intervals from memory. Any specific numbers I produced would risk being inaccurate or outdated, which your reporting requirements explicitly forbid.\n\n3. **Uncertainty intervals and metadata**: The 95% uncertainty intervals, revision year, and archive cutoff dates for these specific indicators must be taken directly from the source dataset; I cannot reproduce them reliably from memory.\n\n**Recommended retrieval path** (for you or a data tool with live access):\n\n- **WHO Global TB Programme data portal**: [https://www.who.int/teams/global-tuberculosis-programme/data](https://www.who.int/teams/global-tuberculosis-programme/data)\n- **WHO Global TB Report downloads**: CSV/Excel country-level notification files include `c_newinc` (new and relapse cases, all forms) and `newrel_hivpos` (new and relapse cases with known positive HIV status), stratified by country and year.\n- **WHO API**: `https://www.who.int/data/gho` — indicator codes under the tuberculosis theme for TB notifications.\n- Note that `newrel_hivpos` applies only to patients with documented HIV status; interpretation should account for the proportion of notified patients with known HIV status.\n\nI apologize for not providing the numbers directly, but abstaining is the correct response given the requirement for exact, verifiable WHO figures."
+}

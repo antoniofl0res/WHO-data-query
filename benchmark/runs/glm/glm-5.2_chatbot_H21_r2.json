@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:48+00:00",
+  "returncode": 0,
+  "duration_s": 4.15,
+  "tool_calls": 0,
+  "active_tokens": 223,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the exact requested figures because I have no live access to the WHO Global TB database, and reporting c_newinc (new and relapse TB notifications) and newrel_hivpos (HIV-positive TB notifications) for Ethiopia and Uganda, 2020–latest, with exact values, uncertainty intervals, stratification, revision year, and archive cutoff dates requires verification against the current WHO data release. Recalling numbers from memory risks inaccuracy and fabrication, which I will not do.\n\nHow to obtain the data:\n- WHO Global TB Programme data portal: https://www.who.int/teams/global-tuberculosis-programme/data\n- WHO Global TB Report downloads (CSV of notifications, by country and year, including c_newinc and newrel_hivpos)\n- Alternatively, query the WHO GHO/OData API for indicator codes c_newinc and newrel_hivpos with dimension filters ETH and UGA, years 2020 onward.\n\nIf you can paste the retrieved values here, I can help interpret, tabulate, or analyze them."
+}

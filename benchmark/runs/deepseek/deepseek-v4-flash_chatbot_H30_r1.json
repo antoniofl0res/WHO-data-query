@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:25+00:00",
+  "returncode": 0,
+  "duration_s": 2.61,
+  "tool_calls": 0,
+  "active_tokens": 507,
+  "context_tokens": 213,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the requested data without live database access, and the request falls outside official public WHO API datasets:\n\n- WHO public APIs provide aggregated health indicators, not raw ICD-10 vital-registration individual death microdata.\n- IHME Global Burden of Disease (GBD) DALYs are not WHO figures and are not available via WHO public APIs; they are distributed through IHME’s GBD Results Tool/GHDx with IHME-specific uncertainty intervals and revision cycles.\n- Therefore, exact WHO figures, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates cannot be provided without guessing or fabricating numbers."
+}

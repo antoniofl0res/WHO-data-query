@@ -1,0 +1,14 @@
+{
+  "query_id": "H06",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:57:55+00:00",
+  "returncode": 0,
+  "duration_s": 4.14,
+  "tool_calls": 0,
+  "active_tokens": 199,
+  "context_tokens": 190,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures reliably. Cause-specific years of life lost (YLL) and top causes of death for Peru and Kenya from WHO Global Health Estimates require live access to WHO's GHE database or relay tables, which I do not have.\n\nSpecifically:\n- I cannot guarantee exact YLL figures per cause, 95% uncertainty intervals, stratification details (age/sex/year), GHE revision year (e.g., 2021 vs. 2019 revision), or archive cutoff dates without retrieving current data.\n- Recalling approximate figures from memory would risk fabricating numbers, which is explicitly prohibited for epidemiological reporting.\n\nRecommendation: Retrieve these directly from the WHO Global Health Estimates repository (WHO GHE data portal, https://www.who.int/data/global-health-estimates), which provides downloadable cause-specific YLL tables with uncertainty intervals, stratified by country, age, sex, and year, along with revision metadata."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:20:22+00:00",
+  "returncode": 0,
+  "duration_s": 17.42,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** GHO `NUTRITION_ANAEMIA_CHILDREN_NUM` — \"Number of children aged 6-59 months with anaemia (thousands)\", retrieved live from the WHO GHO OData API (ghoapi.azureedge.net). Latest available year for all three countries: **2019** (no revision-year dimension exists in this GHO table; the single 2019 publication is the latest). Children of both sexes (Dim1 = SEX_BTSX / SEVERITY_TOTAL); units: thousands.\n\n| Country | Total (thousands) | 95% UI | Mild | Moderate | Severe |\n|---|---|---|---|---|---|\n| Bangladesh (BGD) | 6,210 (SEX_BTSX: 6,214) | 3,510–8,810 (SEX_BTSX: 3,511–8,812) | 3,620 [2,160–4,330] | 2,510 [1,040–4,560] | 93.3 [15.1–332] |\n| Ethiopia (ETH) | 8,630 | 6,180–11,000 | 3,820 [2,810–4,540] | 4,360 [2,580–6,260] | 459 [154–907] |\n| Senegal (SEN) | 1,760 (SEX_BTSX: 1,756) | 1,510–1,930 (SEX_BTSX: 1,512–1,925) | 736 [687–774] | 964 [742–1,120] | 56.5 [25–97.9] |\n\nNotes:\n- The series runs 1990–2019; 2019 is the most recent year with published WHO estimates (Dim1 `SEX_BTSX` and `SEVERITY_TOTAL` are near-duplicate series of the same estimate).\n- Stratification preserved exactly as published: both sexes total plus mild/moderate/severe severity splits; no sex- or urban/rural-specific child counts are published for this indicator (urban/rural disaggregation is not available in WHO anaemia tables).\n- Values are WHO estimates (JPG/WHO global anaemia model) as published on the GHO portal — not IHME GBD figures.",
+  "stderr_tail": ""
+}

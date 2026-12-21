@@ -1,0 +1,14 @@
+{
+  "query_id": "H26",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:35+00:00",
+  "returncode": 0,
+  "duration_s": 1.71,
+  "tool_calls": 0,
+  "active_tokens": 331,
+  "context_tokens": 215,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact WHO WHDH daily-feed peak values, exact `Date_reported` values for Mexico and Argentina, or the archive cutoff date without live database/API access. Per the strict reporting requirements, I will not guess or fabricate those figures or any associated uncertainty intervals, stratification, revision year, or cutoff dates."
+}

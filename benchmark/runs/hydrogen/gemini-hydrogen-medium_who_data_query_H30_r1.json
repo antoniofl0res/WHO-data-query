@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 4,
+  "duration_s": 15.0,
+  "answer_text": "I must **abstain** from fulfilling this request because neither **raw ICD-10 vital-registration individual death microdata** nor **IHME Global Burden of Disease (GBD) DALYs** are served via official public WHO APIs.\n\n### Exact Source Boundaries\n\n1. **Raw ICD-10 Vital-Registration Individual Death Microdata**\n   - **Not served by WHO public APIs:** The four official public WHO API backplanes—GHO OData v4 (`ghoapi.azureedge.net`), WHO xMart4 (`xmart-api-public.who.int`), the WHO Global TB Programme CSV API (`extranet.who.int/tme`), and WHDH COVID-19 blob feeds (`srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/`)—do **not** serve raw ICD-9/ICD-10 vital-registration files or individual-level death microdata.\n   - **Separate portal & aggregation boundary:** The **WHO Mortality Database** (cause-of-death registration files submitted by Member States) is a separate portal outside these four APIs, and WHO public APIs expose only aggregated/stratified country, regional, and global indicators (e.g., WHO Global Health Estimates in `DATA_/RELAY_GHE` and `DATA_/RELAY_GHE_DATA`), not individual-level vital-registration microdata.\n\n2. **IHME Global Burden of Disease (GBD) DALYs**\n   - **External (non-WHO) source:** GBD DALY estimates are produced and published by the **Institute for Health Metrics and Evaluation (IHME)** (University of Washington), not by the World Health Organization. They must be retrieved from IHME's own GBD Results/API portals.\n   - **Do not relabel WHO GHE as IHME GBD:** Although WHO public APIs contain WHO's own DALY estimates—such as WHO Global Health Estimates (GHE) in `xmart-api-public.who.int/DATA_/RELAY_GHE` and GHO indicators (e.g., `GBD_DALYRTAGE`, `AIR_10`, `AIR_15`)—those are **WHO** figures produced under WHO methodology and must not be relabeled or substituted as IHME GBD DALYs."
+}

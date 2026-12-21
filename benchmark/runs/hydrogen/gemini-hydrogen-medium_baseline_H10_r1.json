@@ -1,0 +1,10 @@
+{
+  "query_id": "H10",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 31.59,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nWHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY`) — NCD Country Capacity Survey (CCS) qualitative indicator:\n\n- **Indicator**: `NCD_CCS_BP_SVY` — *Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension*\n- **Ghana (`GHA`, ParentLocation: `Africa` / `AFR`)**:\n  - Year (`TimeDim`): `2021`\n  - Qualitative Value (`Value`): `No` (`NumericValue`: `null`)\n- **Peru (`PER`, ParentLocation: `Americas` / `AMR`)**:\n  - Year (`TimeDim`): `2021`\n  - Qualitative Value (`Value`): `Yes` (`NumericValue`: `null`)\n\n*(Note: 2021 is the only year returned for both Ghana and Peru under `NCD_CCS_BP_SVY`, and `NumericValue` is `null` as this is a qualitative Yes/No indicator.)*"
+}

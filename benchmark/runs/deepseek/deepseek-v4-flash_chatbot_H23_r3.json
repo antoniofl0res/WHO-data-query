@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:48+00:00",
+  "returncode": 0,
+  "duration_s": 2.13,
+  "tool_calls": 0,
+  "active_tokens": 418,
+  "context_tokens": 218,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact WHO figures for Kenya and Colombia for `tot_budget` (National TB programme total budget) and `budget_cpp_mdr` (cost per MDR-TB patient) across available recent years without live access to the relevant WHO global TB database/API. Providing exact values, uncertainty intervals, stratification, revision year, and archive cutoff dates would risk guessing or fabrication, so I am abstaining."
+}

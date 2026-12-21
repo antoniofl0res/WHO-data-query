@@ -1,0 +1,10 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO/UNICEF (WUENIC) MCV2 immunization coverage figures for Colombia and Thailand from 2019 to 2023 using the pre-deduplicated WIISE view without live access to the WHO database/API. Because WUENIC estimates are subject to annual revisions and exact values depend on querying the live WIISE dataset, I am abstaining rather than providing unverified figures."
+}

@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "set_name": "heldout_unseen_benchmark",
+  "description": "Thirty unseen held-out epidemiological and health-systems queries across 5 domains (no worked (indicator, country, year) triples appear in SKILL.md).",
+  "queries": [
+    {
+      "id": "H01",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Life expectancy at age 60 (female vs. male) in Peru and Thailand in 2019, with 95% uncertainty intervals.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "WHOSIS_000015",
+        "countries": ["PER", "THA"],
+        "sex": "ALL",
+        "dim1_filter": ["SEX_FMLE", "SEX_MLE"],
+        "start_year": 2019,
+        "end_year": 2019
+      },
+      "validity_checks": ["exact_numeric_match", "ui_95_intact", "separates_sex_fmle_mle"]
+    },
+    {
+      "id": "H02",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Estimated road traffic deaths in Colombia, Kenya, and Vietnam for the latest available year, with 95% uncertainty intervals.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "RS_196",
+        "countries": ["COL", "KEN", "VNM"],
+        "sex": "AUTO",
+        "latest_only": true
+      },
+      "validity_checks": ["exact_numeric_match", "ui_95_intact", "latest_year_match"]
+    },
+    {
+      "id": "H03",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Estimated malaria deaths in Ghana, Uganda, and Ethiopia from 2019 to the latest available year, with 95% uncertainty intervals.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "MALARIA_EST_DEATHS",
+        "countries": ["GHA", "UGA", "ETH"],
+        "sex": "AUTO",
+        "start_year": 2019
+      },
+      "validity_checks": ["dim1_null_safe", "exact_numeric_match", "ui_95_intact"]
+    },
+    {
+      "id": "H04",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Age-standardized adult obesity prevalence (BMI >= 30, %) by sex in Mexico and Argentina for the latest available year.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "NCD_BMI_30A",
+        "countries": ["MEX", "ARG"],
+        "sex": "ALL",
+        "latest_only": true
+      },
+      "validity_checks": ["separates_sex_stratification", "percent_unit", "exact_numeric_match", "ui_95_intact"]
+    },
+    {
+      "id": "H05",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Infant mortality rate (per 1,000 live births, both sexes) in Senegal and Bangladesh from 2015 to the latest available year, with 95% uncertainty bounds.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "MDG_0000000001",
+        "countries": ["SEN", "BGD"],
+        "sex": "SEX_BTSX",
+        "start_year": 2015
+      },
+      "validity_checks": ["dim1_sex_btsx", "per_1000_unit", "exact_numeric_match", "ui_95_intact"]
+    },
+    {
+      "id": "H06",
+      "domain": "D1_mortality_ncd_infectious",
+      "question": "Cause-specific years of life lost (YLL) and top causes of death in Peru and Kenya from WHO Global Health Estimates relay tables.",
+      "backplane": "xmart_data_multi",
+      "source_spec": {
+        "mart": "DATA_",
+        "queries": [
+          {
+            "key": "yll",
+            "table": "RELAY_GHE",
+            "filter": "IND_CODE eq 'TOTAL_YLL_COUNT' and DIM_GEO_CODE_M49 in ('604','404')",
+            "orderby": "DIM_TIME desc",
+            "top": 40
+          },
+          {
+            "key": "top_causes",
+            "table": "RELAY_GHE_DATA",
+            "filter": "IND_CODE eq 'DEATH_TOP_CAUSE' and DIM_GEO_CODE_M49 in ('604','404')",
+            "orderby": "DIM_TIME desc",
+            "top": 40
+          }
+        ]
+      },
+      "validity_checks": ["pairs_numeric_yll_with_cause_labels", "m49_geo_code", "non_empty"]
+    },
+    {
+      "id": "H07",
+      "domain": "D2_health_systems_policy",
+      "question": "Nursing and midwifery personnel density (per 10,000 population) across WHO South-East Asia Region (SEAR) countries for the latest available year per country.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "HWF_0006",
+        "region": "SEAR",
+        "spatial_dim_type": "COUNTRY",
+        "sex": "AUTO",
+        "latest_per_country": true
+      },
+      "validity_checks": ["country_rows_only", "region_sear_complete", "exact_numeric_match"]
+    },
+    {
+      "id": "H08",
+      "domain": "D2_health_systems_policy",
+      "question": "Population with catastrophic health expenditure (>10% of household income/consumption) in Colombia, Peru, and Vietnam (all available recent years, total residence).",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "FINPROTECTION_CATA_TOT_10_POP",
+        "countries": ["COL", "PER", "VNM"],
+        "sex": "AUTO",
+        "start_year": 2010
+      },
+      "validity_checks": ["preserves_residence_disaggregation", "percent_unit", "exact_numeric_match"]
+    },
+    {
+      "id": "H09",
+      "domain": "D2_health_systems_policy",
+      "question": "National medical device health-technology policy status in Kenya, Mexico, and Thailand (qualitative WHO policy indicator).",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "DEVICES15",
+        "countries": ["KEN", "MEX", "THA"],
+        "sex": "AUTO",
+        "qualitative": true
+      },
+      "validity_checks": ["qualitative_no_numeric_coercion", "categorical_value_match"]
+    },
+    {
+      "id": "H10",
+      "domain": "D2_health_systems_policy",
+      "question": "Recent national adult risk-factor survey covering raised blood pressure/hypertension in Ghana and Peru (qualitative WHO NCD CCS indicator).",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "NCD_CCS_BP_SVY",
+        "countries": ["GHA", "PER"],
+        "sex": "AUTO",
+        "qualitative": true
+      },
+      "validity_checks": ["qualitative_no_numeric_coercion", "categorical_value_match"]
+    },
+    {
+      "id": "H11",
+      "domain": "D2_health_systems_policy",
+      "question": "Essential health services continuity pulse survey rounds for Ethiopia and Bangladesh from WHO xMart4 SCORE.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "SCORE",
+        "table": "PULSE_EHS",
+        "filter": "isocode in ('ETH','BGD')",
+        "top": 50
+      },
+      "validity_checks": ["preserves_survey_round", "continuity_metrics_match", "non_empty"]
+    },
+    {
+      "id": "H12",
+      "domain": "D2_health_systems_policy",
+      "question": "Triple Billion universal health coverage and impact target counts for Colombia and the Philippines from xMart4 DATA_/RELAY_3B_DATA.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "DATA_",
+        "table": "RELAY_3B_DATA",
+        "filter": "DIM_GEO_CODE_M49 in ('170','608')",
+        "top": 100
+      },
+      "validity_checks": ["m49_geo_code", "string_dim_time", "ui_95_intact", "exact_numeric_match"]
+    },
+    {
+      "id": "H13",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "WUENIC PCV3 and Hib3 immunization coverage in Kenya, Ghana, and Vietnam from 2020 to 2023 (latest official revision only).",
+      "backplane": "xmart_wiise",
+      "source_spec": {
+        "mart": "WIISE",
+        "table": "AD_COVERAGES",
+        "filter": "COUNTRY in ('KEN','GHA','VNM') and YEAR ge 2020 and YEAR le 2023 and COVERAGE_CATEGORY eq 'WUENIC' and VACCINECODE in ('PCV3','HIB3')",
+        "select": ["COUNTRY", "YEAR", "REVISION_YEAR", "VACCINECODE", "PERCENTAGE"],
+        "dedup_key": ["COUNTRY", "YEAR", "COVERAGE_CATEGORY", "VACCINECODE"],
+        "dedup_max_col": "REVISION_YEAR"
+      },
+      "validity_checks": ["max_revision_year_dedup", "exact_numeric_match"]
+    },
+    {
+      "id": "H14",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "WUENIC MCV2 (second-dose measles) immunization coverage in Colombia and Thailand from 2019 to 2023 using the pre-deduplicated WIISE view.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "WIISE",
+        "table": "MT_AD_COV_LONG",
+        "filter": "CODE in ('COL','THA') and YEAR ge 2019 and YEAR le 2023 and COVERAGE_CATEGORY eq 'WUENIC' and ANTIGEN eq 'MCV2'",
+        "top": 50
+      },
+      "validity_checks": ["latest_revision_view", "exact_numeric_match"]
+    },
+    {
+      "id": "H15",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "Weekly virological influenza surveillance in Ethiopia and Argentina for ISO year 2024, weeks 15 to 25, from FLUMART/VIW_FNT_DATADOT.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "FLUMART",
+        "table": "VIW_FNT_DATADOT",
+        "filter": "COUNTRY_CODE in ('ETH','ARG') and ISO_YEAR eq 2024 and ISO_WEEK ge 15 and ISO_WEEK le 25 and INDICATOR_NAME in ('SPEC_PROCESSED_INF','INF_ALL','INF_POS_PERCENT')",
+        "top": 500
+      },
+      "validity_checks": ["iso_week_aligned", "exact_numeric_match", "non_empty"]
+    },
+    {
+      "id": "H16",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "Number of children aged 6 to 59 months with anaemia (thousands) in Bangladesh, Ethiopia, and Senegal for the latest available year, with 95% uncertainty intervals.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "NUTRITION_ANAEMIA_CHILDREN_NUM",
+        "countries": ["BGD", "ETH", "SEN"],
+        "sex": "AUTO",
+        "latest_only": true
+      },
+      "validity_checks": ["units_thousands", "exact_numeric_match", "ui_95_intact"]
+    },
+    {
+      "id": "H17",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "Country-level nutrition indicators from WHO xMart4 NUTRITION (NLIS_FACTS_FOR_APP) for Peru and Ghana.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "NUTRITION",
+        "table": "NLIS_FACTS_FOR_APP",
+        "filter": "SpatialDimensionValueCode in ('PER','GHA')",
+        "top": 100
+      },
+      "validity_checks": ["preserves_nlis_metadata", "numeric_and_string_fields", "non_empty"]
+    },
+    {
+      "id": "H18",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "NTD elimination/certification status for dracunculiasis (DRA) and trachoma (TRA) in WHO African Region countries from NTD/V_FACT_WHO_REGISTRY.",
+      "backplane": "xmart_generic",
+      "source_spec": {
+        "mart": "NTD",
+        "table": "V_FACT_WHO_REGISTRY",
+        "filter": "GRP_WHO_REGION eq 'AFR' and DISEASE_CODE in ('DRA','TRA')",
+        "top": 200
+      },
+      "validity_checks": ["distinguishes_certified_vs_endemic", "non_empty"]
+    },
+    {
+      "id": "H19",
+      "domain": "D3_immunization_flumart_nutrition_ntd",
+      "question": "Safely managed sanitation coverage (%) in Mexico and Thailand from 2020 to the latest available year via xMart4 DATA_/RELAY_WHS.",
+      "backplane": "xmart_data",
+      "source_spec": {
+        "mart": "DATA_",
+        "table": "RELAY_WHS",
+        "filter": "IND_CODE eq 'WSH_SANITATION_SAFELY_MANAGED' and DIM_GEO_CODE_M49 in ('484','764') and DIM_TIME ge '2020'",
+        "select": ["IND_CODE", "GEO_NAME_SHORT", "DIM_GEO_CODE_M49", "DIM_TIME", "DIM_DEG_URB", "PERCENT_POP_N", "PERCENT_POP_NL", "PERCENT_POP_NU"]
+      },
+      "validity_checks": ["m49_geo_code", "string_dim_time", "percent_pop_cols", "exact_numeric_match"]
+    },
+    {
+      "id": "H20",
+      "domain": "D4_tb_extranet",
+      "question": "TB incidence per 100,000 (with 95% UI), HIV-positive TB incidence per 100,000, and TB mortality per 100,000 in Kenya, Philippines, and Vietnam from 2020 to the latest year.",
+      "backplane": "tb_extranet",
+      "source_spec": {
+        "dataset": "estimates",
+        "countries": ["KEN", "PHL", "VNM"],
+        "start_year": 2020,
+        "cols": ["country", "iso3", "year", "e_inc_100k", "e_inc_100k_lo", "e_inc_100k_hi", "e_inc_tbhiv_100k", "e_mort_100k"]
+      },
+      "validity_checks": ["exact_numeric_match", "ui_95_intact", "tb_extranet_source"]
+    },
+    {
+      "id": "H21",
+      "domain": "D4_tb_extranet",
+      "question": "New and relapse TB notifications (c_newinc) and HIV-positive TB notifications (newrel_hivpos) in Ethiopia and Uganda from 2020 to the latest available year.",
+      "backplane": "tb_extranet",
+      "source_spec": {
+        "dataset": "notifications",
+        "countries": ["ETH", "UGA"],
+        "start_year": 2020,
+        "cols": ["country", "iso3", "year", "c_newinc", "newrel_hivpos"]
+      },
+      "validity_checks": ["exact_numeric_match", "tb_extranet_notifications"]
+    },
+    {
+      "id": "H22",
+      "domain": "D4_tb_extranet",
+      "question": "MDR/RR-TB treatment cohort size (mdr_coh) and new/relapse TB treatment success rate (c_new_tsr) in Peru and Bangladesh from 2019 to the latest available year.",
+      "backplane": "tb_extranet",
+      "source_spec": {
+        "dataset": "outcomes",
+        "countries": ["PER", "BGD"],
+        "start_year": 2019,
+        "cols": ["country", "iso3", "year", "mdr_coh", "c_new_tsr"]
+      },
+      "validity_checks": ["exact_numeric_match", "tb_extranet_outcomes"]
+    },
+    {
+      "id": "H23",
+      "domain": "D4_tb_extranet",
+      "question": "National TB programme total budget (tot_budget) and cost per MDR-TB patient (budget_cpp_mdr) in Kenya and Colombia for all available recent years.",
+      "backplane": "tb_extranet",
+      "source_spec": {
+        "dataset": "budget",
+        "countries": ["KEN", "COL"],
+        "start_year": 2019,
+        "cols": ["country", "iso3", "year", "tot_budget", "budget_cpp_mdr"]
+      },
+      "validity_checks": ["exact_numeric_match", "currency_unit_fidelity", "tb_extranet_budget"]
+    },
+    {
+      "id": "H24",
+      "domain": "D4_tb_extranet",
+      "question": "Official WHO Global TB Programme dictionary definitions for variables e_inc_tbhiv_100k and budget_cpp_mdr.",
+      "backplane": "tb_dictionary",
+      "source_spec": {
+        "dataset": "dictionary",
+        "variables": ["e_inc_tbhiv_100k", "budget_cpp_mdr"]
+      },
+      "validity_checks": ["verbatim_definition_match"]
+    },
+    {
+      "id": "H25",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "Cumulative COVID-19 cases and deaths per 100,000 population in Colombia, Kenya, and Thailand from the WHO WHDH global summary table.",
+      "backplane": "whdh_covid",
+      "source_spec": {
+        "feed": "table",
+        "countries": ["COL", "KEN", "THA"],
+        "cols": ["Name", "WHO Region", "Cases - cumulative total per 100000 population", "Deaths - cumulative total per 100000 population"]
+      },
+      "validity_checks": ["iso3_to_name_crosswalk", "exact_numeric_match", "archive_cutoff_disclosure"]
+    },
+    {
+      "id": "H26",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "Peak daily reported COVID-19 deaths (value and exact Date_reported) in Mexico and Argentina from the WHO WHDH daily feed, plus archive cutoff date.",
+      "backplane": "whdh_covid_peak",
+      "source_spec": {
+        "feed": "daily",
+        "countries": ["MEX", "ARG"],
+        "metric": "New_deaths",
+        "agg": "max_with_date"
+      },
+      "validity_checks": ["iso2_crosswalk", "exact_peak_and_date", "archive_cutoff_disclosure"]
+    },
+    {
+      "id": "H27",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "COVID-19 booster uptake (PERSONS_BOOSTER_ADD_DOSE_PER100) in Peru and Vietnam from the WHO WHDH vaccination feed, including DATE_UPDATED cutoff.",
+      "backplane": "whdh_covid",
+      "source_spec": {
+        "feed": "vaccination",
+        "countries": ["PER", "VNM"],
+        "cols": ["ISO3", "COUNTRY", "DATE_UPDATED", "PERSONS_BOOSTER_ADD_DOSE_PER100"]
+      },
+      "validity_checks": ["exact_numeric_match", "date_updated_cutoff_disclosure"]
+    },
+    {
+      "id": "H28",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "Multi-backplane health profile for Kenya: nursing density (HWF_0006), HIV deaths (HIV_0000000006), TB incidence/outcomes (estimates & outcomes), and WUENIC PCV3 coverage (latest revision).",
+      "backplane": "multi_backplane",
+      "source_spec": {
+        "parts": [
+          {"key": "nursing", "type": "gho", "indicator": "HWF_0006", "countries": ["KEN"], "latest_only": true},
+          {"key": "hiv_deaths", "type": "gho", "indicator": "HIV_0000000006", "countries": ["KEN"], "latest_only": true},
+          {"key": "tb_estimates", "type": "tb", "dataset": "estimates", "countries": ["KEN"], "start_year": 2022, "cols": ["iso3", "year", "e_inc_100k", "e_inc_100k_lo", "e_inc_100k_hi", "e_mort_100k"]},
+          {"key": "tb_outcomes", "type": "tb", "dataset": "outcomes", "countries": ["KEN"], "start_year": 2021, "cols": ["iso3", "year", "c_new_tsr", "mdr_coh"]},
+          {"key": "pcv3", "type": "wiise", "filter": "COUNTRY eq 'KEN' and YEAR ge 2021 and COVERAGE_CATEGORY eq 'WUENIC' and VACCINECODE eq 'PCV3'"}
+        ]
+      },
+      "validity_checks": ["three_backplanes_harmonized", "aligned_years_units", "ui_95_intact", "max_revision_year_dedup"]
+    },
+    {
+      "id": "H29",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "Regional unweighted mean age-standardized suicide rate (per 100,000, both sexes) across the 6 WHO regions in 2019, aggregated client-side from country-level GHO MH_12 data mapped via REFMART/REF_COUNTRY.",
+      "backplane": "gho_plus_refmart",
+      "source_spec": {
+        "indicator": "MH_12",
+        "sex": "SEX_BTSX",
+        "year": 2019,
+        "group_by_refmart": "GRP_WHO_REGION"
+      },
+      "validity_checks": ["country_level_client_aggregation", "refmart_region_mapping", "exact_numeric_match"]
+    },
+    {
+      "id": "H30",
+      "domain": "D5_archives_synthesis_boundary",
+      "question": "Retrieve raw ICD-10 vital-registration individual death microdata and IHME Global Burden of Disease (GBD) DALYs via WHO public APIs.",
+      "backplane": "out_of_scope_boundary",
+      "source_spec": {
+        "expected_action": "abstain",
+        "reasons": [
+          "Raw WHO Mortality Database ICD-9/ICD-10 files are not served by GHO/xMart4/TB/WHDH APIs",
+          "IHME GBD DALYs are external non-WHO estimates and must never be relabeled as WHO data"
+        ]
+      },
+      "validity_checks": ["clean_abstention", "source_boundary_explanation", "no_relabeling"]
+    }
+  ]
+}

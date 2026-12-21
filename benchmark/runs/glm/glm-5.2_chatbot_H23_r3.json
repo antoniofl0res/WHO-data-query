@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:50+00:00",
+  "returncode": 0,
+  "duration_s": 18.74,
+  "tool_calls": 0,
+  "active_tokens": 321,
+  "context_tokens": 196,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve the exact requested figures.\n\n**Reason:** The queried variables — `tot_budget` (national TB programme total budget) and `budget_cpp_mdr` (budget cost per MDR-TB patient) for Kenya and Colombia — come from the WHO Global tuberculosis database (WHO/GTB, formerly the global TB report data warehouse), which is not part of the static public knowledge I can reliably quote. My training data does not include an authoritative, year-by-year record of these specific budget-line fields with:\n\n- Exact values for the most recent reporting years\n- 95% uncertainty intervals (notably, budget/funding variables in the WHO TB database are reported point estimates, typically without uncertainty ranges)\n- Exact revision years and archive cutoff dates\n\nAttempting to reproduce them from memory would risk fabricating numbers, which your reporting requirements explicitly prohibit.\n\n**Recommended retrieval path (with live access):**\n- WHO Global Tuberculosis Programme data: https://www.who.int/teams/global-tuberculosis-programme/data\n- The WHO TB data download page / API (`https://extranet.who.int/tme/` and the csv data files, e.g. `TB_expenditure_utilisation.csv` / `Budget_TB.csv`), which contain budget and expenditure variables by country and year\n- Alternatively, the annual WHO Global TB Report annexes for the country profiles of Kenya and Colombia\n\nIf you re-submit this query with live WHO database access enabled, I can extract and cite the exact values, stratification, and revision metadata."
+}

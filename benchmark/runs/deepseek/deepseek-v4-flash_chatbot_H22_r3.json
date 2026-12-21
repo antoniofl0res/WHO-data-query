@@ -1,0 +1,14 @@
+{
+  "query_id": "H22",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:47+00:00",
+  "returncode": 0,
+  "duration_s": 1.81,
+  "tool_calls": 0,
+  "active_tokens": 319,
+  "context_tokens": 227,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures requested—MDR/RR-TB treatment cohort size (`mdr_coh`) and new/relapse TB treatment success rate (`c_new_tsr`) for Peru and Bangladesh from 2019 to the latest available year—including 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates—without live access to the official WHO TB database. Providing numbers from memory would risk fabrication or misstating revision/cutoff metadata, so I am cleanly abstaining."
+}

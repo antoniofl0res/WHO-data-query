@@ -1,0 +1,13 @@
+{
+  "query_id": "H22",
+  "arm": "baseline",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T20:20:34+00:00",
+  "returncode": 0,
+  "duration_s": 61.51,
+  "tool_calls": 21,
+  "status": "max_iterations",
+  "answer_text": "",
+  "stderr_tail": ""
+}

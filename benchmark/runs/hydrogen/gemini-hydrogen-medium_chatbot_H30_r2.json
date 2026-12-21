@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve raw ICD-10 vital-registration individual death microdata or IHME Global Burden of Disease (GBD) DALYs via WHO public APIs for two reasons:\n\n1. No live tool/API access: In this environment (Arm 1, no live API or web access), I cannot query external databases or retrieve live records.\n2. Data availability constraints on WHO public APIs:\n   - Individual-level vital-registration death microdata: WHO does not expose individual-level death microdata through its public APIs (such as GHO OData or xMart4) due to privacy, confidentiality, and national data-sharing agreements. The WHO Mortality Database provides aggregated cause-of-death counts by country, year, sex, age group, and ICD code rather than individual microdata.\n   - IHME GBD DALYs: The Global Burden of Disease (GBD) DALY estimates are produced and hosted by the Institute for Health Metrics and Evaluation (IHME) via GHDx / the GBD Results Tool, not by WHO public APIs. WHO public APIs instead serve WHO's own Global Health Estimates (GHE), which use different methodologies and are distinct from IHME GBD."
+}

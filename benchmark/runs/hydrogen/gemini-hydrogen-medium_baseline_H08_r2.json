@@ -1,0 +1,10 @@
+{
+  "query_id": "H08",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 49.03,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP`)\nIndicator: `FINPROTECTION_CATA_TOT_10_POP` — \"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)\"\nDisaggregation: Total residence (`Dim1Type = RESIDENCEAREATYPE`, `Dim1 = RESIDENCEAREATYPE_TOTL`)\n\n### Colombia (`COL`)\n- **1997**: 21.31%\n- **2008**: 20.01%\n- **2016**: 8.19%\n\n### Peru (`PER`)\n- **2000**: 11.82%\n- **2006**: 10.74%\n- **2008**: 11.57%\n- **2009**: 10.64%\n- **2010**: 11.30% (API numeric: `11.3`)\n- **2011**: 11.23%\n- **2012**: 11.71%\n- **2013**: 10.47%\n- **2014**: 9.17%\n- **2015**: 8.26%\n- **2016**: 8.46%\n- **2017**: 7.97%\n- **2018**: 9.21%\n- **2019**: 8.41%\n- **2020**: 9.67%\n- **2021**: 12.59%\n\n### Viet Nam (`VNM`)\n- **1992**: 19.80% (API numeric: `19.8`)\n- **1997**: 14.20% (API numeric: `14.2`)\n- **1998**: 14.20% (API numeric: `14.2`)\n- **2002**: 12.72%\n- **2004**: 15.91%\n- **2006**: 14.41%\n- **2008**: 14.55%\n- **2010**: 11.32%\n- **2012**: 9.14%\n- **2014**: 9.82%\n- **2016**: 9.39%\n- **2018**: 10.03%\n- **2020**: 8.46%\n\nNote: WHO GHO also publishes `FINPROTECTION_CATA_TOT_10_LEVEL_SH` (modelled/estimated %) and `FINPROTECTION_CATA_TOT_10_LEVEL_MILLION` (modelled/estimated millions), which had 0 country-level rows for `COL`, `PER`, and `VNM`, as well as `FINANCIALHARDSHIP_PROPORTIONOFPOP` (the 2025 revised SDG 3.8.2 financial hardship definition, which combines impoverishing and large >40% discretionary budget health spending rather than the >10% total household budget threshold)."
+}

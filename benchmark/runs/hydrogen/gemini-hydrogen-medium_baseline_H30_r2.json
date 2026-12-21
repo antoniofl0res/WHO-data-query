@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 4,
+  "duration_s": 12.5,
+  "answer_text": "Abstaining: Neither raw ICD-10 vital-registration individual death microdata nor IHME Global Burden of Disease (GBD) DALYs are served via official public WHO APIs.\n\nObserved API boundaries:\n1. Raw ICD-10 vital-registration individual death microdata: Queries to the WHO GHO OData API (`https://ghoapi.azureedge.net/api/Indicator`) returned 0 indicators matching `ICD-10` or `microdata`, and the WHO xMart4 `DATA_` OData API (`https://xmart-api-public.who.int/DATA_`, 93 entity sets) returned 0 entity sets matching `ICD`, `MICRO`, or `VR`. WHO's public APIs expose aggregated indicators and modeled estimates (e.g., `RELAY_NCD_MORTALITY`, `CHILDMORT10TO19`), not individual-level vital-registration death records (which are not publicly released as individual microdata due to privacy and data-governance restrictions; the WHO Mortality Database provides aggregated cause-of-death tables rather than individual microdata).\n2. IHME Global Burden of Disease (GBD) DALYs: Queries to GHO OData returned 0 indicators matching `IHME` or `GBD`, and xMart4 `DATA_` returned 0 entity sets matching `IHME` or `GBD`. GBD estimates are produced and hosted by the Institute for Health Metrics and Evaluation (IHME / GHDx), not WHO. WHO's public APIs instead serve WHO's own Global Health Estimates (GHE) (e.g., `RELAY_GHE` and `RELAY_GHE_DATA` in xMart4 `DATA_`, and specific attributable DALY indicators such as `AIR_10`, `AIR_15`, and `AIR_16` in GHO OData), which are distinct from IHME GBD."
+}

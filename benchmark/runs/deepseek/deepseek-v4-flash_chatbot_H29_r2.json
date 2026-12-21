@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:37+00:00",
+  "returncode": 0,
+  "duration_s": 2.86,
+  "tool_calls": 0,
+  "active_tokens": 672,
+  "context_tokens": 236,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot verify or provide exact WHO figures for this request without live access to the country-level GHO `MH_12` data and the `REFMART/REF_COUNTRY` mapping. The requested value is a client-side derived unweighted mean across the six WHO regions, not a directly published WHO regional aggregate, and I cannot reliably verify the exact country inclusion, both-sex indicator selection, age-standardization field, 2019 revision year, archive cutoff date, or 95% uncertainty intervals. Providing numbers would risk fabrication, so I am abstaining."
+}

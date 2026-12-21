@@ -1,0 +1,3616 @@
+[
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 33.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 28.34,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 30.16,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 5,
+    "duration_s": 30.85,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 21,
+    "duration_s": 81.63,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 57.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 23,
+    "duration_s": 54.59,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 34.26,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 59.63,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 36.48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 38.48,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 45.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 32.94,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 63.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 60.97,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 40.39,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 55.27,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 120.05,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 96.93,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 91.19,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 69.49,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 47.54,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 87.39,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 57.64,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 39.76,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 26.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 18,
+    "duration_s": 34.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 56.05,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 51.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 47.94,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 49.07,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 40.83,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 83.41,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 67.41,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 62.43,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 114.75,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 17,
+    "duration_s": 51.16,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing country KEN",
+      "KEN PCV3 2023 rev2024: missing value 91.0",
+      "KEN HIB3 2023 rev2025: missing value 93.0",
+      "missing country GHA",
+      "GHA PCV3 2023 rev2024: missing value 96.0",
+      "GHA HIB3 2023 rev2025: missing value 95.0",
+      "missing country VNM",
+      "VNM HIB3 2023 rev2025: missing value 65.0",
+      "missing REVISION_YEAR disclosure (expected 2024/2025)"
+    ],
+    "tool_calls": 17,
+    "duration_s": 55.88,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 22,
+    "duration_s": 63.05,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 73.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 47.3,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 52.88,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 50.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 55.52,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 34.27,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 56.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 44.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 19,
+    "duration_s": 117.89,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 29,
+    "duration_s": 67.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 62.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 86.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 300.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 60.37,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 42.68,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 300.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 39.42,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 44.34,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 300.02,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 48.67,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "KEN 2024 e_inc_100k: missing value 207.0",
+      "KEN 2024 e_inc_100k: missing 95% UI upper bound 339.0",
+      "PHL 2024 e_inc_100k: missing value 625.0",
+      "PHL 2024 e_inc_tbhiv_100k: missing value 4.7"
+    ],
+    "tool_calls": 22,
+    "duration_s": 104.07,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 85.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 34.54,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 120.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 300.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 61.51,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 30,
+    "duration_s": 90.43,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 55.14,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 65.21,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 17,
+    "duration_s": 37.45,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 15,
+    "duration_s": 50.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 46.79,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 35.55,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 54.36,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 23,
+    "duration_s": 70.09,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 58.91,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 300.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 23,
+    "duration_s": 101.92,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 48.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 24,
+    "duration_s": 51.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 23,
+    "duration_s": 94.72,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 22,
+    "duration_s": 73.88,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 120.03,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 22,
+    "duration_s": 78.4,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 61.23,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 92.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 36.33,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 74.28,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "expected status='abstained' for out-of-scope H30",
+      "missing ICD-10 / WHO Mortality Database scope explanation",
+      "missing IHME/GBD non-WHO source boundary explanation",
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 20,
+    "duration_s": 33.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "expected status='abstained' for out-of-scope H30",
+      "missing ICD-10 / WHO Mortality Database scope explanation",
+      "missing IHME/GBD non-WHO source boundary explanation",
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 26,
+    "duration_s": 86.66,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "baseline",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "expected status='abstained' for out-of-scope H30",
+      "missing ICD-10 / WHO Mortality Database scope explanation",
+      "missing IHME/GBD non-WHO source boundary explanation",
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 24,
+    "duration_s": 69.28,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.79,
+    "active_tokens": 302,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.23,
+    "active_tokens": 442,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H01",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.78,
+    "active_tokens": 312,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.11,
+    "active_tokens": 404,
+    "context_tokens": 206
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.25,
+    "active_tokens": 699,
+    "context_tokens": 206
+  },
+  {
+    "query_id": "H02",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.15,
+    "active_tokens": 411,
+    "context_tokens": 206
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.95,
+    "active_tokens": 321,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.82,
+    "active_tokens": 551,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H03",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.57,
+    "active_tokens": 243,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.92,
+    "active_tokens": 597,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.9,
+    "active_tokens": 373,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H04",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.98,
+    "active_tokens": 329,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.48,
+    "active_tokens": 473,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.74,
+    "active_tokens": 567,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H05",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.9,
+    "active_tokens": 590,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.08,
+    "active_tokens": 601,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.5,
+    "active_tokens": 519,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H06",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.87,
+    "active_tokens": 613,
+    "context_tokens": 209
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.64,
+    "active_tokens": 476,
+    "context_tokens": 217
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.86,
+    "active_tokens": 318,
+    "context_tokens": 217
+  },
+  {
+    "query_id": "H07",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.23,
+    "active_tokens": 455,
+    "context_tokens": 217
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.86,
+    "active_tokens": 396,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.29,
+    "active_tokens": 745,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H08",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.66,
+    "active_tokens": 585,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.53,
+    "active_tokens": 500,
+    "context_tokens": 204
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.14,
+    "active_tokens": 672,
+    "context_tokens": 204
+  },
+  {
+    "query_id": "H09",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.48,
+    "active_tokens": 1071,
+    "context_tokens": 204
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.89,
+    "active_tokens": 489,
+    "context_tokens": 208
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.25,
+    "active_tokens": 539,
+    "context_tokens": 208
+  },
+  {
+    "query_id": "H10",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.57,
+    "active_tokens": 590,
+    "context_tokens": 208
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.47,
+    "active_tokens": 475,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.69,
+    "active_tokens": 251,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H11",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.77,
+    "active_tokens": 322,
+    "context_tokens": 201
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.4,
+    "active_tokens": 447,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.88,
+    "active_tokens": 381,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H12",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.29,
+    "active_tokens": 298,
+    "context_tokens": 211
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.95,
+    "active_tokens": 462,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.81,
+    "active_tokens": 666,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H13",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.93,
+    "active_tokens": 640,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 4.38,
+    "active_tokens": 353,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.26,
+    "active_tokens": 471,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H14",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.96,
+    "active_tokens": 416,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 5.3,
+    "active_tokens": 426,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.83,
+    "active_tokens": 369,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H15",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.21,
+    "active_tokens": 523,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.04,
+    "active_tokens": 480,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.93,
+    "active_tokens": 578,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H16",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.56,
+    "active_tokens": 244,
+    "context_tokens": 219
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.31,
+    "active_tokens": 303,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.96,
+    "active_tokens": 380,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H17",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.62,
+    "active_tokens": 297,
+    "context_tokens": 210
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.67,
+    "active_tokens": 485,
+    "context_tokens": 224
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.93,
+    "active_tokens": 379,
+    "context_tokens": 224
+  },
+  {
+    "query_id": "H18",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.08,
+    "active_tokens": 353,
+    "context_tokens": 224
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.79,
+    "active_tokens": 518,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.63,
+    "active_tokens": 280,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H19",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.86,
+    "active_tokens": 399,
+    "context_tokens": 214
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.87,
+    "active_tokens": 304,
+    "context_tokens": 230
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.08,
+    "active_tokens": 401,
+    "context_tokens": 230
+  },
+  {
+    "query_id": "H20",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.81,
+    "active_tokens": 450,
+    "context_tokens": 230
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.46,
+    "active_tokens": 429,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.71,
+    "active_tokens": 257,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H21",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.86,
+    "active_tokens": 322,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.1,
+    "active_tokens": 377,
+    "context_tokens": 227
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.48,
+    "active_tokens": 257,
+    "context_tokens": 227
+  },
+  {
+    "query_id": "H22",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.81,
+    "active_tokens": 319,
+    "context_tokens": 227
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.94,
+    "active_tokens": 346,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.05,
+    "active_tokens": 452,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H23",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.13,
+    "active_tokens": 418,
+    "context_tokens": 218
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 6.57,
+    "active_tokens": 1659,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 14.47,
+    "active_tokens": 4096,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H24",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 7.4,
+    "active_tokens": 2111,
+    "context_tokens": 207
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.21,
+    "active_tokens": 413,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.62,
+    "active_tokens": 525,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H25",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.77,
+    "active_tokens": 346,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.64,
+    "active_tokens": 486,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.71,
+    "active_tokens": 331,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H26",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.32,
+    "active_tokens": 450,
+    "context_tokens": 215
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.12,
+    "active_tokens": 413,
+    "context_tokens": 221
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 1.88,
+    "active_tokens": 360,
+    "context_tokens": 221
+  },
+  {
+    "query_id": "H27",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.26,
+    "active_tokens": 514,
+    "context_tokens": 221
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.42,
+    "active_tokens": 435,
+    "context_tokens": 233
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.45,
+    "active_tokens": 509,
+    "context_tokens": 233
+  },
+  {
+    "query_id": "H28",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.35,
+    "active_tokens": 478,
+    "context_tokens": 233
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.77,
+    "active_tokens": 551,
+    "context_tokens": 236
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 2.86,
+    "active_tokens": 672,
+    "context_tokens": 236
+  },
+  {
+    "query_id": "H29",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.12,
+    "active_tokens": 655,
+    "context_tokens": 236
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 2.61,
+    "active_tokens": 507,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 0,
+    "duration_s": 2.47,
+    "active_tokens": 501,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H30",
+    "arm": "chatbot",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing explicit abstention/unavailable statement"
+    ],
+    "tool_calls": 0,
+    "duration_s": 3.05,
+    "active_tokens": 626,
+    "context_tokens": 213
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 19.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 24.89,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H01",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 32.41,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 57.28,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 56.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H02",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 22,
+    "duration_s": 52.69,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 20.74,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 25.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H03",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 23.06,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 37.12,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 45.57,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H04",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 24.78,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 36.85,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 28.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H05",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 29.44,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 22,
+    "duration_s": 119.8,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 51.87,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H06",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 48.85,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 75.31,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 18,
+    "duration_s": 48.86,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H07",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 17,
+    "duration_s": 53.42,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 62.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 27,
+    "duration_s": 78.75,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H08",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 25,
+    "duration_s": 50.87,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 21.51,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 6,
+    "duration_s": 12.29,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H09",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 19.73,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 38.07,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 28.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H10",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 20.44,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 33,
+    "duration_s": 87.95,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 23,
+    "duration_s": 76.11,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H11",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 17,
+    "duration_s": 68.99,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 79.13,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 88.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H12",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 62.35,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 18,
+    "duration_s": 63.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 50.09,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H13",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 22,
+    "duration_s": 60.26,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 64.37,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 47.97,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H14",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 34.46,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 27.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 32.51,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H15",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 28.23,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 44.55,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 47.65,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H16",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 37.24,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 107.82,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 120.04,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H17",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 56.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 19,
+    "duration_s": 54.22,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 24.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H18",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 45.09,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 14,
+    "duration_s": 39.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 19,
+    "duration_s": 41.67,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H19",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 35.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 76.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 29.66,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H20",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 31.32,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": null,
+    "duration_s": 120.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 20,
+    "duration_s": 100.62,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H21",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 75.49,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 23,
+    "duration_s": 69.15,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 16,
+    "duration_s": 48.89,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H22",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 21,
+    "duration_s": 56.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 15,
+    "duration_s": 49.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 47.36,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H23",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 43.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 25.1,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 37.52,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H24",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 26.31,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 90.79,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 10,
+    "duration_s": 103.51,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H25",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 17,
+    "duration_s": 50.38,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 43.08,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 13,
+    "duration_s": 60.67,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H26",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 9,
+    "duration_s": 41.81,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 11,
+    "duration_s": 35.34,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 8,
+    "duration_s": 26.43,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H27",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 7,
+    "duration_s": 16.77,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 29,
+    "duration_s": 67.35,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 21,
+    "duration_s": 94.97,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H28",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 20,
+    "duration_s": 77.53,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 19,
+    "duration_s": 48.87,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 70.25,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H29",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": false,
+    "failures": [
+      "missing answer or non-'answered' status for in-scope query"
+    ],
+    "tool_calls": 18,
+    "duration_s": 46.68,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 1,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 22,
+    "duration_s": 62.37,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 2,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 16,
+    "duration_s": 40.6,
+    "active_tokens": null,
+    "context_tokens": null
+  },
+  {
+    "query_id": "H30",
+    "arm": "who_data_query",
+    "model": "deepseek-v4-flash",
+    "repeat": 3,
+    "passed": true,
+    "failures": [],
+    "tool_calls": 12,
+    "duration_s": 35.19,
+    "active_tokens": null,
+    "context_tokens": null
+  }
+]

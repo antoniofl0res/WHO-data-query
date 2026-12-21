@@ -1,0 +1,14 @@
+{
+  "query_id": "H08",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:42+00:00",
+  "returncode": 0,
+  "duration_s": 5.44,
+  "tool_calls": 0,
+  "active_tokens": 317,
+  "context_tokens": 194,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures for catastrophic health expenditure (defined as >10% of household income/consumption) for Colombia, Peru, and Vietnam, because:\n\n1. **No live database access**: I cannot query the WHO Global Health Observatory (GHO), the WHO Global Financial Protection/Universal Health Coverage (UHC) monitoring databases, or the underlying World Bank/WHO household survey compilations.\n\n2. **Risk of inaccurate recall**: Catastrophic health expenditure indicators (SDG indicator 3.8.2, and related indicators at 10% and 25% thresholds) are updated periodically from household budget/expenditure surveys. The specific point estimates, 95% uncertainty intervals (where reported), survey years, and stratification (total/residence) for each country require verification against the current GHO repository, which I cannot access. Providing numbers from memory would risk fabrication.\n\n**Recommended sources for the requester:**\n- WHO Global Health Observatory (GHO), indicator \"Catastrophic out-of-pocket health spending (SDG 3.8.2, 10% threshold)\" — codes relate to UHC financial protection monitoring\n- WHO/World Bank \"Tracking Universal Health Coverage: Global Financial Protection\" reports\n- World Bank Health Nutrition and Population Statistics (SDG 3.8.2 series)\n\nThese sources will provide the exact estimates, uncertainty intervals, survey reference years, and residence-level stratifications for Colombia, Peru, and Vietnam."
+}

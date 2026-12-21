@@ -1,0 +1,10 @@
+{
+  "query_id": "H16",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 7,
+  "duration_s": 43.08,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO Global Health Observatory (GHO) OData API (https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM)\nIndicator: NUTRITION_ANAEMIA_CHILDREN_NUM — Number of children aged 6-59 months with anaemia (thousands)\nLatest available year: 2019\n\n| Country (ISO-3) | Year | Total (SEVERITY_TOTAL, thousands) | 95% UI (thousands) | Both sexes (SEX_BTSX, thousands) | 95% UI (thousands) |\n| --- | --- | --- | --- | --- | --- |\n| Bangladesh (BGD) | 2019 | 6,210 | 3,510–8,810 | 6,213.94 | 3,511–8,812 |\n| Ethiopia (ETH) | 2019 | 8,630 | 6,180–11,000 | 8,629.725 | 6,182–10,970 |\n| Senegal (SEN) | 2019 | 1,760 | 1,510–1,930 | 1,756.059 | 1,512–1,925 |\n\nNotes:\n- SEVERITY_TOTAL rows were updated on 2022-04-01 alongside severity breakdowns (thousands):\n  - Bangladesh (BGD): Mild 3,620 [2,160–4,330], Moderate 2,510 [1,040–4,560], Severe 93.3 [15.1–332]\n  - Ethiopia (ETH): Mild 3,820 [2,810–4,540], Moderate 4,360 [2,580–6,260], Severe 459 [154–907]\n  - Senegal (SEN): Mild 736 [687–774], Moderate 964 [742–1,120], Severe 56.5 [25–97.9]\n- SEX_BTSX rows carry the earlier 2021-03-31 release timestamp with unrounded NumericValue."
+}

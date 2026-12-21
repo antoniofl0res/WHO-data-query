@@ -1,0 +1,14 @@
+{
+  "query_id": "H27",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:35+00:00",
+  "returncode": 0,
+  "duration_s": 1.88,
+  "tool_calls": 0,
+  "active_tokens": 360,
+  "context_tokens": 221,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact WHO WHDH vaccination-feed values for `PERSONS_BOOSTER_ADD_DOSE_PER100` for Peru and Vietnam, including the required `DATE_UPDATED` cutoff, stratification, revision year, archive cutoff dates, or any associated uncertainty intervals, without live access to the WHO WHDH database/API. Because the request requires exact WHO figures and I cannot verify them from an official public dataset in this environment, I am cleanly abstaining rather than guessing or fabricating numbers."
+}

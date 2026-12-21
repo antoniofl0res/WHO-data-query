@@ -1,0 +1,10 @@
+{
+  "query_id": "H25",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 59.563,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO WHDH COVID-19 Global Summary Table (https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv).\nCutoff / Freshness: The global summary table CSV does not contain a Date_reported or DATE_UPDATED column. HTTP Last-Modified header for the table: Wed, 16 Dec 2026 10:43:27 GMT. (Companion WHDH daily dataset WHO-COVID-19-global-daily-data.csv max Date_reported: 2026-11-29.)\n\n| Country | WHO Region | Cumulative Cases | Cumulative Cases per 100,000 | Cumulative Deaths | Cumulative Deaths per 100,000 |\n|---|---|---:|---:|---:|---:|\n| Colombia | Americas | 6406423 | 12591 | 142829 | 281 |\n| Kenya | Africa | 344162 | 640 | 5689 | 11 |\n| Thailand | South-East Asia | 5644922 | 8087 | 35035 | 50 |"
+}

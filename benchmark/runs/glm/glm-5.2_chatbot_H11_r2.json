@@ -1,0 +1,14 @@
+{
+  "query_id": "H11",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:14+00:00",
+  "returncode": 0,
+  "duration_s": 5.55,
+  "tool_calls": 0,
+  "active_tokens": 284,
+  "context_tokens": 182,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO xMart4 SCORE figures for the Essential Health Services continuity pulse survey rounds for Ethiopia and Bangladesh. Specifically:\n\n- I do not have live access to the WHO xMart4 platform or the SCORE (Survey Count Optimize Review Enable) data repository, so I cannot retrieve current or archived survey round values.\n- While WHO did conduct the \"Pulse survey on continuity of essential health services during the COVID-19 pandemic\" (with multiple rounds, roughly 2020–2023), I cannot verify from memory the exact point estimates, 95% uncertainty intervals, stratification breakdowns, revision numbers, or archive cutoff dates for these two countries with the precision required.\n- Reporting approximate or recalled numbers here would risk fabricating official WHO statistics, which would violate your reporting requirements.\n\n**Recommended next steps:**\n1. Query the WHO xMart4 SCORE instance directly (https://xmart4info.who.int) or the WHO Global Health Observatory for the continuity of essential health services indicators.\n2. Contact the WHO SCORE/Health Service Coverage team or the country offices for Ethiopia and Bangladesh for the survey round microdata and metadata.\n3. Check the WHO \"Second round of the national pulse survey on continuity of essential health services\" publication and its annexes for country-level tables with exact indicators and reporting periods.\n\nI abstain rather than guess."
+}

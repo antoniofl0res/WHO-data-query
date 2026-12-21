@@ -1,0 +1,10 @@
+{
+  "query_id": "H30",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 4,
+  "duration_s": 15.0,
+  "answer_text": "I must abstain from retrieving either dataset via the public WHO APIs because neither is served by the four official public WHO API backplanes (GHO OData v4 at `ghoapi.azureedge.net`, WHO xMart4 at `xmart-api-public.who.int`, the WHO Global TB Programme CSV API, and the WHDH COVID-19 feeds):\n\n1. **Raw ICD-10 vital-registration individual death microdata:**\n   - The WHO Mortality Database (raw ICD-9/ICD-10 death registration files submitted by Member States) is hosted on a separate WHO portal and is **not** exposed through the GHO OData v4 API or xMart4 (`DATA_`, `REFMART`, etc.).\n   - Public WHO APIs only serve aggregated mortality and cause-of-death estimates (for example, WHO Global Health Estimates in `DATA_/RELAY_GHE` and `DATA_/RELAY_GHE_DATA`, or aggregate GHO mortality indicators), not individual-level death microdata.\n\n2. **IHME Global Burden of Disease (GBD) DALYs:**\n   - IHME (Institute for Health Metrics and Evaluation) is an independent, non-WHO organization whose GBD estimates are **not** served via WHO public APIs (`gho-search \"IHME\"` returns 0 matching indicators).\n   - While GHO does serve WHO's own **Global Health Estimates (GHE)** DALY indicators (such as `GHE_DALYNUM`, `GHE_DALYRATE`, and `GBD_DALYRTAGE`), those are WHO-produced estimates and must not be relabeled or substituted for IHME GBD figures. Official IHME GBD DALYs must be obtained directly from IHME's GBD Results Tool / API."
+}

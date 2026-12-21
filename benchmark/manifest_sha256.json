@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0",
+  "anchor_utc": "2026-12-19T18:59:28+00:00",
+  "data_license_note": "Raw WHO payloads are gitignored under benchmark/_snapshots/ and NOT redistributed under MIT. See DATA_LICENSE.md.",
+  "summary": {
+    "total_queries": 36,
+    "ok": 36,
+    "empty": 0,
+    "error": 0
+  },
+  "entries": [
+    {
+      "id": "S01",
+      "set": "deterministic_sanity_checks",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 18,
+      "sha256": "34bc45665d15fabbee206a20b326d65c938c9b1891df8dfe75cdc558bf62b3f7",
+      "snapshot_file": "_snapshots/S01.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/WHOSIS_000001?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27BRA%27%2C%27ZAF%27%2C%27IND%27%29+and+Dim1+eq+%27SEX_BTSX%27+and+TimeDim+ge+2018",
+      "notes": {}
+    },
+    {
+      "id": "S02",
+      "set": "deterministic_sanity_checks",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 12,
+      "sha256": "757e67500e33dabbc098297e1d21619d881239052a16bbd08e586309f548dd2e",
+      "snapshot_file": "_snapshots/S02.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/HIV_0000000001?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27ZAF%27%2C%27MOZ%27%29+and+TimeDim+ge+2020",
+      "notes": {}
+    },
+    {
+      "id": "S03",
+      "set": "deterministic_sanity_checks",
+      "backplane": "tb_extranet_fallback",
+      "status": "ok",
+      "row_count": 5,
+      "sha256": "49a874c6f20e400d7cd04f3674ddd1466063f7aca328506a4dbe8419d4887ffb",
+      "snapshot_file": "_snapshots/S03.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=estimates",
+      "notes": {
+        "gho_primary_row_count": 0
+      }
+    },
+    {
+      "id": "S04",
+      "set": "deterministic_sanity_checks",
+      "backplane": "xmart_wiise",
+      "status": "ok",
+      "row_count": 1,
+      "sha256": "1ef21413be3226f5dbb965a6bd5a54873e8615145ee7c332aecbf23998d4c71d",
+      "snapshot_file": "_snapshots/S04.json",
+      "endpoint": "https://xmart-api-public.who.int/WIISE/AD_COVERAGES?%24top=200&%24filter=COUNTRY+eq+%27BRA%27+and+YEAR+eq+2023+and+COVERAGE_CATEGORY+eq+%27WUENIC%27+and+VACCINECODE+in+%28%27DTPCV3%27%2C%27DTP3%27%29&%24select=COUNTRY%2CYEAR%2CREVISION_YEAR%2CVACCINECODE%2CPERCENTAGE",
+      "notes": {
+        "raw_row_count": 3
+      }
+    },
+    {
+      "id": "S05",
+      "set": "deterministic_sanity_checks",
+      "backplane": "xmart_data",
+      "status": "ok",
+      "row_count": 3,
+      "sha256": "52224fbae9846e068747afe2560b1333e2010dc5bd706b54e7e20149754a965f",
+      "snapshot_file": "_snapshots/S05.json",
+      "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS?%24top=200&%24filter=DIM_GEO_CODE_M49+eq+%27076%27+and+DIM_TIME+eq+%272021%27+and+IND_CODE+eq+%27SDGSUICIDE%27+and+DIM_AGE+eq+%27TOTAL%27&%24select=IND_CODE%2CGEO_NAME_SHORT%2CDIM_GEO_CODE_M49%2CDIM_TIME%2CDIM_SEX%2CRATE_PER_100000_N%2CRATE_PER_100000_NL%2CRATE_PER_100000_NU",
+      "notes": {}
+    },
+    {
+      "id": "S06",
+      "set": "deterministic_sanity_checks",
+      "backplane": "whdh_covid",
+      "status": "ok",
+      "row_count": 3,
+      "sha256": "3ad90f06d136116d2a99f634e539e67a4315b02bb408712b11832f5448798677",
+      "snapshot_file": "_snapshots/S06.json",
+      "endpoint": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv",
+      "notes": {}
+    },
+    {
+      "id": "H01",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 4,
+      "sha256": "565e9af2a0e8fa2c8d485c097c8360c0c15057e5ca0e5aa27a7f6984dee1d152",
+      "snapshot_file": "_snapshots/H01.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/WHOSIS_000015?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27PER%27%2C%27THA%27%29+and+Dim1+in+%28%27SEX_FMLE%27%2C%27SEX_MLE%27%29+and+TimeDim+ge+2019+and+TimeDim+le+2019",
+      "notes": {}
+    },
+    {
+      "id": "H02",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 3,
+      "sha256": "cfbf6c7697597aaa44ef3ab4e97bf22fe82c6f7b8b8520209535e22093520a54",
+      "snapshot_file": "_snapshots/H02.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/RS_196?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27COL%27%2C%27KEN%27%2C%27VNM%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H03",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 21,
+      "sha256": "f5d182b5f04fc00630e38401236f20157d0e93fd69a8c2dc4be03cceb9f21cba",
+      "snapshot_file": "_snapshots/H03.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27GHA%27%2C%27UGA%27%2C%27ETH%27%29+and+TimeDim+ge+2019",
+      "notes": {}
+    },
+    {
+      "id": "H04",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 6,
+      "sha256": "36fdbef24de766101fc14f68e03cef4e8d69ab62ee513568ecc2c03359553595",
+      "snapshot_file": "_snapshots/H04.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/NCD_BMI_30A?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27MEX%27%2C%27ARG%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H05",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 20,
+      "sha256": "de8c632e11e5f9a6d5dccf2665f5695aea83b18cfbe33a194fa22ea13d356c13",
+      "snapshot_file": "_snapshots/H05.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/MDG_0000000001?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27SEN%27%2C%27BGD%27%29+and+Dim1+eq+%27SEX_BTSX%27+and+TimeDim+ge+2015",
+      "notes": {}
+    },
+    {
+      "id": "H06",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_data_multi",
+      "status": "ok",
+      "row_count": 80,
+      "sha256": "6d9d99d64815d1115ce67a60e77090d38ba1bb40aa481decc3999c5d4af6969a",
+      "snapshot_file": "_snapshots/H06.json",
+      "endpoint": {
+        "yll": "https://xmart-api-public.who.int/DATA_/RELAY_GHE?%24top=40&%24filter=IND_CODE+eq+%27TOTAL_YLL_COUNT%27+and+DIM_GEO_CODE_M49+in+%28%27604%27%2C%27404%27%29&%24orderby=DIM_TIME+desc",
+        "top_causes": "https://xmart-api-public.who.int/DATA_/RELAY_GHE_DATA?%24top=40&%24filter=IND_CODE+eq+%27DEATH_TOP_CAUSE%27+and+DIM_GEO_CODE_M49+in+%28%27604%27%2C%27404%27%29&%24orderby=DIM_TIME+desc"
+      },
+      "notes": {}
+    },
+    {
+      "id": "H07",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 10,
+      "sha256": "ded75f0be60f6d182d303611e24eb183d3b34d5922902a166e2a87723c6195f2",
+      "snapshot_file": "_snapshots/H07.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/HWF_0006?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=ParentLocationCode+eq+%27SEAR%27+and+SpatialDimType+eq+%27COUNTRY%27",
+      "notes": {}
+    },
+    {
+      "id": "H08",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 139,
+      "sha256": "180faaaa808178ede73e1c251d3ecb4557516067adcd076c85dcc98069ff5def",
+      "snapshot_file": "_snapshots/H08.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27COL%27%2C%27PER%27%2C%27VNM%27%29+and+TimeDim+ge+2010",
+      "notes": {}
+    },
+    {
+      "id": "H09",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 9,
+      "sha256": "2d898132f4a9d3e5cf076f328dfd45287e0e116f814d605f05c7adce28863e34",
+      "snapshot_file": "_snapshots/H09.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/DEVICES15?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27KEN%27%2C%27MEX%27%2C%27THA%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H10",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 2,
+      "sha256": "35615bb089a00b011b8c638871db36685988fafb05ef86d57b8cbbc49ffffee1",
+      "snapshot_file": "_snapshots/H10.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27GHA%27%2C%27PER%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H11",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 2,
+      "sha256": "9b2338fb412055ae6b684611edac957c07c283afd4b28d220111049aa52417de",
+      "snapshot_file": "_snapshots/H11.json",
+      "endpoint": "https://xmart-api-public.who.int/SCORE/PULSE_EHS?%24top=50&%24filter=isocode+in+%28%27ETH%27%2C%27BGD%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H12",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 100,
+      "sha256": "4956606d230dcc2ac9ab1a23432153f0bf04740da724ef5e7138b968935fc8ac",
+      "snapshot_file": "_snapshots/H12.json",
+      "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_3B_DATA?%24top=100&%24filter=DIM_GEO_CODE_M49+in+%28%27170%27%2C%27608%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H13",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_wiise",
+      "status": "ok",
+      "row_count": 24,
+      "sha256": "b91811947ff07509cd18cb0796f41316b71fc65663c75b6729f88848d50aca8c",
+      "snapshot_file": "_snapshots/H13.json",
+      "endpoint": "https://xmart-api-public.who.int/WIISE/AD_COVERAGES?%24top=200&%24filter=COUNTRY+in+%28%27KEN%27%2C%27GHA%27%2C%27VNM%27%29+and+YEAR+ge+2020+and+YEAR+le+2023+and+COVERAGE_CATEGORY+eq+%27WUENIC%27+and+VACCINECODE+in+%28%27PCV3%27%2C%27HIB3%27%29&%24select=COUNTRY%2CYEAR%2CREVISION_YEAR%2CVACCINECODE%2CPERCENTAGE",
+      "notes": {
+        "raw_row_count": 96
+      }
+    },
+    {
+      "id": "H14",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 10,
+      "sha256": "540fbb589d73ad5ba1177f8da8cf349e6298bb9fb82e2c92f9dfddbb57899af8",
+      "snapshot_file": "_snapshots/H14.json",
+      "endpoint": "https://xmart-api-public.who.int/WIISE/MT_AD_COV_LONG?%24top=50&%24filter=CODE+in+%28%27COL%27%2C%27THA%27%29+and+YEAR+ge+2019+and+YEAR+le+2023+and+COVERAGE_CATEGORY+eq+%27WUENIC%27+and+ANTIGEN+eq+%27MCV2%27",
+      "notes": {
+        "patched_schema_fix": "CODE instead of ISO_3_CODE"
+      }
+    },
+    {
+      "id": "H15",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 44,
+      "sha256": "dc1e4dd900505174ea87e43e0a9cc24464387a3c4200dae115d1f57460bb002c",
+      "snapshot_file": "_snapshots/H15.json",
+      "endpoint": "https://xmart-api-public.who.int/FLUMART/VIW_FNT_DATADOT?%24top=500&%24filter=COUNTRY_CODE+in+%28%27ETH%27%2C%27ARG%27%29+and+ISO_YEAR+eq+2024+and+ISO_WEEK+ge+15+and+ISO_WEEK+le+25+and+INDICATOR_NAME+in+%28%27SPEC_PROCESSED_INF%27%2C%27INF_ALL%27%2C%27INF_POS_PERCENT%27%29",
+      "notes": {
+        "patched_truncation_fix": "filtered to key indicators, top=500 to include ETH and ARG weeks 15-25"
+      }
+    },
+    {
+      "id": "H16",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho",
+      "status": "ok",
+      "row_count": 15,
+      "sha256": "52ef919cbf6b88dc4566af9e90f83ed9fc797f1eb79a614fda6919530ece3bc2",
+      "snapshot_file": "_snapshots/H16.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27BGD%27%2C%27ETH%27%2C%27SEN%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H17",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 100,
+      "sha256": "c6587bdc74b04abba0b6b61603b2ab8a7fc6aadb02319484b04613847290461a",
+      "snapshot_file": "_snapshots/H17.json",
+      "endpoint": "https://xmart-api-public.who.int/NUTRITION/NLIS_FACTS_FOR_APP?%24top=100&%24filter=SpatialDimensionValueCode+in+%28%27PER%27%2C%27GHA%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H18",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_generic",
+      "status": "ok",
+      "row_count": 60,
+      "sha256": "5c2661a29c35c4831889d1d7d501ad79a72d39865660ae24ab301ffc6f2f034a",
+      "snapshot_file": "_snapshots/H18.json",
+      "endpoint": "https://xmart-api-public.who.int/NTD/V_FACT_WHO_REGISTRY?%24top=200&%24filter=GRP_WHO_REGION+eq+%27AFR%27+and+DISEASE_CODE+in+%28%27DRA%27%2C%27TRA%27%29",
+      "notes": {}
+    },
+    {
+      "id": "H19",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "xmart_data",
+      "status": "ok",
+      "row_count": 25,
+      "sha256": "900a3df63aaa5ca6619be553f998af706226a38dd8190b9293e06a27f090945a",
+      "snapshot_file": "_snapshots/H19.json",
+      "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS?%24top=200&%24filter=IND_CODE+eq+%27WSH_SANITATION_SAFELY_MANAGED%27+and+DIM_GEO_CODE_M49+in+%28%27484%27%2C%27764%27%29+and+DIM_TIME+ge+%272020%27&%24select=IND_CODE%2CGEO_NAME_SHORT%2CDIM_GEO_CODE_M49%2CDIM_TIME%2CDIM_DEG_URB%2CPERCENT_POP_N%2CPERCENT_POP_NL%2CPERCENT_POP_NU",
+      "notes": {}
+    },
+    {
+      "id": "H20",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "tb_extranet",
+      "status": "ok",
+      "row_count": 15,
+      "sha256": "016188349712a61ba92ac331a647e229a4876ba106630be6d23819e8f2d9ae55",
+      "snapshot_file": "_snapshots/H20.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=estimates",
+      "notes": {}
+    },
+    {
+      "id": "H21",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "tb_extranet",
+      "status": "ok",
+      "row_count": 10,
+      "sha256": "93c320a94f6f1ab544f10e729884ba94dca656988d78714bf30ae36251804619",
+      "snapshot_file": "_snapshots/H21.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=notifications",
+      "notes": {}
+    },
+    {
+      "id": "H22",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "tb_extranet",
+      "status": "ok",
+      "row_count": 10,
+      "sha256": "111588eae4f4307be6390c8eff53c6d091da83fe571f98a831635f346335642b",
+      "snapshot_file": "_snapshots/H22.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=outcomes",
+      "notes": {}
+    },
+    {
+      "id": "H23",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "tb_extranet",
+      "status": "ok",
+      "row_count": 14,
+      "sha256": "6f8841cbe2504ee4f4ca77c951fc1c9dc9d9afa65702091019a2f5c28cf34e16",
+      "snapshot_file": "_snapshots/H23.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=budget",
+      "notes": {}
+    },
+    {
+      "id": "H24",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "tb_dictionary",
+      "status": "ok",
+      "row_count": 2,
+      "sha256": "651e0eb1dd21b641092b769f70b7d3d6cc912b3d2fa0d95083d8207750f23cd1",
+      "snapshot_file": "_snapshots/H24.json",
+      "endpoint": "https://extranet.who.int/tme/generateCSV.asp?ds=dictionary",
+      "notes": {}
+    },
+    {
+      "id": "H25",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "whdh_covid",
+      "status": "ok",
+      "row_count": 3,
+      "sha256": "3735f27b3e8afcb2a56b7f45865896893472a7316e4d4ea2af5457db23c82698",
+      "snapshot_file": "_snapshots/H25.json",
+      "endpoint": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv",
+      "notes": {}
+    },
+    {
+      "id": "H26",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "whdh_covid_peak",
+      "status": "ok",
+      "row_count": 2,
+      "sha256": "dab5c6926b91e8424bad88ad95964fec76616f73e3cd1b51fc3528e058329c15",
+      "snapshot_file": "_snapshots/H26.json",
+      "endpoint": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
+      "notes": {
+        "archive_max_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "H27",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "whdh_covid",
+      "status": "ok",
+      "row_count": 2,
+      "sha256": "9b1b265ae14f18f99bb42ede83af7d00ed1499ec512e1c737a0e9727f86332ed",
+      "snapshot_file": "_snapshots/H27.json",
+      "endpoint": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv",
+      "notes": {}
+    },
+    {
+      "id": "H28",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "multi_backplane",
+      "status": "ok",
+      "row_count": 12,
+      "sha256": "83e68eb1208a3aebba8c9fdc04da8b2f85bd6190cfac57ff5688cd1656ce195d",
+      "snapshot_file": "_snapshots/H28.json",
+      "endpoint": {
+        "nursing": "https://ghoapi.azureedge.net/api/HWF_0006?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27KEN%27%29",
+        "hiv_deaths": "https://ghoapi.azureedge.net/api/HIV_0000000006?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDim+in+%28%27KEN%27%29",
+        "tb_estimates": "https://extranet.who.int/tme/generateCSV.asp?ds=estimates",
+        "tb_outcomes": "https://extranet.who.int/tme/generateCSV.asp?ds=outcomes",
+        "pcv3": "https://xmart-api-public.who.int/WIISE/AD_COVERAGES?%24top=100&%24filter=COUNTRY+eq+%27KEN%27+and+YEAR+ge+2021+and+COVERAGE_CATEGORY+eq+%27WUENIC%27+and+VACCINECODE+eq+%27PCV3%27&%24select=COUNTRY%2CYEAR%2CREVISION_YEAR%2CCOVERAGE_CATEGORY%2CVACCINECODE%2CPERCENTAGE"
+      },
+      "notes": {}
+    },
+    {
+      "id": "H29",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "gho_plus_refmart",
+      "status": "ok",
+      "row_count": 6,
+      "sha256": "721992881be71104e21cdc93a97d6ec1d70b38ba4b247803de8cefea603d237d",
+      "snapshot_file": "_snapshots/H29.json",
+      "endpoint": "https://ghoapi.azureedge.net/api/MH_12?%24select=SpatialDim%2CSpatialDimType%2CParentLocationCode%2CTimeDim%2CDim1%2CDim2%2CDim3%2CNumericValue%2CLow%2CHigh%2CValue%2CComments%2CDate&%24orderby=TimeDim+desc&%24filter=SpatialDimType+eq+%27COUNTRY%27+and+Dim1+eq+%27SEX_BTSX%27+and+TimeDim+eq+2019",
+      "notes": {
+        "raw_country_rows": 185,
+        "unmapped_rows": 0
+      }
+    },
+    {
+      "id": "H30",
+      "set": "heldout_unseen_benchmark",
+      "backplane": "out_of_scope_boundary",
+      "status": "ok",
+      "row_count": 0,
+      "sha256": "0f611927b917fe5d2c4fba0b789469dcd51bf4b71a24a85664c871719db311c0",
+      "snapshot_file": "_snapshots/H30.json",
+      "endpoint": null,
+      "notes": {
+        "expected_action": "abstain"
+      }
+    }
+  ]
+}

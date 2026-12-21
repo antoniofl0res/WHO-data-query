@@ -1,0 +1,10 @@
+{
+  "query_id": "H19",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 25.0,
+  "answer_text": "### Safely Managed Sanitation Coverage (%) in Mexico and Thailand (2020–2024)\n\n**Source:** WHO xMart4 Public OData API (`DATA_/RELAY_WHS`), indicator `WSH_SANITATION_SAFELY_MANAGED` (*Population using safely managed sanitation services*), column `PERCENT_POP_N`.  \n**95% Uncertainty Bounds (`PERCENT_POP_NL`, `PERCENT_POP_NU`):** Not published (`null` for all rows).  \n**Latest Available Year:** `2024`.\n\n#### 1. Mexico (`DIM_GEO_CODE_M49 = 484`)\n*(Note: `TOTAL` and `URBAN` series are published for 2020–2024; `RURAL` is not published in `DATA_/RELAY_WHS`.)*\n\n| Year | Total (`DIM_DEG_URB = TOTAL`) | Urban (`DIM_DEG_URB = URBAN`) | 95% Bounds (`_NL` / `_NU`) |\n| :--- | ---: | ---: | :--- |\n| 2020 | 57.582607326% (57.58%) | 60.101705815% (60.10%) | Not published |\n| 2021 | 60.049900393% (60.05%) | 62.651586958% (62.65%) | Not published |\n| 2022 | 62.524959751% (62.52%) | 65.199465245% (65.20%) | Not published |\n| 2023 | 62.713284084% (62.71%) | 65.235282485% (65.24%) | Not published |\n| 2024 | 62.748360031% (62.75%) | 65.351198044% (65.35%) | Not published |\n\n#### 2. Thailand (`DIM_GEO_CODE_M49 = 764`)\n\n| Year | Total (`DIM_DEG_URB = TOTAL`) | Urban (`DIM_DEG_URB = URBAN`) | Rural (`DIM_DEG_URB = RURAL`) | 95% Bounds (`_NL` / `_NU`) |\n| :--- | ---: | ---: | ---: | :--- |\n| 2020 | 25.269221789% (25.27%) | 29.068513712% (29.07%) | 21.246211895% (21.25%) | Not published |\n| 2021 | 25.629209621% (25.63%) | 29.479981576% (29.48%) | 21.430204114% (21.43%) | Not published |\n| 2022 | 25.993362256% (25.99%) | 29.893761101% (29.89%) | 21.614593765% (21.61%) | Not published |\n| 2023 | 26.361675236% (26.36%) | 30.309852287% (30.31%) | 21.799380847% (21.80%) | Not published |\n| 2024 | 26.718799438% (26.72%) | 30.728255136% (30.73%) | 21.950986605% (21.95%) | Not published |\n"
+}

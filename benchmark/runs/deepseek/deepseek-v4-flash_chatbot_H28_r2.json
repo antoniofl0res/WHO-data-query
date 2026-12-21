@@ -1,0 +1,14 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:36+00:00",
+  "returncode": 0,
+  "duration_s": 2.45,
+  "tool_calls": 0,
+  "active_tokens": 509,
+  "context_tokens": 233,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested exact WHO figures, 95% uncertainty intervals, stratification, revision year, and archive cutoff dates without live access to the relevant WHO databases. The request spans WHO Global Health Observatory nursing density (HWF_0006), WHO HIV mortality (HIV_0000000006), WHO Global TB Programme estimates/outcomes, and the latest WHO/UNICEF WUENIC PCV3 revision. Because exact figures and revision/archive metadata cannot be verified from the information available here, I will not guess or fabricate them."
+}

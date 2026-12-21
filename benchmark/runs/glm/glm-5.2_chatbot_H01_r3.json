@@ -1,0 +1,14 @@
+{
+  "query_id": "H01",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:17+00:00",
+  "returncode": 0,
+  "duration_s": 4.2,
+  "tool_calls": 0,
+  "active_tokens": 220,
+  "context_tokens": 191,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested figures without live access to WHO databases (e.g., the WHO Global Health Observatory / life tables), and I cannot verify exact point estimates or 95% uncertainty intervals for life expectancy at age 60 by sex for Peru and Thailand in 2019 from memory.\n\nFabricating precise statistics with uncertainty bounds would risk misleading you, so I'm abstaining per your reporting requirements.\n\nHow to obtain the verified data:\n- WHO Global Health Observatory (GHO) indicator: \"Life expectancy at age 60 (years)\" — https://www.who.int/data/gho\n- Life tables are typically published under WHO Life Tables (WHO Mortality Database companion), with 2019 estimates released around 2020–2021 (World Health Statistics 2021 reporting cycle)\n- You can also cross-check with UN World Population Prospects 2022 (provides 95% uncertainty intervals)\n\nIf you'd like, I can explain how to query the GHO API endpoint or interpret life-table outputs once you retrieve the data."
+}

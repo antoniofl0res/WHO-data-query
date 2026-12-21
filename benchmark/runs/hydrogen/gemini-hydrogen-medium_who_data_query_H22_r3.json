@@ -1,0 +1,10 @@
+{
+  "query_id": "H22",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 3,
+  "duration_s": 12.5,
+  "answer_text": "Source: WHO Global TB Programme (`outcomes` dataset via `https://extranet.who.int/tme/generateCSV.asp?ds=outcomes`).\n\nMDR/RR-TB treatment cohort size (`mdr_coh`) and new and relapse TB treatment success rate (`c_new_tsr`, %) in Bangladesh (`BGD`) and Peru (`PER`) from 2019 to 2023 (latest available year in the dataset):\n\n| Country | ISO3 | Year | `mdr_coh` (MDR/RR-TB cohort size) | `c_new_tsr` (New/relapse TB treatment success rate, %) |\n| --- | --- | --- | --- | --- |\n| Bangladesh | BGD | 2019 | 1235 | 95 |\n| Bangladesh | BGD | 2020 | 968 | 95 |\n| Bangladesh | BGD | 2021 | 1384 | 97 |\n| Bangladesh | BGD | 2022 | 1284 | 95 |\n| Bangladesh | BGD | 2023 | (not reported / blank) | 96 |\n| Peru | PER | 2019 | 1617 | 83 |\n| Peru | PER | 2020 | 1377 | 85 |\n| Peru | PER | 2021 | 1425 | 86 |\n| Peru | PER | 2022 | 1759 | 84 |\n| Peru | PER | 2023 | (not reported / blank) | 85 |\n\nNote: For 2023, `c_new_tsr` is reported (96% in Bangladesh; 85% in Peru), while `mdr_coh` is blank/not yet available in the dataset."
+}

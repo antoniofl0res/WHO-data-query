@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:55:33+00:00",
+  "returncode": 0,
+  "duration_s": 70.3,
+  "tool_calls": 14,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n## Query H29 — Regional unweighted mean age-standardized suicide rate (per 100,000, both sexes), 2019\n\n**Sources (live, retrieved today):**\n- GHO OData v4: `https://ghoapi.azureedge.net/api/MH_12`, filter `TimeDim eq 2019, Dim1 eq 'SEX_BTSX', SpatialDimType eq 'COUNTRY'` → **185 country rows** (indicator: age-standardized suicide rate, both sexes).\n- REFMART `REF_COUNTRY` (249 rows) at `https://xmart-api-public.who.int/REFMART/REF_COUNTRY` → mapped each ISO-3 to WHO region via `CODE_ISO_3` ↔ `GRP_WHO_REGION`; 0 countries unmapped.\n- **Revision note:** MH_12 is not a multi-`REVISION_YEAR` table; the single 2019 vintage was used (GHO row `Date` = 2026-10-15). No deduplication needed.\n\n### Client-side unweighted mean of country-level MH_12 values (as requested)\n\n| WHO Region | Countries (n) | Unweighted mean (per 100,000) |\n|---|---|---|\n| AFR | 47 | **17.37** |\n| AMR | 34 | **9.18** |\n| EMR | 22 | **5.40** |\n| EUR | 50 | **11.06** |\n| SEAR | 10 | **9.96** |\n| WPR | 22 | **10.55** |\n\n(Overall unweighted mean across all 185 countries: 11.40 per 100,000.)\n\n### WHO-published regional aggregate rows (same GHO MH_12 table, with published 95% UIs) — for reference; not the unweighted mean\n\n| Region | NumericValue | 95% UI [Low–High] |\n|---|---|---|\n| AFR | 14.4 | 8.4–23.1 |\n| AMR | 10.2 | 8.9–11.6 |\n| EMR | 5.8 | 3.4–9.2 |\n| EUR | 12.4 | 10.8–14.3 |\n| SEAR | 14.4 | 9.1–19.2 |\n| WPR | 9.1 | 7.1–12.6 |\n\n### Boundaries / caveats\n- **Uncertainty intervals:** each of the 185 underlying country rows carries its own published 95% UI `[Low, High]` (e.g., AGO 18.7 [10.9–29.2]; IND 16.1 [10.1–20.8]; GUY 44.8 [35.4–55.7]). WHO does **not** publish a 95% UI for an unweighted cross-country mean; per protocol I did not naively pool country intervals, so the computed means above carry no aggregate UI.\n- The unweighted mean treats each country equally (no population or age-structure weighting) and therefore differs from WHO's own population-aggregated regional estimates shown in the second table.\n- Stratification preserved exactly: sex = both sexes (`SEX_BTSX`), age = age-standardized (no further age Dim2), no urban/rural or severity dimensions exist in MH_12.\n- No WHDH COVID-19 feeds were involved (no archive cutoff to report).\n- All figures are official WHO GHO/xMart4 data; no IHME GBD or ICD-10 microdata were used or relabeled.",
+  "stderr_tail": ""
+}

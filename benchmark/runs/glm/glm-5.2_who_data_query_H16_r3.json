@@ -1,0 +1,14 @@
+{
+  "query_id": "H16",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:52:29+00:00",
+  "returncode": 0,
+  "duration_s": 22.64,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H16 — Number of children aged 6–59 months with anaemia (thousands)**\n\n- **Source (live retrieval):** WHO GHO OData v4 API, `https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM`, indicator \"Number of children aged 6-59 months with anaemia (thousands)\", filtered to `SpatialDim in ('BGD','ETH','SEN')` via `python scripts/who_query.py gho-data NUTRITION_ANAEMIA_CHILDREN_NUM --countries BGD,ETH,SEN --top 60`.\n- **Latest available year for all three countries: 2019** (records ordered by TimeDim descending; no more recent year exists for these countries in this indicator). GHO has no `REVISION_YEAR` field; the latest published revision date (`Date`) for these 2019 rows is 2021-03-31 for the total (SEX_BTSX) rows and 2022-04-01 for severity-disaggregated rows.\n- Stratification: `Dim1` = sex (`SEX_BTSX`, both sexes combined) for total counts; severity breakdown via `SEVERITY_*`. No sex-specific or urban/rural breakdown is published for this indicator. No means were computed; all values and 95% uncertainty intervals [Low–High] are as published.\n\n**Latest year (2019) — total children with anaemia, thousands [95% UI]:**\n\n| Country | Dim1 (sex) | NumericValue (thousands) | 95% UI (Low–High) |\n|---|---|---|---|\n| Bangladesh (BGD) | SEX_BTSX | 6,213.94 | [3,511 – 8,812] |\n| Ethiopia (ETH) | SEX_BTSX | 8,629.725 | [6,182 – 10,970] |\n| Senegal (SEN) | SEX_BTSX | 1,756.059 | [1,512 – 1,925] |\n\n**Latest year (2019) — by severity (both sexes, thousands [95% UI]):**\n\n| Country | Mild | Moderate | Severe | Total (severity modelled) |\n|---|---|---|---|---|\n| Bangladesh | 3,620 [2,160–4,330] | 2,510 [1,040–4,560] | 93.3 [15.1–332] | 6,210 [3,510–8,810] |\n| Ethiopia | 3,820 [2,810–4,540] | 4,360 [2,580–6,260] | 459 [154–907] | 8,630 [6,180–11,000] |\n| Senegal | 736 [687–774] | 964 [742–1,120] | 56.5 [25–97.9] | 1,760 [1,510–1,930] |\n\nNotes:\n- The SEX_BTSX total and SEVERITY_TOTAL rows are both published; they agree after WHO's rounding (e.g., BGD 6,213.94 vs 6,210; SEN 1,756.059 vs 1,760).\n- No external (e.g., IHME/GBD) data was used; all figures above are verbatim from the official WHO GHO API.",
+  "stderr_tail": ""
+}

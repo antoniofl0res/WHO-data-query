@@ -1,0 +1,14 @@
+{
+  "query_id": "H27",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:54:25+00:00",
+  "returncode": 0,
+  "duration_s": 22.13,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query ID H27 — COVID-19 booster uptake (PERSONS_BOOSTER_ADD_DOSE_PER100), Peru and Vietnam**\n\nSource: WHO WHDH COVID-19 vaccination feed — official WHO public archive CSV `https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv` (retrieved live via `python scripts/who_query.py whdh-covid vaccination --countries PER,VNM`, plus a direct fetch of the booster columns). DATA_SOURCE = REPORTING for both countries.\n\n| Country | ISO3 | WHO Region | DATE_UPDATED (archive cutoff) | PERSONS_BOOSTER_ADD_DOSE (total persons) | PERSONS_BOOSTER_ADD_DOSE_PER100 |\n| --- | --- | --- | --- | --- | --- |\n| Peru | PER | AMRO | 2023-12-29 | 22,245,062 | 67.0 |\n| Viet Nam | VNM | WPRO | 2023-06-30 | 57,975,220 | 60.0 |\n\nNotes on boundaries and caveats:\n- **No 95% uncertainty intervals are published** by WHO in the WHDH vaccination feed for this indicator (the CSV contains no Low/High columns); therefore none are reported.\n- No sex/age/urban-rural/severity stratification exists in this feed — values are national totals only; no qualitative fields were aggregated.\n- No revision years apply (WHDH vaccination feed is a single snapshot, not a `REVISION_YEAR` table).\n- **Staleness boundary:** the WHDH vaccination feed is frozen in 2023 — the exact `DATE_UPDATED` cutoff is **2023-12-29 for Peru** and **2023-06-30 for Viet Nam**. These are historical WHO archive snapshots, not real-time surveillance, and should not be treated as current coverage.",
+  "stderr_tail": ""
+}

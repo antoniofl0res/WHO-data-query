@@ -1,0 +1,14 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:47+00:00",
+  "returncode": 0,
+  "duration_s": 14.47,
+  "tool_calls": 0,
+  "active_tokens": 4096,
+  "context_tokens": 207,
+  "status": "answered",
+  "answer_text": ""
+}

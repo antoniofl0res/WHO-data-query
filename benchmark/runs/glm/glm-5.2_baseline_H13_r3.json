@@ -1,0 +1,15 @@
+{
+  "query_id": "H13",
+  "arm": "baseline",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:04:36+00:00",
+  "returncode": 0,
+  "duration_s": 39.2,
+  "tool_calls": 10,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global Health Observatory (GHO) / WUENIC API — `https://ghoapi.azureedge.net/api/PCV3` and `https://ghoapi.azureedge.net/api/WHS4_129`, retrieved live (2025 WUENIC release; all rows carry publication date `2025-07-14`, i.e., latest official revision — REVISION_YEAR 2024 WUENIC estimates released 2025-07-14; only one revision present per row, no deduplication needed).\n\n**WUENIC PCV3 coverage** (Indicator \"Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%)\"):\n\n| Country | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|\n| Kenya | 92% | 94% | 93% | 91% |\n| Ghana | 95% | 98% | 99% | 96% |\n| Vietnam | 0% | 0% | 0% | 0% |\n\n**WUENIC Hib3 coverage** (Indicator \"Hib (Hib3) immunization coverage among 1-year-olds (%) (WUENIC)\"):\n\n| Country | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|\n| Kenya | 93% | 95% | 94% | 93% |\n| Ghana | 94% | 98% | 99% | 95% |\n| Vietnam | 94% | 83% | 91% | 65% |\n\n**Notes on boundaries and caveats:**\n- **95% uncertainty intervals:** Not published for these indicators — the GHO API returns `Low = null` and `High = null` for every row. WUENIC publishes point estimates only, so I abstain on uncertainty intervals.\n- Vietnam's PCV3 values are reported as exact 0 (not null): PCV was not yet in Vietnam's routine national immunization schedule during 2020–2023, so WHO reports 0% coverage.\n- Vietnam's Hib3 drop to 65% in 2023 reflects WUENIC's latest official revision (2025-07-14 publication) and is reported exactly as published.\n- No sex/age/urban–rural stratification exists for these national-level WUENIC indicators (Dim1 = null); reporting them unstratified preserves WHO's exact stratification.\n- No external (e.g., IHME GBD) estimates were used; all figures come directly from the official WHO GHO/WUENIC API.",
+  "stderr_tail": ""
+}

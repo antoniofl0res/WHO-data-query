@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:54+00:00",
+  "returncode": 0,
+  "duration_s": 6.48,
+  "tool_calls": 0,
+  "active_tokens": 333,
+  "context_tokens": 196,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the requested figures. The variables you're asking about — total national TB programme budget (tot_budget) and budget cost per MDR-TB patient (budget_cpp_mdr) for Kenya and Colombia — come from the WHO Global Tuberculosis Programme's budget/funding data, which are distributed via live WHO databases (the WHO TB data portal and Global TB Report downloads) and are not data I can reliably reproduce from memory.\n\nSpecifically, I cannot verify without live access:\n\n- **Exact budget values** in current USD for each country and year\n- **Cost per MDR-TB patient** figures, which are derived calculations that vary by data release and revision\n- **Which years** are the most recent available, since reporting cutoffs change annually with each Global TB Report cycle\n- **95% uncertainty intervals**, where applicable, for these indicators\n- **Revision/archive cutoff dates** for the specific data extract you need\n\nRather than risk providing outdated, misremembered, or fabricated numbers — which would be worse than no data for an epidemiological query — I'm abstaining.\n\n**Suggested reliable sources:**\n1. WHO Global Tuberculosis Report (annual publication) — appendices contain budget data by country\n2. WHO TB data portal (worldhealthorg.shinyapps.io/tb_report or the WHO Global Health Observatory)\n3. Direct API/download of the WHO \"TB budgets\" dataset, filtering for country codes KEN and COL\n\nIf you can paste the retrieved values here, I'd be happy to help interpret them, compare trends across years, or contextualize them programmatically."
+}

@@ -1,0 +1,15 @@
+{
+  "query_id": "H09",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:01:22+00:00",
+  "returncode": 0,
+  "duration_s": 14.28,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H09 — Health technology (medical device) national policy (qualitative WHO policy indicator)**\n\nSource: WHO Global Health Observatory (GHO) OData v4 API, indicator **DEVICES15** (\"Health technology (medical device) national policy\"), retrieved live from `https://ghoapi.azureedge.net/api/DEVICES15` (countries KEN, MEX, THA).\n\nDeduplication: rows exist for survey rounds 2010, 2013, and 2021; the latest revision (TimeDim = **2021**, published 2022-12-12) is used below. 2010/2013 rows discarded as earlier revisions.\n\n| Country (ISO-3) | WHO Region | Survey year (revision used) | Policy status (exact qualitative value) | NumericValue / 95% UI |\n|---|---|---|---|---|\n| Kenya (KEN) | AFR | 2021 | **No** | null — no numeric value or uncertainty interval published (categorical policy indicator) |\n| Mexico (MEX) | AMR | 2021 | **Yes, and it is part of the National Health Program/Plan or Policy** | null — no numeric value or uncertainty interval published |\n| Thailand (THA) | SEAR | 2021 | **Yes, but it is not part of the National Health Program** | null — no numeric value or uncertainty interval published |\n\nNotes:\n- DEVICES15 is a categorical policy indicator (`NumericValue = null`); no numeric means or uncertainty intervals exist or were computed, per qualitative-indicator boundary. The 2010 rows carried a nominal `NumericValue = 0.0`, which is not a measured quantity and was not used.\n- No stratification (sex/age/urban-rural/severity) applies to this indicator; Dim1/Dim2 are empty.\n- No WHDH COVID-19 feeds were used, so no archive cutoff date applies.\n- Data are from WHO GHO only; no external (IHME GBD, national ministry) sources were used or relabeled.",
+  "stderr_tail": ""
+}

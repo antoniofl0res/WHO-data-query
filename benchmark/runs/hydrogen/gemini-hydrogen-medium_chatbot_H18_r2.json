@@ -1,0 +1,10 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, complete, and up-to-date NTD elimination/certification status for dracunculiasis (DRA) and trachoma (TRA) across all WHO African Region countries from the WHO `NTD/V_FACT_WHO_REGISTRY` table without live database/API access. Accurate country-by-country registry statuses and certification/validation dates require querying the live WHO xMart4 `NTD/V_FACT_WHO_REGISTRY` endpoint directly."
+}

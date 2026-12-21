@@ -1,0 +1,10 @@
+{
+  "query_id": "H03",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO estimated malaria deaths and their 95% uncertainty intervals (UIs) for Ghana, Uganda, and Ethiopia from 2019 to the latest available year without live access to the WHO Global Health Observatory (GHO) API or the official World Malaria Report datasets. Providing exact point estimates and lower/upper 95% UI bounds from memory across multiple countries and years would risk inaccuracy."
+}

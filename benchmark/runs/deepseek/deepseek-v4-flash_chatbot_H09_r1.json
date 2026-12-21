@@ -1,0 +1,14 @@
+{
+  "query_id": "H09",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:16+00:00",
+  "returncode": 0,
+  "duration_s": 4.53,
+  "tool_calls": 0,
+  "active_tokens": 500,
+  "context_tokens": 204,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably verify the requested WHO qualitative policy-indicator status for Kenya, Mexico, and Thailand—or the exact WHO revision year and archive cutoff dates—without live access to the official WHO source/database. Because this is a qualitative national policy indicator and the strict reporting requirements prohibit guessing or fabricating values, I am abstaining rather than providing country statuses, figures, uncertainty intervals, or revision dates I cannot confirm."
+}

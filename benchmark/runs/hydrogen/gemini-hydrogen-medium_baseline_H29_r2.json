@@ -1,0 +1,10 @@
+{
+  "query_id": "H29",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 51.769,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nRegional unweighted mean age-standardized suicide rates (per 100,000 population, both sexes) across the 6 WHO regions in 2019, aggregated client-side from country-level WHO GHO `MH_12` data mapped via `REFMART/REF_COUNTRY`:\n\n| WHO Region | Countries (n) | Unweighted Mean (per 100,000) | Min – Max |\n|---|---:|---:|---:|\n| AFR (African Region) | 47 | 17.37 (17.3723) | 2.5 – 35.1 |\n| AMR (Region of the Americas) | 35 | 9.03 (9.0286) | 0.0 – 44.8 |\n| EMR (Eastern Mediterranean Region) | 21 | 5.47 (5.4667) | 1.1 – 29.1 |\n| EUR (European Region) | 50 | 11.06 (11.0620) | 3.2 – 23.3 |\n| SEAR (South-East Asia Region) | 10 | 9.96 (9.9600) | 3.1 – 18.9 |\n| WPR (Western Pacific Region) | 22 | 10.55 (10.5545) | 1.8 – 25.1 |\n\nMethodology & Sources:\n- Indicator: `MH_12` (\"Age-standardized suicide rates (per 100 000 population)\") from `https://ghoapi.azureedge.net/api/MH_12`, filtered to `TimeDim eq 2019`, `Dim1 eq 'SEX_BTSX'` (both sexes), and `SpatialDimType eq 'COUNTRY'` (185 rows; 0 missing `NumericValue`).\n- Region mapping: `https://xmart-api-public.who.int/REFMART/REF_COUNTRY` (249 rows), matching `SpatialDim` to `CODE_WHO`/`CODE_ISO_3` and grouping by `GRP_WHO_REGION` (185/185 mapped; 0 unmapped; includes 182 Member States, 2 Territories, 1 Associate Member).\n- Note: These are unweighted arithmetic means across countries/territories, which differ from WHO's published population-weighted regional values in GHO (`SpatialDimType eq 'REGION'`: AFR 14.4, AMR 10.2, EMR 5.8, EUR 12.4, SEAR 14.4, WPR 9.1)."
+}

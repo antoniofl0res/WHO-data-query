@@ -1,0 +1,10 @@
+{
+  "query_id": "H13",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 35,
+  "answer_text": "### WUENIC PCV3 and Hib3 Immunization Coverage (2020–2023)\n\nData retrieved from the official WHO WIISE xMart4 OData API (`https://xmart-api-public.who.int/WIISE/AD_COVERAGES`, filtered to `COVERAGE_CATEGORY eq 'WUENIC'`) and cross-checked against the WHO GHO OData API (`https://ghoapi.azureedge.net/api/PCV3` and `WHS4_129`).\n\n#### Official Revision Years Used (Deduplicated to Latest)\n- **Hib3 (`HIB3` in WIISE / `WHS4_129` in GHO):** Deduplicated to `REVISION_YEAR = 2025` (latest official revision).\n- **PCV3 (`PCV3` / `PCVC` in WIISE / `PCV3` in GHO):** Under code `PCV3` in WIISE `AD_COVERAGES`, the latest available revision is `REVISION_YEAR = 2024`. In `REVISION_YEAR = 2025`, WHO transitioned the series to `PCVC` (Pneumococcal conjugate second or third-dose vaccines by locally recommended age; reflected in GHO `PCV3` with release date `2025-07-14`). Both `PCV3` (2024 revision) and `PCVC` (2025 revision) yield identical coverage values for 2020–2023.\n\n#### Coverage (%) by Country and Year\n\n| Country | Vaccine | 2020 | 2021 | 2022 | 2023 | Latest Revision Year |\n|---|---|---:|---:|---:|---:|---|\n| **Kenya (KEN)** | **PCV3** (`PCV3` / `PCVC`) | 92% | 94% | 93% | 91% | 2024 (`PCV3`) / 2025 (`PCVC`) |\n| **Kenya (KEN)** | **Hib3** (`HIB3`) | 93% | 95% | 94% | 93% | 2025 |\n| **Ghana (GHA)** | **PCV3** (`PCV3` / `PCVC`) | 95% | 98% | 99% | 96% | 2024 (`PCV3`) / 2025 (`PCVC`) |\n| **Ghana (GHA)** | **Hib3** (`HIB3`) | 94% | 98% | 99% | 95% | 2025 |\n| **Vietnam (VNM)** | **PCV3** (`PCV3` / `PCVC`) | N/A (0%*) | N/A (0%*) | N/A (0%*) | N/A (0%*) | 2024 (`PCV3`) / 2025 (`PCVC`) |\n| **Vietnam (VNM)** | **Hib3** (`HIB3`) | 94% | 83% | 91% | 65% | 2025 |\n\n\\*Note on Vietnam PCV3: In WIISE `AD_COVERAGES`, `PERCENTAGE` is `null` (`None`) for Vietnam in 2020–2023 under both `PCV3` and `PCVC` (reported as `0.0` in GHO `PCV3`), as PCV had not been introduced into Vietnam's national routine immunization program during 2020–2023."
+}

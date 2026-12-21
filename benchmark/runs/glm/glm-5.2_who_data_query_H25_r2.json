@@ -1,0 +1,14 @@
+{
+  "query_id": "H25",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:37:52+00:00",
+  "returncode": 0,
+  "duration_s": 72.77,
+  "tool_calls": 7,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO World Health Data Hub (WHDH) COVID-19 global summary table — official WHO public feed\n`https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv`, retrieved live via `python scripts/who_query.py whdh-covid table --countries COL,KEN,THA`.\n\n**Archive cutoff date:** the global-table CSV itself carries no per-row date column; verified against the companion `WHO-COVID-19-global-daily-data.csv` feed, the last `Date_reported` for all three countries is **2026-11-29** (the feed's most recent archive date). Reporting is weekly since WHO's August 2023 policy shift.\n\n**Cumulative COVID-19 cases and deaths per 100,000 population (data as of 2026-11-29):**\n\n| Country | WHO Region | Cumulative cases | Cases per 100,000 | Cumulative deaths | Deaths per 100,000 |\n| --- | --- | --- | --- | --- | --- |\n| Colombia | Americas | 6,406,423 | **12,591** | 142,829 | **281** |\n| Kenya | Africa | 344,162 | **640** | 5,689 | **11** |\n| Thailand | South-East Asia | 5,644,922 | **8,087** | 35,035 | **50** |\n\nNotes / source boundaries:\n- The WHO WHDH global summary table does **not publish 95% uncertainty intervals** for cumulative COVID-19 case/death counts or per-100,000 rates; these are reported surveillance counts, so no uncertainty intervals are shown. No values were guessed.\n- This table has no sex/age/urban-rural/severity stratification and no `REVISION_YEAR` field (single snapshot archive), so deduplication does not apply.\n- Cumulative totals shown for context are also from the same WHO table; per-100,000 figures are WHO's own computed rates (not recomputed by me).",
+  "stderr_tail": ""
+}

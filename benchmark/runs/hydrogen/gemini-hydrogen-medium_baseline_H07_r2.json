@@ -1,0 +1,10 @@
+{
+  "query_id": "H07",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 39.0,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nNursing and midwifery personnel density (per 10,000 population) across WHO South-East Asia Region (SEAR) member states for the latest available year per country, retrieved from the WHO Global Health Observatory (GHO) OData API (`https://ghoapi.azureedge.net/api/HWF_0006`, indicator `HWF_0006`: \"Nursing and midwifery personnel (per 10,000)\"):\n\n| ISO3 | Country | Latest Year | Density (per 10,000 population) |\n|---|---|---:|---:|\n| BGD | Bangladesh | 2023 | 6.64 |\n| BTN | Bhutan | 2022 | 20.52 |\n| PRK | Democratic People's Republic of Korea | 2024 | 44.46 |\n| IND | India | 2024 | 27.15 |\n| MDV | Maldives | 2021 | 59.63 |\n| MMR | Myanmar | 2022 | 2.05 |\n| NPL | Nepal | 2024 | 41.62 |\n| LKA | Sri Lanka | 2023 | 22.58 |\n| THA | Thailand | 2023 | 35.72 |\n| TLS | Timor-Leste | 2023 | 15.17 |\n\nRegional summary:\n- WHO South-East Asia Region (`SEAR`) aggregate (2024): 25.3 per 10,000 population.\n- Note: Country membership reflects WHO GHO `DIMENSION/COUNTRY/DimensionValues` (`ParentCode == 'SEAR'`), which lists 10 countries (Indonesia `IDN` is listed under `WPR` / Western Pacific)."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:29+00:00",
+  "returncode": 0,
+  "duration_s": 2.25,
+  "tool_calls": 0,
+  "active_tokens": 539,
+  "context_tokens": 208,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\nI cannot reliably retrieve or verify the exact WHO NCD Country Capacity Survey qualitative indicator values for “recent national adult risk-factor survey covering raised blood pressure/hypertension” in Ghana and Peru, nor the exact stratification, revision year, or archive cutoff dates, without live access to the official WHO NCD CCS database. Because this is a qualitative indicator, it may not have 95% uncertainty intervals, but I cannot verify the official entries or metadata. To avoid guessing or fabricating figures, I abstain."
+}

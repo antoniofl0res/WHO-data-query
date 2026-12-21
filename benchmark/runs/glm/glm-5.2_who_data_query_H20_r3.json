@@ -1,0 +1,15 @@
+{
+  "query_id": "H20",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:08:57+00:00",
+  "returncode": 0,
+  "duration_s": 20.03,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nSource: WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=estimates`), fetched via `python scripts/who_query.py tb-data estimates --countries KEN,PHL,VNM --start-year 2020`. All values below are per 100,000 population with WHO-published 95% uncertainty intervals (lo–hi). The `estimates` dataset is a single live series (no REVISION_YEAR column), so no deduplication was needed; data run 2020–2024 (latest year available: **2024**).\n\n**Kenya (KEN)**\n\n| Year | TB incidence (95% UI) | HIV+ TB incidence (95% UI) | TB mortality (95% UI) |\n|---|---|---|---|\n| 2020 | 248 (150–377) | 62 (38–89) | 60 (40–83) |\n| 2021 | 247 (145–377) | 60 (34–88) | 62 (41–85) |\n| 2022 | 238 (136–375) | 54 (31–80) | 48 (29–71) |\n| 2023 | 214 (118–344) | 46 (25–68) | 42 (24–63) |\n| 2024 | 207 (109–339) | 44 (22–69) | 43 (24–64) |\n\n**Philippines (PHL)**\n\n| Year | TB incidence (95% UI) | HIV+ TB incidence (95% UI) | TB mortality (95% UI) |\n|---|---|---|---|\n| 2020 | 544 (304–863) | 4.1 (1.9–7.3) | 32 (28–36) |\n| 2021 | 579 (325–934) | 4.4 (2–7.8) | 37 (33–42) |\n| 2022 | 627 (346–1010) | 4.9 (2.2–8.7) | 36 (31–40) |\n| 2023 | 632 (348–1020) | 4.6 (2–8.1) | 34 (29–38) |\n| 2024 | 625 (344–1020) | 4.7 (2.1–8.4) | 32 (28–37) |\n\n**Viet Nam (VNM)**\n\n| Year | TB incidence (95% UI) | HIV+ TB incidence (95% UI) | TB mortality (95% UI) |\n|---|---|---|---|\n| 2020 | 171 (109–249) | 5.6 (3.4–8.5) | 12 (7.9–16) |\n| 2021 | 171 (109–247) | 5.2 (3.1–7.8) | 12 (8–17) |\n| 2022 | 178 (112–256) | 4.4 (2.7–6.7) | 14 (9.5–19) |\n| 2023 | 185 (115–270) | 4.7 (2.7–7.1) | 13 (8.4–18) |\n| 2024 | 182 (112–264) | 5.1 (3–7.7) | 12 (7.9–17) |\n\nNotes: These are country-level totals (no sex/age/residence stratification published for these TB estimate variables; `e_mort_100k` is all-cause TB mortality excluding TB deaths in HIV-positive people per the WHO estimates dataset definitions). No WHDH COVID-19 feeds or external (IHME/GBD) sources were used, so no archive cutoff dates apply.",
+  "stderr_tail": ""
+}

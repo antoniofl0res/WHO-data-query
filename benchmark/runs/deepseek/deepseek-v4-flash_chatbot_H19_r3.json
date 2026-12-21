@@ -1,0 +1,14 @@
+{
+  "query_id": "H19",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:46+00:00",
+  "returncode": 0,
+  "duration_s": 1.86,
+  "tool_calls": 0,
+  "active_tokens": 399,
+  "context_tokens": 214,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the requested WHO/xMart4 DATA_/RELAY_WHS figures for safely managed sanitation coverage in Mexico and Thailand (2020–latest available year), including exact values, 95% uncertainty intervals, stratification details, revision year, and archive cutoff dates, without live database access. To avoid guessing or fabricating figures, I am abstaining."
+}

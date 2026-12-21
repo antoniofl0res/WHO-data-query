@@ -1,0 +1,10 @@
+{
+  "query_id": "H01",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 18.0,
+  "answer_text": "According to the WHO Global Health Observatory (GHO) indicator `WHOSIS_000015` (Life expectancy at age 60 (years)), the 2019 estimates with 95% uncertainty intervals are:\n\n- **Peru (`PER`, 2019)**\n  - **Female (`SEX_FMLE`):** 24.9 years (95% UI: 24.5–25.3)\n  - **Male (`SEX_MLE`):** 22.8 years (95% UI: 22.4–23.2)\n  - *(Both sexes `SEX_BTSX`: 23.9 years, 95% UI: 23.5–24.3)*\n\n- **Thailand (`THA`, 2019)**\n  - **Female (`SEX_FMLE`):** 25.8 years (95% UI: 25.6–26.1)\n  - **Male (`SEX_MLE`):** 22.9 years (95% UI: 22.6–23.2)\n  - *(Both sexes `SEX_BTSX`: 24.5 years, 95% UI: 24.2–24.7)*\n\nIn both countries in 2019, female life expectancy at age 60 exceeded male life expectancy at age 60 (+2.1 years in Peru; +2.9 years in Thailand)."
+}

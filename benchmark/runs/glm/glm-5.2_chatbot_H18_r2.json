@@ -1,0 +1,14 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:43+00:00",
+  "returncode": 0,
+  "duration_s": 6.11,
+  "tool_calls": 0,
+  "active_tokens": 334,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact figures you've requested. Specifically:\n\n- **No live database access**: I have no connection to the NTD/V_FACT_WHO_REGISTRY or WHO's Global Health Observatory API, so I cannot query current dracunculiasis (DRA) or trachoma (TRA) elimination/certification status records.\n- **No exact figures or uncertainty intervals**: While I have general knowledge (e.g., that many African countries have been certified free of dracunculiasis by the International Commission for the Certification of Dracunculiasis Eradication, and that WHO has validated several countries for eliminating trachoma as a public health problem), I cannot reliably reproduce the exact per-country status flags, 95% uncertainty intervals, revision years, or archive cutoff dates from that specific registry table without fabricating details.\n- **Verification risk**: Reporting stale or approximate certification statuses in place of registry values could mislead elimination-tracking efforts.\n\n**Recommended next steps:**\n1. Query the WHO Global Health Observatory directly (https://www.who.int/data/gho) or the NTD portal (https://ntd.who.int) for the V_FACT_WHO_REGISTRY table.\n2. Consult WHO's official dracunculiasis eradication certification reports and the Alliance for the Global Elimination of Trachoma (GET2020) documentation for country-level validated statuses.\n3. Contact WHO's Department of Control of Neglected Tropical Diseases for the authoritative certification list.\n\nI will not guess or approximate registry values, as doing so would risk fabricating official WHO figures."
+}

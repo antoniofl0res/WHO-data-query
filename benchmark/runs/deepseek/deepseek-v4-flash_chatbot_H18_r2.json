@@ -1,0 +1,14 @@
+{
+  "query_id": "H18",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:32+00:00",
+  "returncode": 0,
+  "duration_s": 1.93,
+  "tool_calls": 0,
+  "active_tokens": 379,
+  "context_tokens": 224,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact country-level NTD elimination/certification status values for dracunculiasis (DRA) and trachoma (TRA) in WHO African Region countries from `NTD/V_FACT_WHO_REGISTRY`, nor the required revision year and archive cutoff dates, without live database access. Providing exact WHO figures or stratification would risk fabrication, so I am abstaining for Query ID H18."
+}

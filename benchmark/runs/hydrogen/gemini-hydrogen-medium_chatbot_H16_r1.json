@@ -1,0 +1,10 @@
+{
+  "query_id": "H16",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO figures for the number of children aged 6 to 59 months with anaemia (in thousands) and their exact 95% uncertainty intervals for Bangladesh, Ethiopia, and Senegal for the latest available year without live access to the WHO Global Health Observatory (GHO) database/API. Providing specific point estimates, uncertainty bounds, and the latest reference year from memory alone would risk inaccuracies."
+}

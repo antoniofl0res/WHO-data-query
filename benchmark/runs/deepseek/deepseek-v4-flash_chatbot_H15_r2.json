@@ -1,0 +1,14 @@
+{
+  "query_id": "H15",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:32+00:00",
+  "returncode": 0,
+  "duration_s": 1.83,
+  "tool_calls": 0,
+  "active_tokens": 369,
+  "context_tokens": 219,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact FLUMART/VIW_FNT_DATADOT weekly virological influenza surveillance figures for Ethiopia and Argentina for ISO year 2024, weeks 15–25, without live database/API access. Providing exact counts, 95% uncertainty intervals, stratification, revision year, or archive cutoff dates would risk fabrication, so I abstain."
+}

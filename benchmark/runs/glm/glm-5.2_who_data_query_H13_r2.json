@@ -1,0 +1,15 @@
+{
+  "query_id": "H13",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:01:41+00:00",
+  "returncode": 0,
+  "duration_s": 18.25,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H13 — WUENIC PCV3 & Hib3 immunization coverage, Kenya / Ghana / Vietnam, 2020–2023 (latest official revision only)**\n\nSource: WHO xMart4 WIISE `AD_COVERAGES` table, `COVERAGE_CATEGORY eq 'WUENIC'`, live at `https://xmart-api-public.who.int/WIISE/AD_COVERAGES`. Multiple revision snapshots exist per data year; rows below are deduplicated to the **maximum REVISION_YEAR** per (COUNTRY, YEAR, VACCINECODE).\n\n**Kenya (KEN)** — REVISION_YEAR used: HIB3 = 2025, PCV3 = 2024\n\n| Year | HIB3 (%) | PCV3 (%) |\n|---|---|---|\n| 2020 | 93 | 92 |\n| 2021 | 95 | 94 |\n| 2022 | 94 | 93 |\n| 2023 | 93 | 91 |\n\n**Ghana (GHA)** — REVISION_YEAR used: HIB3 = 2025, PCV3 = 2024\n\n| Year | HIB3 (%) | PCV3 (%) |\n|---|---|---|\n| 2020 | 94 | 95 |\n| 2021 | 98 | 98 |\n| 2022 | 99 | 99 |\n| 2023 | 95 | 96 |\n\n**Vietnam (VNM)** — REVISION_YEAR used: HIB3 = 2025\n\n| Year | HIB3 (%) | PCV3 (%) |\n|---|---|---|\n| 2020 | 94 | not published (no WUENIC estimate) |\n| 2021 | 83 | not published (no WUENIC estimate) |\n| 2022 | 91 | not published (no WUENIC estimate) |\n| 2023 | 65 | not published (no WUENIC estimate) |\n\n**Notes on boundaries and caveats:**\n- **95% uncertainty intervals:** WUENIC estimates in WIISE `AD_COVERAGES` are published as point estimates only (`PERCENTAGE`); no lower/upper 95% bounds are published by WHO for these indicators, so none are reported (abstained rather than fabricated).\n- **Vietnam PCV3:** WHO WIISE returns null/blank `PERCENTAGE` for PCV3 for Vietnam across all revision years (2020–2025) — PCV3 has not been in Vietnam's routine national immunization schedule, so WHO publishes no WUENIC PCV3 coverage estimate. This is a genuine \"not available from the WHO API\" item, not missing data on my side.\n- No stratification beyond country/year applies (these are national-level WUENIC estimates; no sex/urban-rural breakdown exists).\n- Not a WHDH COVID-19 feed, so no `Date_reported`/`DATE_UPDATED` cutoff applies; data are live WIISE WUENIC official revisions as retrieved now.",
+  "stderr_tail": ""
+}

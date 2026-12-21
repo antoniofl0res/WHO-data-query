@@ -1,0 +1,14 @@
+{
+  "query_id": "H23",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:15:57+00:00",
+  "returncode": 0,
+  "duration_s": 85.36,
+  "tool_calls": 15,
+  "status": "max_iterations",
+  "answer_text": "",
+  "stderr_tail": ""
+}

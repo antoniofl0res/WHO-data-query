@@ -1,0 +1,10 @@
+{
+  "query_id": "H13",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 15.0,
+  "answer_text": "WUENIC immunization coverage (%) for PCV3 and Hib3 (`HIB3`) in Kenya (`KEN`), Ghana (`GHA`), and Vietnam (`VNM`) from 2020 to 2023, retrieved from the WHO xMart4 `WIISE/AD_COVERAGES` table (`COVERAGE_CATEGORY = 'WUENIC'`), deduplicated to the latest official `REVISION_YEAR` per vaccine:\n\n- **Hib3 (`HIB3`)** — latest official revision year: **2025**\n- **PCV3 (`PCV3`)** — latest official revision year: **2024** (no `2025` revision rows present for `PCV3` in `WIISE/AD_COVERAGES`)\n\n| Country | ISO-3 | Vaccine | Revision Year | 2020 | 2021 | 2022 | 2023 |\n| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |\n| Kenya | `KEN` | `HIB3` | 2025 | 93.0% | 95.0% | 94.0% | 93.0% |\n| Kenya | `KEN` | `PCV3` | 2024 | 92.0% | 94.0% | 93.0% | 91.0% |\n| Ghana | `GHA` | `HIB3` | 2025 | 94.0% | 98.0% | 99.0% | 95.0% |\n| Ghana | `GHA` | `PCV3` | 2024 | 95.0% | 98.0% | 99.0% | 96.0% |\n| Vietnam | `VNM` | `HIB3` | 2025 | 94.0% | 83.0% | 91.0% | 65.0% |\n| Vietnam | `VNM` | `PCV3` | 2024 | N/A (null) | N/A (null) | N/A (null) | N/A (null) |\n\n*Note:* For Vietnam (`VNM`), `PCV3` rows exist in `WIISE/AD_COVERAGES` through `REVISION_YEAR = 2024`, but `PERCENTAGE` is blank/null for all years 2020–2023.\n\n**Source:** WHO xMart4 Public OData API (`https://xmart-api-public.who.int/WIISE/AD_COVERAGES`)."
+}

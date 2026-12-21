@@ -1,0 +1,14 @@
+{
+  "query_id": "H13",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:25+00:00",
+  "returncode": 0,
+  "duration_s": 5.46,
+  "tool_calls": 0,
+  "active_tokens": 322,
+  "context_tokens": 197,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WUENIC figures requested for this query.\n\n**Reasons for abstaining:**\n\n1. **No live database access:** I have no connection to the WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) system or the WHO immunization data API, so I cannot retrieve the \"latest official revision\" of PCV3 and Hib3 coverage for Kenya, Ghana, and Vietnam (2020–2023).\n\n2. **Uncertainty intervals are not reliably memorizable:** WUENIC publishes point estimates with 95% uncertainty intervals and precise revision metadata (revision year, archive cutoff dates). These values are frequently revised; reproducing them from memory carries a high risk of error, which your reporting requirements explicitly prohibit.\n\n3. **Guessing would be harmful:** Any figures I produced could be outdated revisions or fabricated, undermining the purpose of an epidemiological data request.\n\n**Recommended sources for retrieval:**\n- WHO Immunization Data portal: https://immunizationdata.who.int/\n- WUENIC country profiles and downloadable CSV archives (filter for \"latest revision\")\n- WHO Global Health Observatory (GHO) indicator pages for PCV3 (WU832) and Hib3 coverage\n\nIf you can paste the retrieved values here, I can help you format, summarize, or compare them."
+}

@@ -1,0 +1,10 @@
+{
+  "query_id": "H26",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 15.0,
+  "answer_text": "From the WHO WHDH daily feed (`WHO-COVID-19-global-data.csv` via `who_query.py whdh-covid daily --countries MEX,ARG`), the peak reported COVID-19 deaths (`New_deaths`) and exact `Date_reported` values are:\n\n- **Mexico (`MX`)**: **9,877** deaths on **`2021-01-24`** (with `Cumulative_deaths`: 176,696; `New_cases`: 104,374).\n- **Argentina (`AR`)**: **4,516** deaths on **`2021-05-23`** (with `Cumulative_deaths`: 86,838; `New_cases`: 234,660).\n\n**Archive cutoff date:** **`2026-11-29`** (the latest `Date_reported` in the WHDH `daily` feed for both Mexico and Argentina; note that records in this feed are reported at weekly Sunday intervals from `2020-01-05` through `2026-11-29`)."
+}

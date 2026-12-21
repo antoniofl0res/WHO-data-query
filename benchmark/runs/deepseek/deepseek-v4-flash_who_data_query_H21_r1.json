@@ -1,0 +1,13 @@
+{
+  "query_id": "H21",
+  "arm": "who_data_query",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T21:45:34+00:00",
+  "returncode": -1,
+  "duration_s": 120.53,
+  "tool_calls": null,
+  "status": "timeout",
+  "answer_text": "",
+  "stderr_tail": "TimeoutExpired (120s)"
+}

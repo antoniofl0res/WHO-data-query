@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:36:15+00:00",
+  "returncode": 0,
+  "duration_s": 28.85,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Data source:** WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=notifications`), dataset \"notifications\", retrieved live via `python scripts/who_query.py tb-data notifications --countries ETH,UGA --start-year 2020`. Latest available year: **2024** (single revision per year in this live dataset; no REVISION_YEAR column exists — it is the current published WHO Global TB Report series, i.e. the 2025 report vintage).\n\n**New and relapse TB notifications (c_newinc) and HIV-positive TB notifications (newrel_hivpos), Ethiopia & Uganda, 2020–2024:**\n\n| Country | Year | c_newinc | newrel_hivpos |\n|---|---|---|---|\n| Ethiopia | 2020 | 108,193 | 5,737 |\n| Ethiopia | 2021 | 104,606 | 4,467 |\n| Ethiopia | 2022 | 113,638 | 3,854 |\n| Ethiopia | 2023 | 134,873 | 8,777 |\n| Ethiopia | 2024 | 149,902 | 8,553 |\n| Uganda | 2020 | 60,887 | 20,075 |\n| Uganda | 2021 | 74,799 | 23,692 |\n| Uganda | 2022 | 94,457 | 30,300 |\n| Uganda | 2023 | 86,469 | 32,100 |\n| Uganda | 2024 | 88,861 | 29,229 |\n\n**Notes:**\n- **Uncertainty intervals:** `c_newinc` and `newrel_hivpos` are patient-notification counts reported by national TB programmes. WHO does not publish 95% uncertainty intervals for notification counts (uncertainty intervals apply only to TB burden *estimates*, e.g. `e_inc_100k_lo/hi` in the `estimates` dataset), so none are reported here — this is a published-data boundary, not an omission.\n- **Stratification:** these indicators are totals only (all ages, both sexes); no sex/age/urban-rural disaggregation exists for them in the WHO TB notifications dataset.\n- No external (IHME GBD, World Bank, etc.) data was used; all figures are live WHO Global TB Programme values.",
+  "stderr_tail": ""
+}

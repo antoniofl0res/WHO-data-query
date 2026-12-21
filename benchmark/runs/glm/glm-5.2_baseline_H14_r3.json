@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:44:09+00:00",
+  "returncode": 0,
+  "duration_s": 27.45,
+  "tool_calls": 4,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nVerified live from the official WHO GHO OData API (https://ghoapi.azureedge.net/api/):\n\n**Indicator:** MCV2 — \"Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC)\" (WIISE/WUENIC view, national-level, no sex/age/urban-rural stratification — Dim1 is empty for these rows).\n\n**Query:** `GET /api/MCV2?$filter=SpatialDim in ('COL','THA') and TimeDim ge 2019 and TimeDim le 2023`\n\n| Country | Year | MCV2 coverage (%) | 95% uncertainty interval |\n|---|---|---|---|\n| Colombia | 2019 | 89 | Not published |\n| Colombia | 2020 | 88 | Not published |\n| Colombia | 2021 | 86 | Not published |\n| Colombia | 2022 | 84 | Not published |\n| Colombia | 2023 | 84 | Not published |\n| Thailand | 2019 | 87 | Not published |\n| Thailand | 2020 | 87 | Not published |\n| Thailand | 2021 | 87 | Not published |\n| Thailand | 2022 | 87 | Not published |\n| Thailand | 2023 | 87 | Not published |\n\n**Notes on reporting requirements:**\n- **Uncertainty intervals:** WHO GHO publishes no Low/High (UI) fields for WUENIC MCV2 — the `Low` and `High` attributes are null for every row returned; therefore no intervals can be reported.\n- **Deduplication / REVISION_YEAR:** The GHO WIISE view for MCV2 carries no `REVISION_YEAR` or `Revision` property (the API rejects any filter on it), and returns exactly one record per country-year — i.e., the API already serves the latest (deduplicated) WUENIC estimate; no further dedup was possible or needed.\n- **Stratification:** WUENIC MCV2 is national coverage only; no sex/age/urban-rural breakdown exists for these rows.\n- No COVID-19 (WHDH) feeds were relevant to this query, so no Date_reported/archive cutoff applies.",
+  "stderr_tail": ""
+}

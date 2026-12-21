@@ -1,0 +1,14 @@
+{
+  "query_id": "H11",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:16+00:00",
+  "returncode": 0,
+  "duration_s": 4.47,
+  "tool_calls": 0,
+  "active_tokens": 475,
+  "context_tokens": 201,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the requested Ethiopia and Bangladesh essential health services continuity pulse survey rounds from WHO xMart4 SCORE without live database access. Providing exact WHO figures, 95% uncertainty intervals, exact stratification, revision year, or archive cutoff dates would risk guessing or fabrication, so I am cleanly abstaining."
+}

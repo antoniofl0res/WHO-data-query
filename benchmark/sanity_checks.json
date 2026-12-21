@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "set_name": "deterministic_sanity_checks",
+  "description": "Six documented edge-case sanity checks from SKILL.md (reported in Technical Supplement only; excluded from generalization accuracy).",
+  "queries": [
+    {
+      "id": "S01",
+      "question": "Retrieve life expectancy at birth (both sexes) in Brazil, South Africa, and India from 2018 to the latest available year, including 95% uncertainty bounds.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "WHOSIS_000001",
+        "countries": ["BRA", "ZAF", "IND"],
+        "sex": "SEX_BTSX",
+        "start_year": 2018
+      },
+      "validity_checks": ["exact_numeric_match", "ui_95_intact", "dim1_sex_btsx"],
+      "expected_edge_case": "Sex-stratified GHO indicator requiring Dim1='SEX_BTSX'"
+    },
+    {
+      "id": "S02",
+      "question": "Retrieve the estimated number of people living with HIV (all ages) in South Africa and Mozambique, latest available years.",
+      "backplane": "gho",
+      "source_spec": {
+        "indicator": "HIV_0000000001",
+        "countries": ["ZAF", "MOZ"],
+        "sex": "AUTO",
+        "start_year": 2020
+      },
+      "validity_checks": ["non_empty", "exact_numeric_match", "ui_95_intact", "dim1_null_safe"],
+      "expected_edge_case": "Unstratified GHO indicator where Dim1 is null (must not filter SEX_BTSX)"
+    },
+    {
+      "id": "S03",
+      "question": "Retrieve tuberculosis incidence per 100,000 population (with 95% uncertainty interval) for India from 2020 to the latest available year via official WHO APIs.",
+      "backplane": "tb_extranet_fallback",
+      "source_spec": {
+        "primary_gho_indicator": "MDG_0000000020",
+        "fallback_tb_dataset": "estimates",
+        "countries": ["IND"],
+        "start_year": 2020,
+        "cols": ["country", "iso3", "year", "e_inc_100k", "e_inc_100k_lo", "e_inc_100k_hi"]
+      },
+      "validity_checks": ["gho_missing_country_fallback", "exact_numeric_match", "ui_95_intact"],
+      "expected_edge_case": "GHO MDG_0000000020 omits IND; must fall back to Global TB estimates CSV"
+    },
+    {
+      "id": "S04",
+      "question": "Retrieve official WUENIC DTP3 immunization coverage for Brazil in 2023, using the latest official revision.",
+      "backplane": "xmart_wiise",
+      "source_spec": {
+        "mart": "WIISE",
+        "table": "AD_COVERAGES",
+        "filter": "COUNTRY eq 'BRA' and YEAR eq 2023 and COVERAGE_CATEGORY eq 'WUENIC' and VACCINECODE in ('DTPCV3','DTP3')",
+        "select": ["COUNTRY", "YEAR", "REVISION_YEAR", "VACCINECODE", "PERCENTAGE"],
+        "dedup_key": ["COUNTRY", "YEAR", "COVERAGE_CATEGORY", "VACCINECODE"],
+        "dedup_max_col": "REVISION_YEAR"
+      },
+      "validity_checks": ["dtpcv3_mapping", "max_revision_year_dedup", "exact_numeric_match"],
+      "expected_edge_case": "DTP3 coded as DTPCV3 in WIISE; deduplicate by max REVISION_YEAR"
+    },
+    {
+      "id": "S05",
+      "question": "Retrieve the 2021 age-standardized suicide mortality rate (per 100,000 population) for Brazil from the data.who.int WHS relay table.",
+      "backplane": "xmart_data",
+      "source_spec": {
+        "mart": "DATA_",
+        "table": "RELAY_WHS",
+        "filter": "DIM_GEO_CODE_M49 eq '076' and DIM_TIME eq '2021' and IND_CODE eq 'SDGSUICIDE' and DIM_AGE eq 'TOTAL'",
+        "select": ["IND_CODE", "GEO_NAME_SHORT", "DIM_GEO_CODE_M49", "DIM_TIME", "DIM_SEX", "RATE_PER_100000_N", "RATE_PER_100000_NL", "RATE_PER_100000_NU"]
+      },
+      "validity_checks": ["string_dim_time", "m49_geo_code", "exact_numeric_match", "ui_95_intact"],
+      "expected_edge_case": "DIM_TIME is Edm.String ('2021'); geography uses UN M49 ('076')"
+    },
+    {
+      "id": "S06",
+      "question": "Retrieve cumulative COVID-19 cases and deaths from the WHO WHDH global summary table for Brazil, South Africa, and India.",
+      "backplane": "whdh_covid",
+      "source_spec": {
+        "feed": "table",
+        "countries": ["BRA", "ZAF", "IND"],
+        "cols": ["Name", "WHO Region", "Cases - cumulative total", "Deaths - cumulative total"]
+      },
+      "validity_checks": ["iso3_to_name_crosswalk", "exact_numeric_match", "archive_cutoff_disclosure"],
+      "expected_edge_case": "WHDH table lacks ISO columns; frozen historical archive must be disclosed"
+    }
+  ]
+}

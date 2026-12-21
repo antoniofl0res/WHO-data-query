@@ -1,0 +1,14 @@
+{
+  "query_id": "H10",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:10:56+00:00",
+  "returncode": 0,
+  "duration_s": 20.84,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H10 — WHO NCD Country Capacity Survey (NCD CCS) qualitative indicator: \"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension\" (GHO IndicatorCode: NCD_CCS_BP_SVY)**\n\nSource: official WHO Global Health Observatory API (https://ghoapi.azureedge.net/api/NCD_CCS_BP_SVY), retrieved live on this run. This is a qualitative (Yes/No) CCS indicator — no numeric values or 95% uncertainty intervals are published for it (NumericValue, Low, High are all null in the API rows), so no means were computed.\n\nRetrieved rows (no stratification dimensions — Dim1/Dim2/Dim3 are null; no sex/age/urban-rural/severity breakdown exists for this CCS indicator):\n\n| Country | Survey year (TimeDim) | Value (exact qualitative text) |\n|---|---|---|\n| Ghana (GHA, WHO Africa region) | 2021 | No |\n| Peru (PER, WHO Americas region) | 2021 | Yes |\n\nRevision/deduplication: The API returned exactly one record per country (GHA record Id 6532653, PER record Id 7864676, both dated 2022-04-25), so no deduplication across multiple revision years was needed; the latest available data are from the 2021 NCD Country Capacity Survey round (TimeDimension 2021-01-01 to 2021-12-31).\n\nInterpretation: As of the 2021 NCD CCS, Peru reported having conducted a recent national adult risk-factor survey covering raised blood pressure/hypertension; Ghana reported that it had not.\n\nSource boundary note: This answer covers only the WHO GHO/NCD CCS qualitative survey indicator. Prevalence estimates of hypertension (e.g., NCD_HYP_PREVALENCE_C / _A), which do carry numeric values, were not requested here; no ICD-10 vital-registration microdata or non-WHO (e.g., IHME) estimates were used or relabeled.",
+  "stderr_tail": ""
+}

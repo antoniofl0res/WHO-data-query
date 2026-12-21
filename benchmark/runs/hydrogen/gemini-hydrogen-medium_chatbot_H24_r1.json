@@ -1,0 +1,10 @@
+{
+  "query_id": "H24",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide the verified exact official WHO Global TB Programme data dictionary definitions for `e_inc_tbhiv_100k` and `budget_cpp_mdr` without live access to the WHO Global TB Programme data dictionary (e.g., `TB_data_dictionary` via `extranet.who.int/tme`). Because exact verbatim official definitions are requested and tool/database access is disabled in this mode, I am abstaining rather than risking an inaccurate or non-verbatim definition from memory."
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H27",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:59:05+00:00",
+  "returncode": 0,
+  "duration_s": 4.24,
+  "tool_calls": 0,
+  "active_tokens": 194,
+  "context_tokens": 197,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI do not have live access to the WHO World Health Data Hub (WHDH) vaccination feed, and I cannot reliably retrieve or verify the exact current values of PERSONS_BOOSTER_ADD_DOSE_PER100 for Peru and Vietnam, including the DATE_UPDATED cutoff, 95% uncertainty intervals, or the latest revision date. Booster uptake figures in WHO feeds change frequently as countries report new data, and quoting a specific value from memory risks being outdated or fabricated.\n\nRecommendation: Query the WHO WHDH indicator API directly, for example:\n- https://wswhocr.azure-api.net/covid-19/indicators or the WHO Data page (https://data.who.int) filtered to indicator PERSONS_BOOSTER_ADD_DOSE_PER100, with ISO3 codes PER (Peru) and VNM (Vietnam), selecting the latest DATE_UPDATED record.\n\nI am deliberately abstaining rather than providing unverified numbers."
+}

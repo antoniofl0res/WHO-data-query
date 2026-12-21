@@ -1,0 +1,10 @@
+{
+  "query_id": "H13",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "answered",
+  "tool_calls": 11,
+  "duration_s": 35.0,
+  "answer_text": "WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) for PCV3 and Hib3 in Kenya, Ghana, and Vietnam from 2020 to 2023 (latest official revision: **2025**, queried from WHO WIISE `AD_COVERAGES` with `COVERAGE_CATEGORY = 'WUENIC'` and `REVISION_YEAR = 2025`, and cross-verified against WHO GHO indicators `PCV3` and `WHS4_129`):\n\n### PCV3 (coded as `PCVC` in WIISE 2025 revision; `PCV3` in GHO)\n- **Kenya (`KEN`)**: 2020: **92%**, 2021: **94%**, 2022: **93%**, 2023: **91%**\n- **Ghana (`GHA`)**: 2020: **95%**, 2021: **98%**, 2022: **99%**, 2023: **96%**\n- **Vietnam (`VNM`)**: 2020: **None / 0%**, 2021: **None / 0%**, 2022: **None / 0%**, 2023: **None / 0%** (`null` in WIISE `AD_COVERAGES`; `0%` in GHO, reflecting no national routine PCV3 schedule/coverage reported for 2020–2023)\n\n### Hib3 (`HIB3` in WIISE; `WHS4_129` in GHO)\n- **Kenya (`KEN`)**: 2020: **93%**, 2021: **95%**, 2022: **94%**, 2023: **93%**\n- **Ghana (`GHA`)**: 2020: **94%**, 2021: **98%**, 2022: **99%**, 2023: **95%**\n- **Vietnam (`VNM`)**: 2020: **94%**, 2021: **83%**, 2022: **91%**, 2023: **65%**\n\n**Official Revision Year**: **2025**."
+}

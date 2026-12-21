@@ -1,0 +1,10 @@
+{
+  "query_id": "H17",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact country-level nutrition indicator figures from the WHO xMart4 NUTRITION (NLIS_FACTS_FOR_APP) table for Peru and Ghana without live database or API access. In this arm, no external tools, web search, or WHO API queries are available, so I cannot retrieve or verify exact indicator values, reference years, confidence intervals, or metadata from NLIS_FACTS_FOR_APP."
+}

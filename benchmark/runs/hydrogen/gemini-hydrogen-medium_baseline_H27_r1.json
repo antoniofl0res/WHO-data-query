@@ -1,0 +1,10 @@
+{
+  "query_id": "H27",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 3,
+  "duration_s": 39.49,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nCOVID-19 booster uptake (PERSONS_BOOSTER_ADD_DOSE_PER100) from the official WHO WHDH vaccination feed (https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/vaccination-data.csv):\n\n- Peru (ISO3: PER, WHO_REGION: AMRO, DATA_SOURCE: REPORTING)\n  - PERSONS_BOOSTER_ADD_DOSE_PER100: 67.0\n  - PERSONS_BOOSTER_ADD_DOSE: 22,245,062 (raw: 2.2245062E7)\n  - DATE_UPDATED cutoff: 2023-12-29\n\n- Viet Nam / Vietnam (ISO3: VNM, WHO_REGION: WPRO, DATA_SOURCE: REPORTING)\n  - PERSONS_BOOSTER_ADD_DOSE_PER100: 60.0\n  - PERSONS_BOOSTER_ADD_DOSE: 57,975,220 (raw: 5.797522E7)\n  - DATE_UPDATED cutoff: 2023-06-30\n\nNotes:\n- PERSONS_BOOSTER_ADD_DOSE_PER100 represents persons vaccinated with at least one booster or additional dose per 100 population.\n- Peru and Viet Nam have different DATE_UPDATED cutoffs in the feed (2023-12-29 vs. 2023-06-30)."
+}

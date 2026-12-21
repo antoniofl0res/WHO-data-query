@@ -1,0 +1,14 @@
+{
+  "query_id": "H17",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:00:11+00:00",
+  "returncode": 0,
+  "duration_s": 10.46,
+  "tool_calls": 0,
+  "active_tokens": 208,
+  "context_tokens": 189,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI do not have live access to the WHO xMart4 NUTRITION (NLIS_FACTS_FOR_APP) data warehouse, and I cannot reliably retrieve or verify exact country-level nutrition indicator values, 95% uncertainty intervals, stratifications, revision metadata, or archive cutoff dates for Peru or Ghana without that access.\n\nProviding specific figures from memory would risk fabricating numbers, which the reporting requirements prohibit.\n\n**Recommended retrieval path:**\n- WHO Global Health Observatory (GHO) portal / NLIS: https://www.who.int/data/gho\n- Direct xMart4 access for authorized users, filtering by ISO codes PER and GHA\n- Alternatively, the Joint Child Malnutrition Estimates (UNICEF/WHO/World Bank) for verified stunting, wasting, and overweight estimates with CIs\n\nIf you can share the exported dataset or documentation, I can help interpret, structure, or summarize the indicators."
+}

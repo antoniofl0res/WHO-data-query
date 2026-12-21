@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:56:26+00:00",
+  "returncode": 0,
+  "duration_s": 4.83,
+  "tool_calls": 0,
+  "active_tokens": 263,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WUENIC MCV2 immunization coverage estimates for Colombia and Thailand (2019–2023) from the pre-deduplicated WIISE view without live access to WHO's databases.\n\nReasons for abstention:\n- I have no WHO API, execution environment, or current data feed in this session.\n- WUENIC estimates include 95% uncertainty intervals and specific revision/archive metadata that I cannot verify from memory; recalling approximate coverage percentages from training data risks fabricating exact figures, intervals, and cutoff dates.\n- The \"pre-deduplicated WIISE view\" is a specific internal database artifact; I cannot confirm its exact structure or contents.\n\nRecommended retrieval path:\n- WHO Immunization Data portal (immunizationdata.who.int) → coverage estimates (WUENIC) → MCV2 → select Colombia and Thailand, years 2019–2023, download the CSV/JSON with uncertainty bounds and revision metadata.\n- Alternatively, the WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) data files published annually (revisions typically released each July, with prior revisions archived).\n\nI will not provide guessed figures, as inaccurate immunization coverage numbers could mislead analysis."
+}

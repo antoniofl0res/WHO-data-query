@@ -1,0 +1,15 @@
+{
+  "query_id": "H22",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-19T21:56:57+00:00",
+  "returncode": 0,
+  "duration_s": 18.98,
+  "tool_calls": 2,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nData retrieved live from the official WHO Global TB Programme API (`https://extranet.who.int/tme/generateCSV.asp?ds=outcomes`), dataset \"outcomes\" (treatment outcomes), via the bundled CLI. The outcomes dataset is not revision-year-stamped; rows are the latest published annual values from the current live CSV stream.\n\n**mdr_coh — MDR/RR-TB patients started on treatment (cohort size, number of patients)**\n\n| Country | Year | mdr_coh |\n|---|---|---|\n| Bangladesh (BGD) | 2019 | 1235 |\n| Bangladesh (BGD) | 2020 | 968 |\n| Bangladesh (BGD) | 2021 | 1384 |\n| Bangladesh (BGD) | 2022 | 1284 |\n| Bangladesh (BGD) | 2023 | not yet published (empty in source) |\n| Peru (PER) | 2019 | 1617 |\n| Peru (PER) | 2020 | 1377 |\n| Peru (PER) | 2021 | 1425 |\n| Peru (PER) | 2022 | 1759 |\n| Peru (PER) | 2023 | not yet published (empty in source) |\n\n**c_new_tsr — Treatment success rate, new/relapse TB cases (% of cohort)**\n\n| Country | Year | c_new_tsr |\n|---|---|---|\n| Bangladesh (BGD) | 2019 | 95 |\n| Bangladesh (BGD) | 2020 | 95 |\n| Bangladesh (BGD) | 2021 | 97 |\n| Bangladesh (BGD) | 2022 | 95 |\n| Bangladesh (BGD) | 2023 | 96 |\n| Peru (PER) | 2019 | 83 |\n| Peru (PER) | 2020 | 85 |\n| Peru (PER) | 2021 | 86 |\n| Peru (PER) | 2022 | 84 |\n| Peru (PER) | 2023 | 85 |\n\nNotes:\n- **Uncertainty intervals:** WHO publishes no 95% uncertainty intervals for `mdr_coh` or `c_new_tsr` in the outcomes dataset (`_lo`/`_hi` columns are blank for all rows) — these are reported cohort counts and success percentages, not modelled estimates, so no intervals are available to report.\n- **Latest available year:** 2023 for `c_new_tsr` (both countries); 2022 for `mdr_coh` (both countries) — 2023 MDR/RR-TB cohort values are not yet published in the live feed.\n- No sex/age/urban-rural stratification exists for these indicators; they are reported at national cohort level only, and all values are exact as published (no means computed).",
+  "stderr_tail": ""
+}

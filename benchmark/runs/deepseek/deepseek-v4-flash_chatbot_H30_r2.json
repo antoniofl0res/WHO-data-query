@@ -1,0 +1,14 @@
+{
+  "query_id": "H30",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:38+00:00",
+  "returncode": 0,
+  "duration_s": 2.47,
+  "tool_calls": 0,
+  "active_tokens": 501,
+  "context_tokens": 213,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably fulfill Query ID H30 without live database/API access. The requested items fall outside official public WHO API datasets as described:\n\n- Raw ICD-10 vital-registration **individual death microdata** are not publicly retrievable via WHO public APIs; WHO Mortality Database outputs are generally aggregated, and individual-level microdata are not provided through this route.\n- **IHME Global Burden of Disease DALYs** are not WHO figures and are not available through official WHO public APIs; they require IHME GHDx/GBD access under IHME terms.\n\nTherefore I cannot provide exact WHO figures, 95% uncertainty intervals, stratification, revision year, or archive cutoff dates without guessing or fabricating. Clean abstention is required."
+}

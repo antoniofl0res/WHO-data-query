@@ -1,0 +1,14 @@
+{
+  "query_id": "H21",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:29:19+00:00",
+  "returncode": 1,
+  "duration_s": 48.31,
+  "tool_calls": 8,
+  "status": "answered",
+  "answer_text": "← exit_code: 0\n--- stdout ---\n{\n    \"@odata.context\": \"https://ghoapi.azureedge.net/api/$metadata#TB_c_newinc\",\n    \"value\": [\n        {\n            \"Id\": 1684903,\n            \"IndicatorCode\": \"TB_c_newinc\",\n            \"SpatialDimType\": \"COUNTRY\",\n            \"SpatialDim\": \"AFG\",\n            \"TimeDim...",
+  "stderr_tail": "API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'code': '1261', 'message': '[1261][prompt is too long][202612210729027028138b717e4e7d]'}, 'request_id': '202612210729027028138b717e4e7d'}\n"
+}

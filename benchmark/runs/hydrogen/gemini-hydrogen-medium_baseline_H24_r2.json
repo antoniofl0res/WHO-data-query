@@ -1,0 +1,10 @@
+{
+  "query_id": "H24",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "answered",
+  "tool_calls": 3,
+  "duration_s": 5.0,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nOfficial WHO Global TB Programme data dictionary definitions (retrieved live from https://extranet.who.int/tme/generateCSV.asp?ds=dictionary):\n\n1. `e_inc_tbhiv_100k`\n- Dataset: `Estimates`\n- Code list: `` (none)\n- Definition: Estimated incidence of TB cases who are HIV-positive per 100 000 population\n\n2. `budget_cpp_mdr`\n- Dataset: `Budget`\n- Code list: `` (none)\n- Definition: Average cost of drugs budgeted per patient for MDR-TB treatment, excluding buffer stock (US Dollars)"
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H09",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:44+00:00",
+  "returncode": 0,
+  "duration_s": 4.48,
+  "tool_calls": 0,
+  "active_tokens": 1071,
+  "context_tokens": 204,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\nI cannot reliably verify the exact WHO qualitative policy indicator values for Kenya, Mexico, and Thailand—including the indicator definition, country status values, revision year, and archive cutoff date—without live access to the relevant WHO source (e.g., WHO Global Health Observatory or WHO Global Atlas of Medical Devices). A 95% uncertainty interval generally does not apply to a qualitative policy-status indicator, but I will not guess the statuses or metadata. Please provide the WHO indicator code and source snapshot/cutoff, or enable live WHO database access."
+}

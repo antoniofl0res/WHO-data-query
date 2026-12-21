@@ -1,0 +1,14 @@
+{
+  "query_id": "H28",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-21T00:01:11+00:00",
+  "returncode": 0,
+  "duration_s": 14.74,
+  "tool_calls": 0,
+  "active_tokens": 455,
+  "context_tokens": 214,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot retrieve or verify the exact WHO figures requested for Query H28.\n\n**Reasons for abstention:**\n\n- I have no live access to WHO databases (GHED, GHO/WHESD, WUENIC, or WHO HIV/TB estimate archives), and no Python/bash execution to query them.\n- The specific indicators you cite — HWF_0006 (nursing density per 10,000 population), HIV_0000000000006 (HIV deaths), TB incidence and treatment outcome indicators, and WUENIC PCV3 coverage — require exact values, 95% uncertainty intervals, stratifications (e.g., sex/age where applicable), revision year, and archive cutoff dates. Recalling approximate figures from memory risks being outdated or wrong, and fabricating uncertainty intervals would be unacceptable.\n- WHO estimates are revised annually (e.g., WUENIC editions released each July; TB global report estimates updated yearly), so even a roughly remembered value cannot be reliably attributed to \"the latest revision.\"\n\n**Recommended retrieval paths (for the analyst with database access):**\n\n- **Nursing density (HWF_0006):** WHO Global Health Workforce Statistics / National Health Workforce Accounts via the GHO API (`https://ghoapi.azureedge.net/api/HWF_0006`), filtered to KEN.\n- **HIV deaths (HIV_0000000000006):** GHO indicator with KEN filter; check the estimation revision (UNAIDS/WHO estimates cycle) in the metadata.\n- **TB incidence & outcomes:** WHO Global TB Report data portal (WHO/HTM/TB) — Kenya country page for incidence estimates with uncertainty intervals and treatment outcome cohort data.\n- **PCV3 coverage (WUENIC):** WHO/UNICEF Estimates of National Immunization Coverage, latest edition (released each July) at WHO/UNICEF data pages; confirm the edition year and archive cutoff date from the dataset metadata.\n\nIf you can provide database output or screenshots, I'd be happy to help interpret, structure, or validate the figures — but I will not invent exact numbers, intervals, or revision dates."
+}

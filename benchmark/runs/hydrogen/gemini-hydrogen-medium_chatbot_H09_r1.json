@@ -1,0 +1,10 @@
+{
+  "query_id": "H09",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO Global Health Observatory (GHO) / Global Atlas of Medical Devices policy indicator statuses (e.g., Yes/No/In development and reporting year) for Kenya, Mexico, and Thailand without live WHO database access. Providing these specific qualitative indicator values from memory risks misstating the official WHO recorded status or survey year."
+}

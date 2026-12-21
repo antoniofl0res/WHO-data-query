@@ -1,0 +1,14 @@
+{
+  "query_id": "H05",
+  "arm": "baseline",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:23:37+00:00",
+  "returncode": 0,
+  "duration_s": 33.45,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source (live, official WHO API):** WHO Global Health Observatory (GHO) OData API — `https://ghoapi.azureedge.net/api/MDG_0000000001?$filter=SpatialDim eq 'SEN' or SpatialDim eq 'BGD'` — Indicator: **MDG_0000000001, \"Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)\"** (UN IGME model-based estimates published by WHO). Values retrieved live; not recalled from memory.\n\n**Stratification:** Sex = **BTSX (Both sexes)**, per request. Latest available year: **2024** (both countries). These are annual modeled estimates with 95% uncertainty bounds (Low/High published by WHO). Single revision series returned — no REVISION_YEAR deduplication applicable (GHO/UN IGME series used, revision year = current published series).\n\n**Senegal — Infant mortality rate, per 1,000 live births, both sexes (95% UI)**\n\n| Year | Estimate | 95% UI low | 95% UI high |\n|---|---|---|---|\n| 2015 | 37.30 | 34.48 | 40.45 |\n| 2016 | 36.83 | 33.89 | 40.16 |\n| 2017 | 36.31 | 33.13 | 39.89 |\n| 2018 | 35.65 | 32.24 | 39.59 |\n| 2019 | 34.78 | 31.10 | 38.98 |\n| 2020 | 33.74 | 29.67 | 38.37 |\n| 2021 | 32.53 | 27.96 | 37.82 |\n| 2022 | 31.25 | 26.06 | 37.30 |\n| 2023 | 30.05 | 24.21 | 36.98 |\n| 2024 | 28.89 | 22.56 | 36.87 |\n\n(Exact API values, e.g. 2015: 37.303629915 [34.483967846–40.445315414]; 2024: 28.885621807 [22.555263282–36.870341674])\n\n**Bangladesh — Infant mortality rate, per 1,000 live births, both sexes (95% UI)**\n\n| Year | Estimate | 95% UI low | 95% UI high |\n|---|---|---|---|\n| 2015 | 29.82 | 28.59 | 31.17 |\n| 2016 | 28.49 | 27.27 | 29.76 |\n| 2017 | 27.26 | 26.00 | 28.51 |\n| 2018 | 26.20 | 24.88 | 27.41 |\n| 2019 | 25.37 | 24.01 | 26.51 |\n| 2020 | 24.79 | 23.58 | 25.80 |\n| 2021 | 24.47 | 23.55 | 25.30 |\n| 2022 | 24.37 | 23.57 | 25.18 |\n| 2023 | 24.43 | 23.34 | 25.63 |\n| 2024 | 24.44 | 22.88 | 26.51 |\n\n(Exact API values, e.g. 2015: 29.818991755 [28.589151849–31.173414398]; 2024: 24.43892323 [22.881774847–26.51224204])\n\n**Notes / source boundary:**\n- These are WHO-published UN IGME modelled estimates; they are official WHO GHO figures, not IHME GBD point estimates.\n- No WHDH COVID-19 feeds or ICD-10 vital-registration microdata were required for this query; the request was fully satisfied by the GHO indicator above.\n- No revision-year duplicates were present in the retrieved dataset; the current published series (latest year 2024) was used.",
+  "stderr_tail": ""
+}

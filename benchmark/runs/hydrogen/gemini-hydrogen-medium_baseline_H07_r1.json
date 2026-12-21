@@ -1,0 +1,10 @@
+{
+  "query_id": "H07",
+  "arm": "baseline",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 6,
+  "duration_s": 50.07,
+  "answer_text": "FINAL_STATUS: ANSWERED\n\nNursing and midwifery personnel density (per 10,000 population) across WHO South-East Asia Region (SEAR) countries for the latest available year per country, retrieved from the WHO Global Health Observatory (GHO) OData API (HWF_0006: *Nursing and midwifery personnel (per 10,000)*; https://ghoapi.azureedge.net/api/HWF_0006).\n\nNote: According to DIMENSION/COUNTRY/DimensionValues in WHO GHO, 10 Member States are currently assigned to SEAR (Indonesia IDN is assigned to WPR). The alternative indicator WHS6_148 returned 0 records for SEAR.\n\n| Country | ISO3 | Latest Year | Density (per 10,000 population) |\n| :--- | :--- | :---: | :---: |\n| Bangladesh | BGD | 2023 | 6.64 |\n| Bhutan | BTN | 2022 | 20.52 |\n| Democratic People's Republic of Korea | PRK | 2024 | 44.46 |\n| India | IND | 2024 | 27.15 |\n| Maldives | MDV | 2021 | 59.63 |\n| Myanmar | MMR | 2022 | 2.05 |\n| Nepal | NPL | 2024 | 41.62 |\n| Sri Lanka | LKA | 2023 | 22.58 |\n| Thailand | THA | 2023 | 35.72 |\n| Timor-Leste | TLS | 2023 | 15.17 |\n\n**Summary:** Across the 10 WHO SEAR countries, the latest available nursing and midwifery personnel density ranges from **2.05** per 10,000 population in Myanmar (2022) to **59.63** per 10,000 population in Maldives (2021)."
+}

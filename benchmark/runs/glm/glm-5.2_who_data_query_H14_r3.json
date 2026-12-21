@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:52:33+00:00",
+  "returncode": 0,
+  "duration_s": 27.74,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**WUENIC MCV2 (second-dose measles) immunization coverage, Colombia & Thailand, 2019–2023**\n\nSource: WHO xMart4 public OData API, WIISE mart, pre-deduplicated convenience view `MT_AD_COV_LONG` (filtered: `ANTIGEN eq 'MCV2'`, `COVERAGE_CATEGORY eq 'WUENIC'`). Retrieved live; 10 rows returned.\n\n| Country (CODE) | Year | Coverage (%) | 95% uncertainty interval |\n| --- | --- | --- | --- |\n| Colombia (COL) | 2019 | 89 | Not published |\n| Colombia (COL) | 2020 | 88 | Not published |\n| Colombia (COL) | 2021 | 86 | Not published |\n| Colombia (COL) | 2022 | 84 | Not published |\n| Colombia (COL) | 2023 | 84 | Not published |\n| Thailand (THA) | 2019 | 87 | Not published |\n| Thailand (THA) | 2020 | 87 | Not published |\n| Thailand (THA) | 2021 | 87 | Not published |\n| Thailand (THA) | 2022 | 87 | Not published |\n| Thailand (THA) | 2023 | 87 | Not published |\n\nNotes on reporting requirements:\n- **Revision year:** `MT_AD_COV_LONG` is the pre-deduplicated view (one row per country/antigen/year/category; latest revision already applied, per its `Sys_CommitDateUtc` stamps from the 2024 WUENIC revision release, most rows dated 2022‑07‑15 / 2023‑07‑17 / 2024‑07‑15). No client-side deduplication was needed; the values above reflect the latest published revisions.\n- **Uncertainty intervals:** WUENIC coverage is published as point estimates only in this WHO table (no lower/upper bound columns); no 95% UIs are published by WHO for these rows.\n- **Stratification:** none beyond country and year (no sex/age/residence disaggregation exists for national WUENIC coverage).\n- No external (e.g., IHME/GBD) figures were used; all numbers above come directly from the official WHO xMart4 API.",
+  "stderr_tail": ""
+}

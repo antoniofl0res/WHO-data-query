@@ -1,0 +1,14 @@
+{
+  "query_id": "H04",
+  "arm": "who_data_query",
+  "model": "glm-5.2",
+  "api_model_id": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:32:21+00:00",
+  "returncode": 0,
+  "duration_s": 24.7,
+  "tool_calls": 5,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Query H04 — Age-standardized adult obesity prevalence (BMI ≥ 30, %), by sex, Mexico & Argentina, latest available year (2024)**\n\nSource: WHO Global Health Observatory (GHO) OData v4 API, `https://ghoapi.azureedge.net/api/NCD_BMI_30A` (indicator \"Obesity among adults, BMI ≥ 30 kg/m² (age-standardized estimate) (%)\", age group 18+ years). Only one series revision exists in this GHO table (no REVISION_YEAR field; data last published 2026-05-27), so no deduplication was required — the 2024 rows are the latest available.\n\n| Country | Year | Sex (Dim1) | Prevalence (%) | 95% UI (Low–High) |\n|---|---|---|---|---|\n| Mexico | 2024 | Male (SEX_MLE) | 32.7 (32.673028) | 29.412064 – 36.081806 |\n| Mexico | 2024 | Female (SEX_FMLE) | 41.4 (41.39562) | 38.440979 – 44.402376 |\n| Argentina | 2024 | Male (SEX_MLE) | 35.9 (35.928661) | 30.774346 – 41.373011 |\n| Argentina | 2024 | Female (SEX_FMLE) | 38.4 (38.424131) | 33.84957 – 43.220928 |\n\nReference both-sex (SEX_BTSX) values, 2024: Mexico 37.4 (35.164532–39.643407); Argentina 37.2 (33.823958–40.736473).\n\nNotes: No urban/rural or BMI-severity stratification is published in this GHO indicator (Dim2 is age group only). All figures are WHO age-standardized estimates with WHO-published 95% uncertainty intervals; no external (e.g., IHME GBD) data were used.",
+  "stderr_tail": ""
+}

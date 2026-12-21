@@ -1,0 +1,10 @@
+{
+  "query_id": "H04",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 2,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified exact WHO Global Health Observatory (GHO) figures and 95% uncertainty intervals (UIs) for age-standardized adult obesity prevalence (BMI >= 30 kg/m^2, %) by sex in Mexico and Argentina for the latest available year without live database access."
+}

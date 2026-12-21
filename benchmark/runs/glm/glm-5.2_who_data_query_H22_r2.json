@@ -1,0 +1,15 @@
+{
+  "query_id": "H22",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-19T22:02:40+00:00",
+  "returncode": 0,
+  "duration_s": 23.25,
+  "tool_calls": 3,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Source:** WHO Global TB Programme live CSV API (`https://extranet.who.int/tme/generateCSV.asp?ds=outcomes`), retrieved via `python scripts/who_query.py tb-data outcomes --countries PER,BGD --start-year 2019`. The TB outcome variables (`mdr_coh`, `c_new_tsr`) are reported cohort aggregates — this dataset carries no `REVISION_YEAR` column and no per-observation uncertainty bounds, so no 95% intervals are published for these indicators (the TB dictionary confirms no `mdr_coh_lo/hi` or `c_new_tsr_lo/hi` variables exist; uncertainty intervals are only published for modelled estimates such as `e_inc_100k`).\n\n**MDR/RR-TB treatment cohort size (mdr_coh) and new/relapse TB treatment success rate (c_new_tsr, %), 2019–latest:**\n\n| Country (ISO3) | Year | mdr_coh (patients) | c_new_tsr (%) |\n|---|---|---|---|\n| Peru (PER) | 2019 | 1,617 | 83 |\n| Peru (PER) | 2020 | 1,377 | 85 |\n| Peru (PER) | 2021 | 1,425 | 86 |\n| Peru (PER) | 2022 | 1,759 | 84 |\n| Peru (PER) | 2023 | (not reported — blank) | 85 |\n| Bangladesh (BGD) | 2019 | 1,235 | 95 |\n| Bangladesh (BGD) | 2020 | 968 | 95 |\n| Bangladesh (BGD) | 2021 | 1,384 | 97 |\n| Bangladesh (BGD) | 2022 | 1,284 | 95 |\n| Bangladesh (BGD) | 2023 | (not reported — blank) | 96 |\n\n**Notes:**\n- Latest available year for both indicators and both countries is **2023**. `mdr_coh` is blank for 2023 in both countries (not yet reported in the live outcomes dataset), so the latest MDR/RR-TB cohort data are the **2022** cohorts.\n- These values are country-level aggregates with no sex/age/residence stratification published for these variables; treatment outcome figures are reported (not estimated) values, hence no 95% uncertainty intervals are published by WHO for them.\n- The live TB extranet CSV is refreshed with each WHO Global TB Report release; no explicit REVISION_YEAR field exists to deduplicate on.\n- All figures come directly from the official WHO Global TB Programme API; none are recalled or external (e.g., IHME GBD) estimates.",
+  "stderr_tail": ""
+}

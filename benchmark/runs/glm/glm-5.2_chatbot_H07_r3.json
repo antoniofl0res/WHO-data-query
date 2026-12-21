@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:59:36+00:00",
+  "returncode": 0,
+  "duration_s": 5.61,
+  "tool_calls": 0,
+  "active_tokens": 359,
+  "context_tokens": 200,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO figures you are requesting for Query ID H07 without live access to the WHO Global Health Observatory (GHO) or NHWA (National Health Workforce Accounts) databases. Specifically, I cannot verify:\n\n- The exact nursing and midwifery personnel density values (per 10,000 population) for each SEAR country for the latest available year;\n- The 95% uncertainty intervals (which, where published, are point-estimate-specific and cannot be reconstructed from memory without risk of error);\n- The exact data stratification metadata, indicator codes, revision years, and archive cutoff dates per country.\n\nFabricating or approximating these values would violate the strict reporting requirements of your request, so I am cleanly abstaining rather than guessing.\n\nSuggested resolution path (for the requester):\n1. WHO Global Health Observatory: https://www.who.int/data/gho — indicator \"Nursing and midwifery personnel density (per 10,000 population)\" (GHO indicator code around NURSING_MIDWIFE_DENSITY; NHWA-based).\n2. Filter to the WHO South-East Asia Region (SEAR) country list (Bangladesh, Bhutan, DPR Korea, India, Indonesia, Maldives, Myanmar, Nepal, Sri Lanka, Thailand, Timor-Leste).\n3. Retrieve per-country latest-year values with metadata (reporting type, estimation method, revision date), plus uncertainty intervals where published.\n4. NHWA data portal: https://nhwa.who.int for workforce accounts detail per country.\n\nIf you can provide the retrieved values or a data export, I can help you format, interpret, or analyze them."
+}

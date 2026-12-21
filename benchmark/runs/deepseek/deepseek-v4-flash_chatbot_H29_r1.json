@@ -1,0 +1,14 @@
+{
+  "query_id": "H29",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 1,
+  "timestamp_utc": "2026-12-20T23:51:25+00:00",
+  "returncode": 0,
+  "duration_s": 2.77,
+  "tool_calls": 0,
+  "active_tokens": 551,
+  "context_tokens": 236,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably retrieve or verify the exact requested 2019 WHO regional unweighted mean age-standardized suicide rates, their 95% uncertainty intervals, the exact REFMART/REF_COUNTRY mapping, revision year, and archive cutoff without live access to the WHO GHO/API or the underlying country-level MH_12 extract. This regional mean is also a client-side derived aggregation rather than a directly published WHO GHO figure, so I should not guess or fabricate the requested numbers."
+}

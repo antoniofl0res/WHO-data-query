@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-20T23:51:44+00:00",
+  "returncode": 0,
+  "duration_s": 1.96,
+  "tool_calls": 0,
+  "active_tokens": 416,
+  "context_tokens": 218,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WHO/UNICEF WUENIC MCV2 coverage figures, 95% uncertainty intervals, stratification details, revision year, and archive cutoff dates for Colombia and Thailand (2019–2023) from the pre-deduplicated WIISE view without live access to the official WHO/UNICEF WUENIC database or WIISE archive. Supplying exact numbers from memory would risk fabrication, so I abstain."
+}

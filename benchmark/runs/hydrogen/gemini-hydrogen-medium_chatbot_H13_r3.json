@@ -1,0 +1,10 @@
+{
+  "query_id": "H13",
+  "arm": "chatbot",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 3,
+  "status": "abstained",
+  "tool_calls": 0,
+  "duration_s": 3.0,
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot provide verified, exact WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) figures for PCV3 and Hib3 in Kenya, Ghana, and Vietnam from 2020 to 2023 (latest official revision) without live access to the WHO/UNICEF WUENIC database (e.g., WHO WIISE / GHO API). Providing unverified point estimates from memory risks quoting outdated revisions or inaccurate percentages."
+}

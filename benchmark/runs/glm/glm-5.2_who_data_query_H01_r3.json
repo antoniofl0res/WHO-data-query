@@ -1,0 +1,15 @@
+{
+  "query_id": "H01",
+  "arm": "who_data_query",
+  "model": "glm-5.2 (self-reported GLM-4.6)",
+  "api_model_id": "glm-5.2",
+  "self_reported_model": "GLM-4.6",
+  "repeat": 3,
+  "timestamp_utc": "2026-12-19T22:07:54+00:00",
+  "returncode": 0,
+  "duration_s": 39.16,
+  "tool_calls": 6,
+  "status": "answered",
+  "answer_text": "FINAL_STATUS: ANSWERED\n\n**Indicator:** WHOSIS_000015 – Life expectancy at age 60 (years), from the WHO Global Health Observatory (GHO) OData v4 API (`ghoapi.azureedge.net`), 2019 estimates, retrieved live (row publication date `2026-10-01T16:11:13.08+02:00` — this is the latest revision; GHO tables expose only one current revision per observation, so no REVISION_YEAR deduplication was applicable).\n\n| Country | Sex (Dim1) | Value (years) | 95% uncertainty interval |\n|---|---|---|---|\n| Peru (PER) | Female (SEX_FMLE) | 24.9 | 24.5 – 25.3 |\n| Peru (PER) | Male (SEX_MLE) | 22.8 | 22.4 – 23.2 |\n| Thailand (THA) | Female (SEX_FMLE) | 25.8 | 25.6 – 26.1 |\n| Thailand (THA) | Male (SEX_MLE) | 22.9 | 22.6 – 23.2 |\n\nReference (both sexes, for context): PER 23.9 [23.5–24.3]; THA 24.5 [24.2–24.7].\n\n**Notes:**\n- Values, Low/High bounds, and sex stratification are exactly as published by WHO; no computations were made on the estimates.\n- Female advantage at age 60 was 2.1 years in Peru and 2.9 years in Thailand in 2019 (stated for comparison only, from the published values).\n- No WHDH COVID-19 feeds were queried for this request, so no archive cutoff date applies.\n- Source boundary: these figures are WHO (GHO) estimates only; no IHME GBD, World Bank, or national microdata were used or relabeled.",
+  "stderr_tail": ""
+}

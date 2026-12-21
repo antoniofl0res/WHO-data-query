@@ -1,0 +1,10 @@
+{
+  "query_id": "H13",
+  "arm": "who_data_query",
+  "model": "gemini-hydrogen-medium",
+  "repeat": 1,
+  "status": "answered",
+  "tool_calls": 4,
+  "duration_s": 15,
+  "answer_text": "### WUENIC PCV3 and Hib3 Immunization Coverage (2020–2023)\n\nSource: WHO xMart4 `WIISE/AD_COVERAGES` (`COVERAGE_CATEGORY = 'WUENIC'`), deduplicated to the latest available `REVISION_YEAR` per `(COUNTRY, YEAR, VACCINECODE)`:\n- **HIB3**: `REVISION_YEAR = 2025` (latest official revision available across all three countries for 2020–2023)\n- **PCV3**: `REVISION_YEAR = 2024` (latest official revision available in `WIISE/AD_COVERAGES` for `PCV3`; no 2025 revision rows are present for `PCV3`)\n\n| Country (ISO-3) | Vaccine (`VACCINECODE`) | Latest `REVISION_YEAR` | 2020 (%) | 2021 (%) | 2022 (%) | 2023 (%) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Kenya (`KEN`) | Hib3 (`HIB3`) | 2025 | 93.0 | 95.0 | 94.0 | 93.0 |\n| Kenya (`KEN`) | PCV3 (`PCV3`) | 2024 | 92.0 | 94.0 | 93.0 | 91.0 |\n| Ghana (`GHA`) | Hib3 (`HIB3`) | 2025 | 94.0 | 98.0 | 99.0 | 95.0 |\n| Ghana (`GHA`) | PCV3 (`PCV3`) | 2024 | 95.0 | 98.0 | 99.0 | 96.0 |\n| Vietnam (`VNM`) | Hib3 (`HIB3`) | 2025 | 94.0 | 83.0 | 91.0 | 65.0 |\n| Vietnam (`VNM`) | PCV3 (`PCV3`) | 2024 | Not reported (`null`) | Not reported (`null`) | Not reported (`null`) | Not reported (`null`) |\n\n**Notes:**\n- For Vietnam (`VNM`), `PCV3` rows exist in `WIISE/AD_COVERAGES` for 2020–2023 (through `REVISION_YEAR = 2024`) with blank/`null` `PERCENTAGE` values (no WUENIC coverage estimate reported).\n- Query executed: `python C:\\dev\\who-data-query\\benchmark\\_skill_workdir\\scripts\\who_query.py xmart-query WIISE AD_COVERAGES --filter \"COUNTRY in ('KEN','GHA','VNM') and YEAR in (2020,2021,2022,2023) and COVERAGE_CATEGORY eq 'WUENIC' and VACCINECODE in ('PCV3','HIB3')\" --select \"COUNTRY,YEAR,REVISION_YEAR,VACCINECODE,PERCENTAGE,COVERAGE_CATEGORY\" --top 200` (96 rows returned)."
+}

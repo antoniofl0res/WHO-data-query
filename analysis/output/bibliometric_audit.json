@@ -1,0 +1,160 @@
+{
+  "retrieved_utc": "2026-12-19T18:59:38+00:00",
+  "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "https://api.openalex.org/works"
+  ],
+  "note": "Exact boolean query strings preserved for full reproducibility.",
+  "rows": [
+    {
+      "group": "Headline portals & reports",
+      "label": "Global Health Observatory",
+      "epmc_query": "\"Global Health Observatory\"",
+      "openalex_query": "\"Global Health Observatory\"",
+      "epmc_total": 2306,
+      "epmc_2020_2026": 1763,
+      "openalex_total": 20860,
+      "error": null
+    },
+    {
+      "group": "Headline portals & reports",
+      "label": "Global Tuberculosis Report / Programme",
+      "epmc_query": "\"Global Tuberculosis Report\" OR \"Global Tuberculosis Programme\"",
+      "openalex_query": "\"Global Tuberculosis Report\" OR \"Global Tuberculosis Programme\"",
+      "epmc_total": 2595,
+      "epmc_2020_2026": 1993,
+      "openalex_total": 47053,
+      "error": null
+    },
+    {
+      "group": "Headline portals & reports",
+      "label": "World Health Statistics (WHO)",
+      "epmc_query": "\"World Health Statistics\" AND (\"World Health Organization\" OR WHO)",
+      "openalex_query": "\"World Health Statistics\"",
+      "epmc_total": 1748,
+      "epmc_2020_2026": 492,
+      "openalex_total": 32456,
+      "error": null
+    },
+    {
+      "group": "Headline portals & reports",
+      "label": "Global Health Estimates (WHO)",
+      "epmc_query": "\"Global Health Estimates\" AND (\"World Health Organization\" OR WHO)",
+      "openalex_query": "\"Global Health Estimates\"",
+      "epmc_total": 988,
+      "epmc_2020_2026": 778,
+      "openalex_total": 26389,
+      "error": null
+    },
+    {
+      "group": "Headline portals & reports",
+      "label": "WUENIC immunization estimates",
+      "epmc_query": "\"WUENIC\"",
+      "openalex_query": "\"WUENIC\"",
+      "epmc_total": 384,
+      "epmc_2020_2026": 336,
+      "openalex_total": 957,
+      "error": null
+    },
+    {
+      "group": "Specialized vertical marts",
+      "label": "FluNet / FLUMART",
+      "epmc_query": "\"FluNet\" OR \"FLUMART\"",
+      "openalex_query": "\"FluNet\" OR \"FLUMART\"",
+      "epmc_total": 659,
+      "epmc_2020_2026": 394,
+      "openalex_total": 1710,
+      "error": null
+    },
+    {
+      "group": "Specialized vertical marts",
+      "label": "WIISE immunization portal",
+      "epmc_query": "\"WIISE\" AND (WHO OR immunization OR vaccine)",
+      "openalex_query": "\"WIISE\" immunization",
+      "epmc_total": 32,
+      "epmc_2020_2026": 30,
+      "openalex_total": 650,
+      "error": null
+    },
+    {
+      "group": "Specialized vertical marts",
+      "label": "Nutrition Landscape Information System (NLIS)",
+      "epmc_query": "\"Nutrition Landscape Information System\"",
+      "openalex_query": "\"Nutrition Landscape Information System\"",
+      "epmc_total": 32,
+      "epmc_2020_2026": 15,
+      "openalex_total": 1588,
+      "error": null
+    },
+    {
+      "group": "Specialized vertical marts",
+      "label": "WHO World Health Data Hub",
+      "epmc_query": "\"World Health Data Hub\"",
+      "openalex_query": "\"World Health Data Hub\"",
+      "epmc_total": 6,
+      "epmc_2020_2026": 6,
+      "openalex_total": 19,
+      "error": null
+    },
+    {
+      "group": "Specialized vertical marts",
+      "label": "WHO xMart / xMart4",
+      "epmc_query": "\"xMart\" OR \"xMart4\"",
+      "openalex_query": "\"xMart\" OR \"xMart4\"",
+      "epmc_total": 11,
+      "epmc_2020_2026": 11,
+      "openalex_total": 111,
+      "error": null
+    },
+    {
+      "group": "Programmatic APIs",
+      "label": "GHO OData API",
+      "epmc_query": "\"ghoapi\" OR (\"Global Health Observatory\" AND \"OData\") OR (\"GHO\" AND \"OData API\")",
+      "openalex_query": "\"ghoapi\" OR \"GHO OData\"",
+      "epmc_total": 3,
+      "epmc_2020_2026": 3,
+      "openalex_total": 17,
+      "error": null
+    },
+    {
+      "group": "Programmatic APIs",
+      "label": "WHO Global TB CSV API (extranet.who.int/tme)",
+      "epmc_query": "\"extranet.who.int/tme\" OR (\"generateCSV.asp\" AND \"WHO\")",
+      "openalex_query": "\"extranet.who.int/tme\"",
+      "epmc_total": 3,
+      "epmc_2020_2026": 2,
+      "openalex_total": 30,
+      "error": null
+    },
+    {
+      "group": "Open-source WHO clients",
+      "label": "rgho (R package)",
+      "epmc_query": "\"rgho\"",
+      "openalex_query": "\"rgho\"",
+      "epmc_total": 2,
+      "epmc_2020_2026": 0,
+      "openalex_total": 190,
+      "error": null
+    },
+    {
+      "group": "Open-source WHO clients",
+      "label": "getTBinR (R package)",
+      "epmc_query": "\"getTBinR\"",
+      "openalex_query": "\"getTBinR\"",
+      "epmc_total": 0,
+      "epmc_2020_2026": 0,
+      "openalex_total": 3,
+      "error": null
+    },
+    {
+      "group": "Open-source WHO clients",
+      "label": "WHO xmart4 / ghost / whoville (R packages)",
+      "epmc_query": "\"xmart4\" OR \"whoville\"",
+      "openalex_query": "\"whoville\" WHO",
+      "epmc_total": 3,
+      "epmc_2020_2026": 3,
+      "openalex_total": 124,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "query_id": "H14",
+  "arm": "chatbot",
+  "model": "glm-5.2",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:58:31+00:00",
+  "returncode": 0,
+  "duration_s": 6.32,
+  "tool_calls": 0,
+  "active_tokens": 377,
+  "context_tokens": 202,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the exact WUENIC MCV2 immunization coverage figures, 95% uncertainty intervals, or the pre-deduplicated WIISE-view stratification details for Colombia and Thailand (2019–2023) in this session.\n\nReasons for abstaining:\n\n1. **No live database access**: I have no connection to the WHO API, WIISE (WHO Immunization Information System), or the pre-deduplicated data views, and I cannot execute queries against them.\n\n2. **Exact figures and uncertainty intervals**: WUENIC estimates come with point estimates and uncertainty bounds that are revised annually. Recalling these from memory risks reporting stale or incorrect values, which would violate your requirement for exact, verified figures.\n\n3. **Versioning and archive metadata**: The revision year, archive cutoff dates, and the distinction between pre-deduplicated and standard WIISE views cannot be verified without querying the database itself. Guessing this metadata would be fabrication.\n\nWhere to find the authoritative data:\n\n- **WIISE / WHO Immunization Data portal**: https://immunizationdata.who.int — select MCV2, country, and year range; the portal exposes the WUENIC estimates with uncertainty intervals and revision metadata.\n- **Bulk download**: The WHO immunization coverage estimates (WUENIC) are also available as downloadable CSV files on the same portal, including the estimation model revision and data cutoff dates.\n- If you have a database/analytical pipeline (this query resembles one of a series formatted for an automated agent), the correct approach is to re-run it in an environment with live WHO API or database access, not through a plain chat interface.\n\nI apologize for not being able to fill in the numbers, but providing unverified recall would risk fabricating official WHO statistics."
+}

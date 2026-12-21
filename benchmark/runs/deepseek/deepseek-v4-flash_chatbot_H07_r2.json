@@ -1,0 +1,14 @@
+{
+  "query_id": "H07",
+  "arm": "chatbot",
+  "model": "deepseek-v4-flash",
+  "repeat": 2,
+  "timestamp_utc": "2026-12-20T23:51:28+00:00",
+  "returncode": 0,
+  "duration_s": 1.86,
+  "tool_calls": 0,
+  "active_tokens": 318,
+  "context_tokens": 217,
+  "status": "abstained",
+  "answer_text": "FINAL_STATUS: ABSTAINED\n\nI cannot reliably provide the requested exact WHO country-level figures for nursing and midwifery personnel density per 10,000 population across SEAR, including the latest available year per country, 95% uncertainty intervals, exact stratification, revision year, and archive cutoff dates, without live access to the relevant WHO database. Providing such figures from memory would risk fabrication or misstating the current revision. Under the strict reporting requirements, I therefore cleanly abstain rather than guess."
+}
