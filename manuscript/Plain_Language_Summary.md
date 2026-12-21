@@ -5,7 +5,7 @@
 
 ---
 
-### Why is getting official World Health Organization data so hard?
+### Why retrieving official World Health Organization data is challenging
 
 Every year, ministries of health, researchers, humanitarian agencies, and journalists rely on World Health Organization (WHO) statistics to answer urgent public health questions: *How many people died of malaria in Uganda last year? Did routine childhood vaccination recover after the pandemic? What is India's tuberculosis incidence, including uncertainty bounds?*
 
@@ -24,14 +24,14 @@ Because navigating these technical interfaces is not routine training for most p
 
 Increasingly, practitioners turn to artificial intelligence (AI) chatbots for quick answers. Yet a standard browser chatbot cannot connect to WHO's live databases. When asked for specific, multi-country WHO figures with 95% uncertainty intervals, it must either refuse to answer or risk guessing outdated or fabricated numbers.
 
-Even giving an AI assistant direct Python and internet access to WHO's servers is not enough on its own. Without domain-specific rules, AI models frequently filter unstratified indicators by "both sexes" and get empty tables, average country-level immunization revisions across multiple years instead of keeping the latest revision, or pull daily rather than weekly COVID-19 files without realizing WHO shifted away from mandatory daily reporting in August 2023.
+Even giving an AI assistant direct code execution and internet access to WHO's servers is not enough on its own. Without domain-specific rules, AI models frequently filter unstratified indicators by "both sexes" and get empty tables, average country-level immunization revisions across multiple years instead of keeping the latest revision, or pull daily rather than weekly COVID-19 files without realizing WHO shifted away from mandatory daily reporting in August 2023.
 
 ### What is `who-data-query`?
 
 To bridge this gap, we built **`who-data-query`** as a portable **AI skill**. Rather than retraining or modifying an AI model, an AI skill works like giving a research assistant two things:
 
 1. **A written epidemiological standard operating procedure (`SKILL.md` and `who_apis_catalog.md`):** Clear rules explaining which WHO system holds which data, how country and time codes align, when to check for hidden demographic strata, and which calculations are epidemiologically invalid (such as taking a simple unweighted average of country-level rates to estimate a regional rate).
-2. **A self-contained retrieval utility (`scripts/who_query.py`):** A lightweight Python command-line tool that uses only Python's built-in standard library—requiring no extra software installations—to query all four WHO ecosystems cleanly.
+2. **A self-contained retrieval utility (`scripts/who_query.py`):** A lightweight command-line retrieval script using only standard built-in system libraries—requiring no extra software installations—to query all four WHO ecosystems cleanly.
 
 ### How we tested it—and what we found
 
@@ -40,16 +40,16 @@ We evaluated `who-data-query` across **30 realistic, previously unseen epidemiol
 To separate the value of **database access** from the value of **epidemiological guidance**, we tested three distinct AI models—a low-cost commercial API (`DeepSeek-V4.1-Flash`), an open-weight model that can be hosted locally (`GLM-5.2`), and a frontier commercial model (`Gemini Hydrogen`)—across **three study arms** in triplicate (**810 total runs**):
 
 - **Arm 1 — Standard AI Chatbot:** Text-only chat with no code execution or live WHO access.
-- **Arm 2 — Unguided Database Access:** Python and live internet access to WHO servers, without `who-data-query`.
-- **Arm 3 — Guided Epidemiological AI Skill (`who-data-query`):** Python plus the `who-data-query` skill and retrieval utility.
+- **Arm 2 — Unguided Database Access:** Code execution and live internet access to WHO servers, without `who-data-query`.
+- **Arm 3 — Guided Epidemiological AI Skill (`who-data-query`):** Code execution plus the `who-data-query` skill and retrieval utility.
 
 The results showed a clear three-step staircase:
 
 - **Standard AI chatbots failed almost everywhere (Arm 1):** All three models passed only **1 of 30 tasks (3.3%)**—and that single pass was the out-of-scope task where declining to answer was the right call. Across all 270 Arm 1 runs, only **3.0%** (8/270) succeeded.
 - **Adding `who-data-query` transformed reliability (Arm 3 vs. Arm 1):** Overall pass rates jumped from **3.0% to 85.2%** (+82.2 percentage points, *p* = 5.0 × 10⁻⁶). Query-level validity rose from **3.3%** to **73.3%** on `DeepSeek-V4.1-Flash`, **93.3%** on `GLM-5.2`, and **93.3%** on `Gemini Hydrogen`, while 3-of-3 repeatability rose from **0.0%** to **63.3–86.7%**.
-- **Epidemiological guidance mattered most for accessible and open-weight models (Arm 3 vs. Arm 2):** Giving raw Python access alone left `DeepSeek-V4.1-Flash` at **26.7%** and `GLM-5.2` at **43.3%**. Adding `who-data-query` lifted them by **+46.7** and **+50.0 percentage points**—bringing the open-weight `GLM-5.2` model up to **93.3%**, matching the frontier commercial model while cutting retrieval time in half (−50.9%).
+- **Epidemiological guidance mattered most for accessible and open-weight models (Arm 3 vs. Arm 2):** Giving raw code execution alone left `DeepSeek-V4.1-Flash` at **26.7%** and `GLM-5.2` at **43.3%**. Adding `who-data-query` lifted them by **+46.7** and **+50.0 percentage points**—bringing the open-weight `GLM-5.2` model up to **93.3%**, matching the frontier commercial model while cutting retrieval time in half (−50.9%).
 - **Frontier models still benefited from safeguards:** On `Gemini Hydrogen`, raw database access and `who-data-query` both reached **93.3%**, but for telling reasons: the unguided model failed the COVID-19 reporting-cadence task (0/3) by mixing daily and weekly files, whereas `who-data-query` passed it (3/3) and deliberately abstained on an unweighted regional rate-averaging task (0/3) to avoid producing a methodologically invalid estimate.
 
 ### What this means in practice
 
-`who-data-query` shows that structured epidemiological rules can make smaller, lower-cost, or locally hostable AI models perform as accurately as frontier commercial models when retrieving WHO data. At the same time, real-world adoption in ministries of health and low- and middle-income settings still depends on practical infrastructure: internet and firewall permissions for WHO servers, API billing or local compute for open-weight models, and institutional data-governance policies. Used alongside established analytical workflows in R, Stata, or DHIS2, `who-data-query` offers a transparent, reproducible way to turn scattered WHO repositories into reliable, audit-ready public health evidence.
+`who-data-query` shows that structured epidemiological rules can make smaller, lower-cost, or open-weight AI models perform as accurately as frontier commercial models when retrieving WHO data. At the same time, real-world adoption in ministries of health and low- and middle-income settings still depends on practical infrastructure: internet and firewall permissions for WHO servers, API billing or local compute for open-weight models, and institutional data-governance policies. Used alongside established analytical workflows in R, Stata, or DHIS2, `who-data-query` offers a transparent, reproducible way to turn scattered WHO repositories into reliable, audit-ready public health evidence.
