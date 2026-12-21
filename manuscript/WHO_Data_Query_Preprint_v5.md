@@ -4,7 +4,8 @@
 
 **Author:** Antonio Flores *(Affiliation and ORCID iD to be inserted prior to submission)*  
 **Date:** December 2026  
-**Code and reproducibility archive:** `who-data-query` (MIT License for retrieval utility and evaluation scripts; persistent Zenodo archival DOI to be minted prior to submission; raw WHO datasets are **not** redistributed and remain subject to WHO CC BY-NC-SA 3.0 IGO attribution)
+**Word count:** 2,472 words (main text, Introduction–Discussion, excluding tables and references); 589 words (Abstract)  
+**Code and reproducibility archive:** `who-data-query` (https://github.com/antoniofl0res/WHO-data-query; MIT License for retrieval utility and evaluation scripts; persistent Zenodo archival DOI to be minted prior to submission; raw WHO datasets are **not** redistributed and remain subject to WHO CC BY-NC-SA 3.0 IGO attribution)
 
 ---
 
